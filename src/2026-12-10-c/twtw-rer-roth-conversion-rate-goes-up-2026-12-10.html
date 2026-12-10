@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink:#3f4a64;--hair:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--fd:'Lora',Georgia,serif;--fb:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--fb);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar{flex-shrink:0;background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--fd);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.content{flex:1;min-height:0;padding:30px 52px 0;display:flex;flex-direction:column}
+.headline{font-family:var(--fd);font-weight:700;color:var(--navy);line-height:1.0;letter-spacing:-2px;margin:0 0 14px -4px}
+.headline .hl{display:block;white-space:nowrap}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 14px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hair);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:60%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hair)}
+.tnum{font-variant-numeric:lining-nums tabular-nums}
+.deck{font-size:24px;font-weight:500;color:var(--ink);line-height:1.3;margin-bottom:14px}
+.box{background:#fff;border:1px solid var(--hair);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(41,51,82,.05),0 12px 32px rgba(41,51,82,.07);margin-bottom:14px;flex-shrink:0}
+.bh{display:flex;justify-content:space-between;align-items:baseline;padding:13px 26px 6px}
+.bh .t{font-size:17px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy)}
+.bh .r{font-size:16px;font-weight:700;color:var(--slate)}
+.way{display:grid;grid-template-columns:270px 1fr;align-items:center;padding:5px 26px}
+.wn{font-family:var(--fd);font-size:31px;font-weight:700;color:var(--navy);line-height:1.05}
+.ws{font-size:18px;color:var(--slate)}
+.bar{display:flex;height:58px;border-radius:10px;overflow:hidden}
+.seg{display:flex;flex-direction:column;justify-content:center;padding:0 14px;color:#fff}
+.seg b{font-family:var(--fd);font-size:31px;line-height:1}
+.seg i{font-style:normal;font-size:15px;font-weight:700}
+.tax{background:var(--red);text-align:right;align-items:flex-end}
+.gap{text-align:right;padding:0 26px 0;font-family:var(--fd);font-size:38px;font-weight:700;color:var(--blue)}
+.gap span{font-family:var(--fb);font-size:19px;font-weight:700}
+.same{font-size:19px;color:var(--ink);padding:0 26px 12px}
+.sh{display:flex;justify-content:space-between;background:#f5eeec;padding:12px 26px;font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy)}
+.sh span:last-child{color:var(--slate)}
+.sr{display:grid;grid-template-columns:1fr 250px;align-items:center;padding:6px 26px;border-top:1px solid var(--hair)}
+.sr .a{font-size:22px;font-weight:700;color:var(--navy);line-height:1.2}
+.sr .d{font-size:19px;color:var(--ink);line-height:1.25}
+.sr .e{text-align:right;font-family:var(--fd);font-size:33px;font-weight:700;color:var(--red);line-height:1}
+.sr .e small{display:block;font-family:var(--fb);font-size:15px;font-weight:700;margin-top:3px}
+.pay{background:var(--navy);border-radius:12px;padding:13px 28px;font-size:24px;color:var(--cream);line-height:1.3;margin-bottom:10px;flex-shrink:0}
+.pay b{color:#fff}
+.src{font-size:14.5px;color:var(--slate);line-height:1.3}
+</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Taxes</span></div>
+<main class="content">
+<h1 class="headline" style="font-size:74px"><span class="hl">A Roth Conversion Pays</span><span class="hl">When Your Tax Rate</span><span class="hl">Really Goes Up</span></h1>
+<p class="deck">Converting at 22% to avoid 32% later is worth about $10K per $100K. Medicare surcharges, taxes on Social Security and state taxes can shrink it.</p>
+<section class="box">
+<div class="bh"><span class="t">$100,000 in a pretax IRA, two ways</span><span class="r">after federal tax</span></div>
+<div class="way"><div><div class="wn">Convert now</div><div class="ws">taxed at 22%</div></div><div class="bar"><div class="seg" style="width:78%;background:#4E84C4"><b>$78,000</b><i>in a Roth, never taxed again</i></div><div class="seg tax" style="width:22%"><b>$22,000</b><i>tax</i></div></div></div>
+<div class="way"><div><div class="wn">Withdraw later</div><div class="ws">taxed at 32%</div></div><div class="bar"><div class="seg" style="width:68%;background:var(--navy)"><b>$68,000</b><i>left to spend</i></div><div class="seg tax" style="width:32%"><b>$32,000</b><i>tax</i></div></div></div>
+<div class="gap">+$10,000 <span>for the Roth</span></div>
+<div class="same">Same investments either way. If the account doubles first, so does the gap.</div>
+</section>
+<section class="box">
+<div class="sh"><span>What can shrink the $10,000</span><span>The effect</span></div>
+<div class="sr"><div><div class="a">Medicare surcharges (IRMAA)</div><div class="d">Counted 2 years later; 2027 first line $224,000 joint</div></div><div class="e">+$1,004<small>a year each, Part B alone, 2027</small></div></div>
+<div class="sr"><div><div class="a">Taxes on Social Security</div><div class="d">In the phase-in range, each $1,000 can make $850 taxable</div></div><div class="e">22% acts<br>like 40.7%</div></div>
+<div class="sr"><div><div class="a">State income tax now, none later</div><div class="d">A 5% state now, then a move to a no-tax state</div></div><div class="e">$5,000<small>gap left</small></div></div>
+<div class="sr"><div><div class="a">Your rate later isn't really 32%</div><div class="d">32% starts over $403,550 taxable, joint, in 2026 and $416,650 in 2027</div></div><div class="e">$2,000<small>gap left at 24%</small></div></div>
+</section>
+<section class="pay">A conversion wins by the gap between your real rate now and your real rate later. <b>If the rates match, so do the results.</b></section>
+<p class="src">Federal tax, Rev. Proc. 2025-32 (2026) and 2026-35 (2027). Assumes the whole $100,000 is taxed at one rate, tax paid from the IRA, qualified Roth withdrawals. IRMAA from CMS's 2027 Part B notice; the Part D surcharge adds more. Sources: IRS, SSA, CMS. Checked Dec. 10, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>

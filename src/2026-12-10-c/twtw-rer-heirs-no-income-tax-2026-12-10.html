@@ -1,0 +1,398 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>heirs</title><style>
+    /* TWTW MASTER SKELETON v4.3, the footer headshot (October 22, 2026):
+       .rj-face is standing on every TWTW card (Creation System v15.10, 7.2).
+       ---- v4.2 notes follow ----
+       TWTW MASTER SKELETON v4.2, the geometry pass
+       Change from v4.1: the .hl nowrap headline convention (v6.6 G1) is
+       baked in. Author every headline line as its own .hl span; the CSS
+       below enforces the hand-set break as the only wrap. Everything
+       else is identical to v4.1.
+       ---- v4.1 notes follow ----
+       TWTW MASTER SKELETON v4.1, the unified-architecture pass
+       Changes from v4.0:
+       1. ONE comparison architecture: thesis + detail rows merged into two
+          full-height program columns; each program is named exactly once
+       2. The vs. coin overlaps the seam between the columns (bound, not floating)
+       3. Line-wrap parity enforced row by row (copy edited to match)
+       4. Kicker lives inside the strip header (no floating chip axis)
+       5. Value hierarchy: the hero statement is the column anchor
+       6. Corner washes raised to a visible register */
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+
+    /* THE UNIFIED COMPARISON: one architecture, two program columns,
+       the coin bound to the seam. Each program named exactly once. */
+    .compare {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-bottom: 30px;
+    }
+
+    .col {
+        background: var(--card);
+        border: 1px solid var(--hairline);
+        border-radius: var(--r-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-hero);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .col-strip {
+        background: linear-gradient(180deg, var(--ink-wash) 0%, var(--ink-wash-deep) 100%);
+        padding: 14px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .col-name {
+        font-family: var(--font-display);
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--navy);
+        letter-spacing: -0.3px;
+    }
+
+    .col-kicker {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        opacity: 0.72;
+    }
+
+    .col-hero {
+        padding: 26px 30px 24px;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .hero-main {
+        font-family: var(--font-display);
+        font-size: 60px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -1.2px;
+    }
+
+    .hero-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.28;
+        margin-top: 10px;
+    }
+
+    .col-rows { padding: 18px 30px 24px; }
+
+    .row {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid rgba(229,226,220,0.74);
+    }
+
+    .row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+
+    .row-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+    }
+
+    .row-label {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--slate);
+        text-transform: uppercase;
+        letter-spacing: 0.75px;
+    }
+
+    .row-value {
+        font-family: var(--font-display);
+        font-size: 31px;
+        font-weight: 700;
+        color: var(--navy);
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .row-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.26;
+        margin-top: 5px;
+    }
+
+    .vs-coin {
+        position: absolute;
+        left: 50%;
+        top: 128px;
+        transform: translateX(-50%);
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        background: linear-gradient(160deg, #313c62 0%, #222b48 100%);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        box-shadow: inset 0 0 0 1px rgba(250,249,247,0.16), 0 0 0 7px var(--cream), var(--shadow-dark);
+        z-index: 2;
+    }
+
+    .takeaway {
+        position: relative;
+        background: var(--soft-fill);
+        border-radius: var(--r-sm);
+        padding: 24px 30px 24px 38px;
+        margin-bottom: 12px;
+    }
+
+    .takeaway::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 18px;
+        bottom: 18px;
+        width: 5px;
+        border-radius: 99px;
+        background: var(--navy);
+    }
+
+    .takeaway-label {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.45px;
+        margin-bottom: 7px;
+    }
+
+    .takeaway-text {
+        font-size: 26px;
+        font-weight: 500;
+        color: var(--navy);
+        line-height: 1.32;
+    }
+
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* FOOTER HEADSHOT (v15.10, October 22, 2026): R.J.'s real photo, full color,
+       58px circle, left of the domain line. Standing on every TWTW card. */
+    .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }
+
+.content{padding:26px 52px 0 52px}
+main.content h1.headline{font-size:66px;line-height:1.02;letter-spacing:-1.6px;margin-bottom:16px}
+.ex{display:flex;align-items:center;gap:0;background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);margin-bottom:16px;overflow:hidden;flex-shrink:0}
+.ex .s{flex:1;padding:10px 12px;text-align:center;border-right:1px solid var(--hairline)}
+.ex .s:last-child{border-right:0;background:#e3ecf5}
+.ex .s b{display:block;font-family:var(--font-display);font-size:34px;color:var(--navy);font-variant-numeric:lining-nums tabular-nums}
+.ex .s:last-child b{color:#3e74b4;font-size:40px}
+.ex .s i{display:block;font-style:normal;font-size:16px;font-weight:600;color:var(--ink-soft);line-height:1.2}
+.ex .s em{display:block;font-style:normal;font-size:16px;font-weight:600;color:var(--red);text-decoration:line-through}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:14px;flex-shrink:0}
+.box{background:#fff;border:1px solid var(--hairline);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-card)}
+.bh{display:flex;align-items:center;gap:16px;padding:10px 22px;border-bottom:3px solid #4E84C4;background:#e3ecf5}
+.box.r .bh{border-bottom-color:var(--red);background:#fcf2f3}
+.bh .n{font-family:var(--font-display);font-size:58px;font-weight:700;color:#3e74b4;line-height:1}
+.box.r .bh .n{color:var(--red)}
+.bh .t{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:1.4px;line-height:1.3;text-transform:uppercase}
+.it{display:flex;gap:12px;padding:7px 20px;border-top:1px solid rgba(229,226,220,.74)}
+.it:first-of-type{border-top:0}
+.dot{width:14px;height:14px;border-radius:50%;background:#4E84C4;margin-top:9px;flex-shrink:0}
+.box.r .dot{background:var(--red)}
+.it b{display:block;font-size:22px;color:var(--navy);line-height:1.25}
+.it span{display:block;font-size:20px;color:var(--ink-soft);line-height:1.25}
+.facts{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--hairline);border-radius:16px;margin-bottom:14px;flex-shrink:0}
+.facts>div{padding:12px 22px}
+.facts>div:first-child{border-right:1px solid var(--hairline)}
+.facts .l{font-size:14px;font-weight:700;color:#5b6478;letter-spacing:1.6px;margin-bottom:3px}
+.facts .x{font-size:19px;color:var(--navy);line-height:1.3}
+.step{position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:8px;flex-shrink:0}
+.step::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.step .l{font-size:15px;font-weight:700;color:var(--navy);letter-spacing:1.5px;margin-bottom:3px}
+.step .x{font-size:22px;color:var(--navy);line-height:1.3;font-weight:500}
+.src{font-size:13px;color:#5b6478;line-height:1.35;flex-shrink:0}
+main.content h1.headline{margin-bottom:24px}.ex{margin-bottom:22px}.two{margin-bottom:18px}.facts{margin-bottom:18px}</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Estate</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">Your Heirs Won't Owe</span><span class="hl">Income Tax on Most of</span><span class="hl">What You Leave Them</span></h1>
+<div class="ex">
+<div class="s"><b>$20,000</b><i>Mom paid for<br>her stock fund</i></div>
+<div class="s"><b>$100,000</b><i>Value the day<br>she died</i></div>
+<div class="s"><b>$102,000</b><i>Son sells it<br>months later</i></div>
+<div class="s"><b>$2,000</b><i>Gain he's taxed on</i><em>not $82,000</em></div>
+</div>
+<div class="two">
+<div class="box"><div class="bh"><span class="n">5</span><span class="t">Come to the heir<br>with no income tax</span></div>
+<div class="it"><span class="dot"></span><div><b>Cash and bank accounts</b><span>Only later interest is taxed.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>The house</b><span>Cost resets to value at death.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>Stocks and funds</b><span>Cost resets the same way.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>Life insurance payout</b><span>Only added interest is taxed.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>Roth IRA open 5+ years</b><span>Withdrawals are tax free.</span></div></div>
+</div>
+<div class="box r"><div class="bh"><span class="n">4</span><span class="t">Are taxed as income<br>to the heir</span></div>
+<div class="it"><span class="dot"></span><div><b>Traditional IRA or 401(k)</b><span>Each withdrawal is income. Most heirs but a spouse must empty it in 10 years.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>Annuity</b><span>Growth above what the owner paid in.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>Savings bonds</b><span>Interest the owner never reported.</span></div></div>
+<div class="it"><span class="dot"></span><div><b>HSA left to anyone but a spouse</b><span>The whole balance, in the year of death.</span></div></div>
+</div>
+</div>
+<div class="facts">
+<div><div class="l">FEDERAL ESTATE TAX</div><div class="x">Only estates over <b>$15 million</b> in 2026, <b>$15.48 million</b> in 2027. The estate pays it, not the heir.</div></div>
+<div><div class="l">STATE INHERITANCE TAX</div><div class="x"><b>KY, MD, NE, NJ, PA.</b> Spouses pay none. Children pay only in NE and PA.</div></div>
+</div>
+<div class="step"><div class="l">THE STEP FOR THE HEIR</div><div class="x">With an inherited IRA, plan the withdrawals across the 10 years. One large withdrawal can push the heir into a higher bracket.</div></div>
+<div class="src">Sources: IRS Pubs. 551, 559, 575, 590-B, 969; IRC sec. 102 and 1014; IRS Rev. Proc. 2026-35 (2027 exclusion); KY, MD, NE, NJ, PA tax agencies. Checked Dec. 10, 2026.</div>
+</main>
+<footer class="footer">
+            <div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+                <span class="footer-text">thewaystowealth.com</span>
+                <span class="footer-div">|</span>
+                <span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+            </div>
+            <div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+        </footer>
+</div></body></html>

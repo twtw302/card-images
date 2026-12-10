@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1350">
+<title>TWTW Master Skeleton v4.3</title>
+<style>
+    /* TWTW MASTER SKELETON v4.3, the footer headshot (October 22, 2026):
+       .rj-face is standing on every TWTW card (Creation System v15.10, 7.2).
+       ---- v4.2 notes follow ----
+       TWTW MASTER SKELETON v4.2, the geometry pass
+       Change from v4.1: the .hl nowrap headline convention (v6.6 G1) is
+       baked in. Author every headline line as its own .hl span; the CSS
+       below enforces the hand-set break as the only wrap. Everything
+       else is identical to v4.1.
+       ---- v4.1 notes follow ----
+       TWTW MASTER SKELETON v4.1, the unified-architecture pass
+       Changes from v4.0:
+       1. ONE comparison architecture: thesis + detail rows merged into two
+          full-height program columns; each program is named exactly once
+       2. The vs. coin overlaps the seam between the columns (bound, not floating)
+       3. Line-wrap parity enforced row by row (copy edited to match)
+       4. Kicker lives inside the strip header (no floating chip axis)
+       5. Value hierarchy: the hero statement is the column anchor
+       6. Corner washes raised to a visible register */
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+
+    /* THE UNIFIED COMPARISON: one architecture, two program columns,
+       the coin bound to the seam. Each program named exactly once. */
+    .compare {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-bottom: 30px;
+    }
+
+    .col {
+        background: var(--card);
+        border: 1px solid var(--hairline);
+        border-radius: var(--r-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-hero);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .col-strip {
+        background: linear-gradient(180deg, var(--ink-wash) 0%, var(--ink-wash-deep) 100%);
+        padding: 14px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .col-name {
+        font-family: var(--font-display);
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--navy);
+        letter-spacing: -0.3px;
+    }
+
+    .col-kicker {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        opacity: 0.72;
+    }
+
+    .col-hero {
+        padding: 26px 30px 24px;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .hero-main {
+        font-family: var(--font-display);
+        font-size: 60px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -1.2px;
+    }
+
+    .hero-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.28;
+        margin-top: 10px;
+    }
+
+    .col-rows { padding: 18px 30px 24px; }
+
+    .row {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid rgba(229,226,220,0.74);
+    }
+
+    .row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+
+    .row-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+    }
+
+    .row-label {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--slate);
+        text-transform: uppercase;
+        letter-spacing: 0.75px;
+    }
+
+    .row-value {
+        font-family: var(--font-display);
+        font-size: 31px;
+        font-weight: 700;
+        color: var(--navy);
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .row-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.26;
+        margin-top: 5px;
+    }
+
+    .vs-coin {
+        position: absolute;
+        left: 50%;
+        top: 128px;
+        transform: translateX(-50%);
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        background: linear-gradient(160deg, #313c62 0%, #222b48 100%);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        box-shadow: inset 0 0 0 1px rgba(250,249,247,0.16), 0 0 0 7px var(--cream), var(--shadow-dark);
+        z-index: 2;
+    }
+
+    .takeaway {
+        position: relative;
+        background: var(--soft-fill);
+        border-radius: var(--r-sm);
+        padding: 24px 30px 24px 38px;
+        margin-bottom: 12px;
+    }
+
+    .takeaway::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 18px;
+        bottom: 18px;
+        width: 5px;
+        border-radius: 99px;
+        background: var(--navy);
+    }
+
+    .takeaway-label {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.45px;
+        margin-bottom: 7px;
+    }
+
+    .takeaway-text {
+        font-size: 26px;
+        font-weight: 500;
+        color: var(--navy);
+        line-height: 1.32;
+    }
+
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* FOOTER HEADSHOT (v15.10, October 22, 2026): R.J.'s real photo, full color,
+       58px circle, left of the domain line. Standing on every TWTW card. */
+    .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }
+
+.headline{font-size:66px;line-height:1.02;letter-spacing:-1.6px;margin-bottom:14px}
+.framing{font-size:26px;line-height:1.32;max-width:960px;margin-bottom:18px}
+.tbl{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:var(--shadow-hero);padding:6px 24px 4px;margin-bottom:18px}
+.tr{display:grid;grid-template-columns:232px 236px 150px 1fr;align-items:center;padding:10px 0;border-bottom:1px solid rgba(229,226,220,.8);font-size:23px;color:var(--ink-soft)}
+.tr:last-child{border-bottom:0}
+.th{font-size:15px;font-weight:700;color:var(--slate);letter-spacing:1px;text-transform:uppercase;padding:14px 0 10px;border-bottom:2px solid var(--navy);line-height:1.25}
+.s{font-weight:700;color:var(--navy)}
+.pb{font-weight:700;color:var(--navy)}
+.base .s,.base .j,.base .pb,.base .x{color:#3e74b4}
+.base .x{font-weight:700}
+.x{display:flex;align-items:center;gap:12px}
+.bar{height:20px;background:var(--red);border-radius:4px}
+.amt{font-family:var(--font-display);font-weight:700;font-size:31px;color:var(--red)}
+.first{background:#fcf2f3;margin:0 -24px;padding-left:24px;padding-right:24px;box-shadow:inset 4px 0 0 var(--red)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:16px}
+.box{background:#fff;border:1px solid var(--hairline);border-top:3px solid var(--navy);border-radius:12px;padding:12px 18px}
+.bl{font-size:15px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;margin-bottom:4px}
+.bt{font-size:23px;line-height:1.3;color:var(--navy)}
+.bt b{color:var(--red)}
+.pay{background:var(--navy);border-radius:12px;padding:13px 26px;margin-bottom:12px}
+.pay .bl{color:#aab2c8}
+.pay .bt{color:var(--cream);font-size:24px}
+.src{font-size:14.5px;color:var(--slate);line-height:1.35}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">IRMAA</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">Medicare's Income Surcharge:</span><span class="hl">What Every Tier Costs</span><span class="hl">Per Person in 2027</span></h1>
+<p class="framing">2027 Part B premiums are set by your 2025 tax return. Go $1 over a line and you pay that tier all year, and each spouse on Medicare pays it.</p>
+<div class="tbl">
+<div class="tr th"><span>Single, 2025 MAGI</span><span>Joint, 2025 MAGI</span><span>Part B<br>a month</span><span>Extra per person, per year</span></div>
+<div class="tr base"><span class="s">$112,000 or less</span><span class="j">$224,000 or less</span><span class="pb tnum">$209.40</span><span class="x">No surcharge</span></div>
+<div class="tr first"><span class="s">Over $112,000</span><span class="j">Over $224,000</span><span class="pb tnum">$293.10</span><span class="x"><span class="bar" style="width:34px"></span><span class="amt tnum">$1,004</span></span></div>
+<div class="tr "><span class="s">Over $141,000</span><span class="j">Over $282,000</span><span class="pb tnum">$418.80</span><span class="x"><span class="bar" style="width:72px"></span><span class="amt tnum">$2,513</span></span></div>
+<div class="tr "><span class="s">Over $177,000</span><span class="j">Over $354,000</span><span class="pb tnum">$544.40</span><span class="x"><span class="bar" style="width:110px"></span><span class="amt tnum">$4,020</span></span></div>
+<div class="tr "><span class="s">Over $212,000</span><span class="j">Over $424,000</span><span class="pb tnum">$670.00</span><span class="x"><span class="bar" style="width:147px"></span><span class="amt tnum">$5,527</span></span></div>
+<div class="tr "><span class="s">$500,000 and up</span><span class="j">$750,000 and up</span><span class="pb tnum">$711.80</span><span class="x"><span class="bar" style="width:160px"></span><span class="amt tnum">$6,029</span></span></div>
+</div>
+<div class="pair">
+<div class="box"><div class="bl">The cliff</div><div class="bt">Single at $112,000 pays $209.40. One dollar more: <b>$293.10</b> a month all year.</div></div>
+<div class="box"><div class="bl">Look-back</div><div class="bt">2025 income sets 2027. Your 2026 income, closing Dec. 31, sets 2028.</div></div>
+</div>
+<div class="pay"><div class="bl">If your income dropped since 2025</div><div class="bt">Ask Social Security to use the newer year with Form SSA-44 after marriage, divorce, a spouse's death, work stopping or cut back, or a lost pension. A Roth conversion or home sale doesn't qualify.</div></div>
+<p class="src">Drug coverage adds its own surcharge at each tier. Married filing separately: different tiers. MAGI is AGI plus tax-exempt interest. Sources: CMS 2027 Part B premium notice (Federal Register); SSA Form SSA-44. Checked Dec. 10, 2026.</p>
+</main>
+<footer class="footer">
+            <div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+                <span class="footer-text">thewaystowealth.com</span>
+                <span class="footer-div">|</span>
+                <span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+            </div>
+            <div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+        </footer>
+</div></body></html>
