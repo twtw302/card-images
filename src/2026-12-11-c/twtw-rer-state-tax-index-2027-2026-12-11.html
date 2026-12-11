@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>state tax index</title><style>
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* FOOTER HEADSHOT (v15.10, October 22, 2026): R.J.'s real photo, full color,
+       58px circle, left of the domain line. Standing on every TWTW card. */
+    .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }
+
+
+
+.content{padding:24px 40px 0 40px}
+main.content h1.headline{font-size:66px;line-height:1.0;letter-spacing:-1.8px;margin-bottom:12px}
+.framing{font-size:22px;line-height:1.3;margin-bottom:14px;max-width:none}
+.framing b{color:var(--navy)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;flex-shrink:0}
+.t{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-card);font-variant-numeric:lining-nums tabular-nums}
+.t th{background:var(--navy);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.8px;padding:9px 2px;text-align:center}
+.t th.st{text-align:left;padding-left:4px}
+.t td{font-size:16px;color:var(--ink-soft);text-align:center;padding:0 1px;height:28.6px}
+.t tbody tr:nth-child(even){background:#f4f6fa}
+.t td.rk{font-family:var(--font-display);font-weight:700;color:var(--navy);font-size:19px;text-align:right;width:34px;padding-right:6px}
+.t td.st{text-align:left;font-weight:700;color:var(--navy);font-size:18.5px;white-space:nowrap;padding-left:4px}
+.c{display:inline-block;min-width:40px;border-radius:7px;padding:1px 0}
+.c.hi{background:#e3ecf5;color:#3e74b4;font-weight:700}
+.c.lo{background:#fbe3e6;color:var(--red);font-weight:700}
+.leg{display:flex;gap:16px;align-items:center;font-size:16px;color:var(--ink-soft);margin:12px 0 6px;flex-shrink:0}
+.leg .c{min-width:56px;text-align:center}
+.src{font-size:14.5px;color:#5b6478;line-height:1.35;flex-shrink:0}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Taxes</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">How All 50 States Rank</span><span class="hl">on Income, Sales, Property,</span><span class="hl">and Business Taxes</span></h1>
+<p class="framing">The Tax Foundation's 2027 index ranks how each state <b>structures</b> its taxes, not what residents pay. Read the column for the tax you pay most.</p>
+<div class="grid"><table class="t"><thead><tr><th class="rk"></th><th class="st">STATE</th><th>CORP.</th><th>INCOME</th><th>SALES</th><th>PROP.</th><th>UNEMP.</th></tr></thead><tbody><tr><td class="rk">1</td><td class="st">Wyoming</td><td><span class="c hi">1</span></td><td><span class="c hi">1</span></td><td><span class="c hi">6</span></td><td><span class="c ">39</span></td><td><span class="c ">33</span></td></tr><tr><td class="rk">2</td><td class="st">South Dakota</td><td><span class="c hi">1</span></td><td><span class="c hi">1</span></td><td><span class="c ">31</span></td><td><span class="c ">15</span></td><td><span class="c ">19</span></td></tr><tr><td class="rk">3</td><td class="st">Alaska</td><td><span class="c ">33</span></td><td><span class="c hi">1</span></td><td><span class="c hi">5</span></td><td><span class="c ">27</span></td><td><span class="c lo">50</span></td></tr><tr><td class="rk">4</td><td class="st">Florida</td><td><span class="c ">25</span></td><td><span class="c hi">1</span></td><td><span class="c ">16</span></td><td><span class="c ">21</span></td><td><span class="c hi">9</span></td></tr><tr><td class="rk">5</td><td class="st">Texas</td><td><span class="c lo">46</span></td><td><span class="c hi">1</span></td><td><span class="c ">35</span></td><td><span class="c ">34</span></td><td><span class="c ">31</span></td></tr><tr><td class="rk">6</td><td class="st">New Hampshire</td><td><span class="c ">38</span></td><td><span class="c hi">8</span></td><td><span class="c hi">1</span></td><td><span class="c lo">44</span></td><td><span class="c ">25</span></td></tr><tr><td class="rk">7</td><td class="st">Montana</td><td><span class="c ">18</span></td><td><span class="c ">21</span></td><td><span class="c hi">3</span></td><td><span class="c ">20</span></td><td><span class="c ">28</span></td></tr><tr><td class="rk">8</td><td class="st">Tennessee</td><td><span class="c lo">48</span></td><td><span class="c hi">1</span></td><td><span class="c lo">45</span></td><td><span class="c ">23</span></td><td><span class="c ">16</span></td></tr><tr><td class="rk">9</td><td class="st">Missouri</td><td><span class="c hi">3</span></td><td><span class="c ">12</span></td><td><span class="c ">26</span></td><td><span class="c ">13</span></td><td><span class="c hi">7</span></td></tr><tr><td class="rk">10</td><td class="st">Utah</td><td><span class="c hi">8</span></td><td><span class="c hi">10</span></td><td><span class="c ">22</span></td><td><span class="c ">12</span></td><td><span class="c ">29</span></td></tr><tr><td class="rk">11</td><td class="st">North Carolina</td><td><span class="c hi">4</span></td><td><span class="c ">19</span></td><td><span class="c ">12</span></td><td><span class="c ">16</span></td><td><span class="c hi">6</span></td></tr><tr><td class="rk">12</td><td class="st">North Dakota</td><td><span class="c hi">7</span></td><td><span class="c ">23</span></td><td><span class="c ">17</span></td><td><span class="c hi">7</span></td><td><span class="c ">13</span></td></tr><tr><td class="rk">13</td><td class="st">Idaho</td><td><span class="c ">22</span></td><td><span class="c ">25</span></td><td><span class="c hi">8</span></td><td><span class="c hi">1</span></td><td><span class="c ">37</span></td></tr><tr><td class="rk">14</td><td class="st">Indiana</td><td><span class="c ">11</span></td><td><span class="c ">28</span></td><td><span class="c ">15</span></td><td><span class="c hi">4</span></td><td><span class="c ">14</span></td></tr><tr><td class="rk">15</td><td class="st">Oklahoma</td><td><span class="c hi">5</span></td><td><span class="c ">15</span></td><td><span class="c ">34</span></td><td><span class="c hi">9</span></td><td><span class="c hi">3</span></td></tr><tr><td class="rk">16</td><td class="st">Nebraska</td><td><span class="c hi">9</span></td><td><span class="c ">13</span></td><td><span class="c ">14</span></td><td><span class="c lo">42</span></td><td><span class="c hi">4</span></td></tr><tr><td class="rk">17</td><td class="st">Arizona</td><td><span class="c ">20</span></td><td><span class="c ">14</span></td><td><span class="c ">40</span></td><td><span class="c hi">8</span></td><td><span class="c hi">1</span></td></tr><tr><td class="rk">18</td><td class="st">Iowa</td><td><span class="c ">17</span></td><td><span class="c ">18</span></td><td><span class="c hi">10</span></td><td><span class="c ">35</span></td><td><span class="c ">30</span></td></tr><tr><td class="rk">19</td><td class="st">Kansas</td><td><span class="c ">15</span></td><td><span class="c ">22</span></td><td><span class="c ">23</span></td><td><span class="c ">31</span></td><td><span class="c hi">5</span></td></tr><tr><td class="rk">20</td><td class="st">Wisconsin</td><td><span class="c ">28</span></td><td><span class="c ">39</span></td><td><span class="c hi">7</span></td><td><span class="c hi">6</span></td><td><span class="c ">32</span></td></tr><tr><td class="rk">21</td><td class="st">Nevada</td><td><span class="c ">36</span></td><td><span class="c hi">7</span></td><td><span class="c lo">41</span></td><td><span class="c hi">10</span></td><td><span class="c lo">47</span></td></tr><tr><td class="rk">22</td><td class="st">Delaware</td><td><span class="c lo">50</span></td><td><span class="c ">37</span></td><td><span class="c hi">2</span></td><td><span class="c hi">3</span></td><td><span class="c hi">2</span></td></tr><tr><td class="rk">23</td><td class="st">Louisiana</td><td><span class="c hi">10</span></td><td><span class="c hi">9</span></td><td><span class="c lo">49</span></td><td><span class="c ">14</span></td><td><span class="c hi">8</span></td></tr><tr><td class="rk">24</td><td class="st">Georgia</td><td><span class="c ">16</span></td><td><span class="c ">16</span></td><td><span class="c ">21</span></td><td><span class="c ">37</span></td><td><span class="c ">20</span></td></tr><tr><td class="rk">25</td><td class="st">Michigan</td><td><span class="c ">26</span></td><td><span class="c ">30</span></td><td><span class="c hi">9</span></td><td><span class="c ">29</span></td><td><span class="c ">27</span></td></tr></tbody></table><table class="t"><thead><tr><th class="rk"></th><th class="st">STATE</th><th>CORP.</th><th>INCOME</th><th>SALES</th><th>PROP.</th><th>UNEMP.</th></tr></thead><tbody><tr><td class="rk">26</td><td class="st">Kentucky</td><td><span class="c ">27</span></td><td><span class="c ">17</span></td><td><span class="c ">19</span></td><td><span class="c ">26</span></td><td><span class="c ">34</span></td></tr><tr><td class="rk">27</td><td class="st">Mississippi</td><td><span class="c hi">6</span></td><td><span class="c ">29</span></td><td><span class="c ">25</span></td><td><span class="c ">38</span></td><td><span class="c ">11</span></td></tr><tr><td class="rk">28</td><td class="st">New Mexico</td><td><span class="c ">14</span></td><td><span class="c ">35</span></td><td><span class="c lo">46</span></td><td><span class="c hi">2</span></td><td><span class="c ">17</span></td></tr><tr><td class="rk">29</td><td class="st">West Virginia</td><td><span class="c ">23</span></td><td><span class="c ">24</span></td><td><span class="c ">33</span></td><td><span class="c ">22</span></td><td><span class="c ">23</span></td></tr><tr><td class="rk">30</td><td class="st">Pennsylvania</td><td><span class="c ">35</span></td><td><span class="c ">34</span></td><td><span class="c ">18</span></td><td><span class="c ">11</span></td><td><span class="c ">35</span></td></tr><tr><td class="rk">31</td><td class="st">Virginia</td><td><span class="c ">24</span></td><td><span class="c ">38</span></td><td><span class="c ">13</span></td><td><span class="c ">30</span></td><td><span class="c ">36</span></td></tr><tr><td class="rk">32</td><td class="st">Arkansas</td><td><span class="c ">19</span></td><td><span class="c ">32</span></td><td><span class="c lo">42</span></td><td><span class="c ">17</span></td><td><span class="c hi">10</span></td></tr><tr><td class="rk">33</td><td class="st">Colorado</td><td><span class="c ">12</span></td><td><span class="c ">20</span></td><td><span class="c ">38</span></td><td><span class="c ">33</span></td><td><span class="c ">40</span></td></tr><tr><td class="rk">34</td><td class="st">South Carolina</td><td><span class="c ">21</span></td><td><span class="c ">27</span></td><td><span class="c ">28</span></td><td><span class="c ">40</span></td><td><span class="c ">26</span></td></tr><tr><td class="rk">35</td><td class="st">Alabama</td><td><span class="c ">13</span></td><td><span class="c ">31</span></td><td><span class="c lo">48</span></td><td><span class="c ">24</span></td><td><span class="c ">18</span></td></tr><tr><td class="rk">36</td><td class="st">Ohio</td><td><span class="c lo">45</span></td><td><span class="c ">33</span></td><td><span class="c lo">44</span></td><td><span class="c hi">5</span></td><td><span class="c ">15</span></td></tr><tr><td class="rk">37</td><td class="st">Oregon</td><td><span class="c lo">49</span></td><td><span class="c lo">44</span></td><td><span class="c hi">4</span></td><td><span class="c ">32</span></td><td><span class="c lo">43</span></td></tr><tr><td class="rk">38</td><td class="st">Illinois</td><td><span class="c lo">43</span></td><td><span class="c ">11</span></td><td><span class="c lo">43</span></td><td><span class="c lo">45</span></td><td><span class="c lo">42</span></td></tr><tr><td class="rk">39</td><td class="st">Rhode Island</td><td><span class="c ">37</span></td><td><span class="c ">26</span></td><td><span class="c ">30</span></td><td><span class="c lo">43</span></td><td><span class="c lo">48</span></td></tr><tr><td class="rk">40</td><td class="st">Maine</td><td><span class="c lo">42</span></td><td><span class="c lo">42</span></td><td><span class="c ">11</span></td><td><span class="c lo">46</span></td><td><span class="c ">21</span></td></tr><tr><td class="rk">41</td><td class="st">Minnesota</td><td><span class="c lo">41</span></td><td><span class="c lo">41</span></td><td><span class="c ">32</span></td><td><span class="c ">25</span></td><td><span class="c lo">44</span></td></tr><tr><td class="rk">42</td><td class="st">Vermont</td><td><span class="c ">40</span></td><td><span class="c ">40</span></td><td><span class="c ">29</span></td><td><span class="c lo">50</span></td><td><span class="c ">12</span></td></tr><tr><td class="rk">43</td><td class="st">Hawaii</td><td><span class="c ">29</span></td><td><span class="c lo">46</span></td><td><span class="c ">37</span></td><td><span class="c ">19</span></td><td><span class="c ">39</span></td></tr><tr><td class="rk">44</td><td class="st">Maryland</td><td><span class="c ">34</span></td><td><span class="c lo">47</span></td><td><span class="c ">36</span></td><td><span class="c ">36</span></td><td><span class="c ">22</span></td></tr><tr><td class="rk">45</td><td class="st">Massachusetts</td><td><span class="c ">32</span></td><td><span class="c lo">43</span></td><td><span class="c ">24</span></td><td><span class="c lo">48</span></td><td><span class="c lo">46</span></td></tr><tr><td class="rk">46</td><td class="st">Connecticut</td><td><span class="c ">30</span></td><td><span class="c lo">45</span></td><td><span class="c ">20</span></td><td><span class="c lo">49</span></td><td><span class="c ">38</span></td></tr><tr><td class="rk">47</td><td class="st">Washington</td><td><span class="c lo">47</span></td><td><span class="c ">36</span></td><td><span class="c lo">50</span></td><td><span class="c ">18</span></td><td><span class="c lo">49</span></td></tr><tr><td class="rk">48</td><td class="st">New Jersey</td><td><span class="c lo">44</span></td><td><span class="c lo">48</span></td><td><span class="c ">27</span></td><td><span class="c lo">41</span></td><td><span class="c lo">45</span></td></tr><tr><td class="rk">49</td><td class="st">California</td><td><span class="c ">39</span></td><td><span class="c lo">49</span></td><td><span class="c lo">47</span></td><td><span class="c ">28</span></td><td><span class="c ">24</span></td></tr><tr><td class="rk">50</td><td class="st">New York</td><td><span class="c ">31</span></td><td><span class="c lo">50</span></td><td><span class="c ">39</span></td><td><span class="c lo">47</span></td><td><span class="c lo">41</span></td></tr></tbody></table></div>
+<div class="leg"><span class="c hi">1-10</span>Top 10 in that tax<span class="c lo">41-50</span>Bottom 10 in that tax<span>No tax there ranks 1. DC would be 47th.</span></div>
+<p class="src">Source: Tax Foundation, 2027 State Tax Competitiveness Index, Table 1; tax systems as of July 1, 2026. Corp. (corporate) and Unemp. (unemployment insurance) fall mostly on businesses. Component ranks do not average to the overall rank. Checked Dec. 11, 2026.</p>
+</main>
+<footer class="footer">
+<div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+<span class="footer-text">thewaystowealth.com</span>
+<span class="footer-div">|</span>
+<span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+</div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+</footer>
+</div></body></html>

@@ -1,0 +1,25 @@
+DECEMBER 11, 2026, 2:38 PM Refresh build C, run C (page | row | date | status | note). Companion to claude/repost-pool-status.md; fold in. 30-day spacing (R.J., Dec 1).
+Source: a fresh pull of both pages' posts sent Nov 6 to Nov 18 with metrics (200 TWTW, median 25,103; 100 RJ, median 10,281 Buffer impressions), so every row can run inside the next 7 days or just after; screened against ledger-working.csv promise keys and headlines, today's 4:50 and run B status files, the Dec 9 and Dec 10 run C files, and Buffer's scheduled posts Dec 11 to 18 on both pages (by caption words).
+Screened out before claiming: TW Trump Account mandatory enrollment 6af237bd (dated news, Trump Account cards scheduled Dec 16 and built today); TW gift the house vs step-up 6af61614 (gift-house 2027 card scheduled Dec 17); TW 2026 vs 2027 brackets 6af22334 (brackets card Dec 15); TW 2027 tax agenda 6af9a836 (bills not yet law); TW IP PIN tool 6afa091c (dated, passed); TW HSBC $2.6 million 6afb33b0 (self-reported survey carries the post); RJ FAA ground stop 6af780f6 and Optimizely malware 6afc5107 (one-time news); RJ sales tax ranked 6afb3401 (TWTW grocery sales tax card Dec 10, too close across pages); RJ airport programs 6af223f7 (refreshed Dec 10); all other top rows already refreshed or scheduled (ledger rows Dec 3 to Dec 11).
+CLAIMED about 3:10 PM, before any build:
+TW | buffer 6af76732 (7 Debts a Parent Leaves, and Who Still Owes Each One; sent Nov 15, 485,327; opens Dec 15) | 2026-12-11 | CLAIMED | run C worker 1
+TW | buffer 6af312c4 (How All 50 States Rank on Income, Sales, Property Tax, Tax Foundation 2027 index; sent Nov 14, 357,538; opens Dec 14) | 2026-12-11 | CLAIMED | run C worker 1
+TW | buffer 6af22373 (Same $120,000 in Retirement: $7,192 of Federal Tax or $0; sent Nov 16, 113,087; opens Dec 16) | 2026-12-11 | CLAIMED | run C worker 2
+TW | buffer 6af1fd48 (8 Things to Do Before You Claim Social Security; sent Nov 12, 64,234; opens Dec 12) | 2026-12-11 | CLAIMED | run C worker 2
+TW | buffer 6afc7b52 (Gray Divorce: How Retirement Accounts Get Split; sent Nov 19, 117,858; opens Dec 19) | 2026-12-11 | CLAIMED | run C worker 2
+RJ | buffer 6af49df7 (PSA: Never Call a Customer Service Number From a Search; sent Nov 12, 76,763; opens Dec 12) | 2026-12-11 | CLAIMED | run C worker 3
+RJ | buffer 6afc4f07 (The 6 Main Types of Home Internet; sent Nov 18, 37,565; opens Dec 18) | 2026-12-11 | CLAIMED | run C worker 3
+RJ | buffer 6af707bf (5 Pay Rules for Anyone Working Over the Holidays; sent Nov 14, 18,878; opens Dec 14) | 2026-12-11 | CLAIMED | run C worker 4
+RJ | buffer 6af0d0b19214322f6872cc73 (At a Gas Pump or ATM, Tap the Card; sent Nov 11, 17,681; opens Dec 11) | 2026-12-11 | CLAIMED | run C worker 4
+RJ | buffer 6af4c70a (5 Questions Car Dealers Hope You Don't Ask; sent Nov 12, 17,117; opens Dec 12) | 2026-12-11 | CLAIMED | run C worker 4
+Final statuses about 3:40 PM (captions claude/rer-captions-2026-12-11-c.md, ledger claude/ledger/2026-12-11-rerun-c.csv, log claude/rerun-log-2026-12-11-c.md, HTML in the project with __FACE__ and in twtw302/card-images src/2026-12-11-c/). 10 built, none dropped.
+TW | 6af76732 | REFRESH TW-20261211-RER-12 LIGHT SMALL-TWEAK RESTRICTED (first-step box: send collectors to the executor; framing line; source dated); earliest 2026-12-15; IG YES; mortgage and car-loan rows SECONDARY ONLY
+TW | 6af312c4 | REFRESH TW-20261211-RER-13 FULL SMALL-TWEAK BROAD (all 300 ranks matched to Tax Foundation 2027 Table 1; legend and framing line new); earliest 2026-12-14; IG YES; cell text 16 to 18.5px as on the original
+TW | 6af22373 | REFRESH TW-20261211-RER-14 FULL SMALL-TWEAK (2027 figures per Rev. Proc. 2026-35 hold at $7,192; new 2026-return band $7,340 or $0); earliest 2026-12-16; IG NO; $1,650 extra deduction SECONDARY ONLY
+TW | 6af1fd48 | REFRESH TW-20261211-RER-15 FULL SMALL-TWEAK (2027 earnings test $25,560 / $67,920 replaces 2026 limits); earliest 2026-12-19; IG NO; four claims SECONDARY ONLY
+TW | 6afc7b52 | REFRESH TW-20261211-RER-16 FULL (old chrome to current; unsourced "4 in 10" line replaced with BGSU 1 in 10 aged 65+; DFAS deadline cut); earliest 2026-12-19; IG NO; three SS points SECONDARY ONLY
+RJ | 6af49df7 | REFRESH RJ-20261211-RER-09 FULL SMALL-TWEAK RESTRICTED (PSA pill dropped; look-alike site row; relief panel at LEAD size; FTC $3.5B 2025); earliest 2026-12-16; IG YES
+RJ | 6afc4f07 | REFRESH RJ-20261211-RER-10 FULL SMALL-TWEAK BROAD (5G lag range widened to T-Mobile's current page; FCC July 2026 label order in caption); earliest 2026-12-18; IG YES; Starlink 26 ms SECONDARY ONLY
+RJ | 6af707bf | REFRESH RJ-20261211-RER-11 LIGHT SMALL-TWEAK (Christmas and New Year's shifts pill and step band); earliest 2026-12-14; IG YES; 29 CFR 541.602 row SECONDARY ONLY
+RJ | 6af0d0b1 | REFRESH RJ-20261211-RER-12 FULL SMALL-TWEAK RESTRICTED (5 steps at the pump from the FBI page; Reg E 60-day line); earliest 2026-12-16; IG YES; $50 credit cap SECONDARY ONLY; never adjacent to RJ-RER-09
+RJ | 6af4c70a | REFRESH RJ-20261211-RER-13 FULL SMALL-TWEAK (R.J.'s 20/4/10 rule from his own caption as a band; loan math recomputed, $3,124 holds); earliest 2026-12-16; IG YES
