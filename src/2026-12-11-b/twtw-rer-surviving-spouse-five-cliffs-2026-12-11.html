@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>surviving spouse</title><style>
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* FOOTER HEADSHOT (v15.10, October 22, 2026): R.J.'s real photo, full color,
+       58px circle, left of the domain line. Standing on every TWTW card. */
+    .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }
+
+
+.content{padding:30px 52px 0 52px}
+main.content h1.headline{font-size:70px;line-height:1.04;letter-spacing:-2px;margin-bottom:14px}
+.framing{font-size:26px;margin-bottom:20px;max-width:none}
+.tbl{background:#fff;border:1px solid var(--hairline);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-card);margin-bottom:16px;flex-shrink:0}
+.tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--hairline)}
+.tr>div{padding:12px 22px;font-size:23px;color:var(--ink-soft);line-height:1.25}
+.tr>div:last-child{background:#fcf2f3}
+.tr b{color:var(--navy)}
+.tr>div:last-child b{color:var(--red)}
+.th{background:var(--navy);border-top:0}
+.th>div,.th>div:last-child{background:var(--navy);color:#fff;font-size:17px;font-weight:700;letter-spacing:1.6px;padding:12px 22px}
+.big{font-family:var(--font-display);font-size:33px;font-weight:700;color:var(--navy);font-variant-numeric:lining-nums tabular-nums}
+.tr>div:last-child .big{color:var(--red)}
+.act{border:2px solid var(--red);border-radius:18px;padding:14px 24px 10px;margin-bottom:14px;background:#fff;flex-shrink:0}
+.act .k{font-size:17px;font-weight:700;color:var(--red);letter-spacing:1.6px;margin-bottom:6px}
+.ai{display:flex;gap:16px;margin-bottom:8px}
+.ai .n{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--red);width:20px;flex-shrink:0;line-height:1.2}
+.ai p{font-size:26px;line-height:1.26;color:var(--ink-soft)}
+.ai p b{color:var(--navy)}
+.pay{background:linear-gradient(160deg,#313c62,#222b48);border-radius:18px;padding:14px 28px;margin-bottom:10px;flex-shrink:0}
+.pay .k{font-size:17px;font-weight:700;color:#f0c9ce;letter-spacing:1.6px;margin-bottom:4px}
+.pay p{font-size:26px;color:#fff;line-height:1.3;font-weight:500}
+.src{font-size:15px;color:#5b6478;line-height:1.35;flex-shrink:0}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Estate</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">5 Cliffs the Surviving Spouse</span><span class="hl">Doesn't See Coming</span></h1>
+<p class="framing">The survivor keeps the assets, not the joint rules. The 2027 numbers, and the steps for the first year.</p>
+<div class="tbl">
+<div class="tr th"><div>BOTH SPOUSES ALIVE</div><div>SURVIVING SPOUSE</div></div>
+<div class="tr"><div><b>Joint:</b> 22% tax above <span class="big">$104,050</span></div><div><b>Single:</b> 22% tax above <span class="big">$52,025</span>*</div></div>
+<div class="tr"><div>IRMAA line: <span class="big">$224,000</span></div><div>Line for one filer: <span class="big">$112,000</span></div></div>
+<div class="tr"><div><b>Two</b> Social Security checks</div><div><b>Larger check only;</b> smaller one stops</div></div>
+<div class="tr"><div>Estate exemption: <b>$30M</b> together</div><div><b>Form 706</b> needed to keep both</div></div>
+<div class="tr"><div><b>Joint</b> property titling</div><div><b>Re-title</b> for the second-death plan</div></div>
+</div>
+<div class="act"><div class="k">FIRST-YEAR STEPS</div>
+<div class="ai"><span class="n">1</span><p><b>File Form 706 within 9 months</b> to keep the unused exemption. Estates under the filing line get up to 5 years.</p></div>
+<div class="ai"><span class="n">2</span><p><b>Update beneficiaries</b> on every account and policy that still names the spouse who died.</p></div>
+<div class="ai"><span class="n">3</span><p><b>Selling the house?</b> Within 2 years of the death, up to <b>$500,000</b> of gain can still be tax free, not $250,000.</p></div>
+</div>
+<div class="pay"><div class="k">THE GOOD NEWS</div><p>None of this has to happen in the first week. The year of death is still a joint return, so the first year is the window.</p></div>
+<p class="src">*With a dependent child, a qualifying surviving spouse keeps joint rates 2 more years. $30M: 2026, $15M each ($15.48M each in 2027). Sources: IRS Rev. Proc. 2026-35, 2022-32; CMS 2027 Part B notice; SSA; 26 U.S.C. 121(b)(4); IRS Pub. 501. Checked Dec. 11, 2026.</p>
+</main>
+<footer class="footer">
+<div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+<span class="footer-text">thewaystowealth.com</span>
+<span class="footer-div">|</span>
+<span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+</div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+</footer>
+</div></body></html>

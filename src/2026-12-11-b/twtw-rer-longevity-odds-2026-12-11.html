@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>longevity odds</title><style>
+    /* TWTW MASTER SKELETON v4.3, the footer headshot (October 22, 2026):
+       .rj-face is standing on every TWTW card (Creation System v15.10, 7.2).
+       ---- v4.2 notes follow ----
+       TWTW MASTER SKELETON v4.2, the geometry pass
+       Change from v4.1: the .hl nowrap headline convention (v6.6 G1) is
+       baked in. Author every headline line as its own .hl span; the CSS
+       below enforces the hand-set break as the only wrap. Everything
+       else is identical to v4.1.
+       ---- v4.1 notes follow ----
+       TWTW MASTER SKELETON v4.1, the unified-architecture pass
+       Changes from v4.0:
+       1. ONE comparison architecture: thesis + detail rows merged into two
+          full-height program columns; each program is named exactly once
+       2. The vs. coin overlaps the seam between the columns (bound, not floating)
+       3. Line-wrap parity enforced row by row (copy edited to match)
+       4. Kicker lives inside the strip header (no floating chip axis)
+       5. Value hierarchy: the hero statement is the column anchor
+       6. Corner washes raised to a visible register */
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+
+    /* THE UNIFIED COMPARISON: one architecture, two program columns,
+       the coin bound to the seam. Each program named exactly once. */
+    .compare {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-bottom: 30px;
+    }
+
+    .col {
+        background: var(--card);
+        border: 1px solid var(--hairline);
+        border-radius: var(--r-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-hero);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .col-strip {
+        background: linear-gradient(180deg, var(--ink-wash) 0%, var(--ink-wash-deep) 100%);
+        padding: 14px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .col-name {
+        font-family: var(--font-display);
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--navy);
+        letter-spacing: -0.3px;
+    }
+
+    .col-kicker {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        opacity: 0.72;
+    }
+
+    .col-hero {
+        padding: 26px 30px 24px;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .hero-main {
+        font-family: var(--font-display);
+        font-size: 60px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -1.2px;
+    }
+
+    .hero-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.28;
+        margin-top: 10px;
+    }
+
+    .col-rows { padding: 18px 30px 24px; }
+
+    .row {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid rgba(229,226,220,0.74);
+    }
+
+    .row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+
+    .row-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+    }
+
+    .row-label {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--slate);
+        text-transform: uppercase;
+        letter-spacing: 0.75px;
+    }
+
+    .row-value {
+        font-family: var(--font-display);
+        font-size: 31px;
+        font-weight: 700;
+        color: var(--navy);
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .row-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.26;
+        margin-top: 5px;
+    }
+
+    .vs-coin {
+        position: absolute;
+        left: 50%;
+        top: 128px;
+        transform: translateX(-50%);
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        background: linear-gradient(160deg, #313c62 0%, #222b48 100%);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        box-shadow: inset 0 0 0 1px rgba(250,249,247,0.16), 0 0 0 7px var(--cream), var(--shadow-dark);
+        z-index: 2;
+    }
+
+    .takeaway {
+        position: relative;
+        background: var(--soft-fill);
+        border-radius: var(--r-sm);
+        padding: 24px 30px 24px 38px;
+        margin-bottom: 12px;
+    }
+
+    .takeaway::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 18px;
+        bottom: 18px;
+        width: 5px;
+        border-radius: 99px;
+        background: var(--navy);
+    }
+
+    .takeaway-label {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.45px;
+        margin-bottom: 7px;
+    }
+
+    .takeaway-text {
+        font-size: 26px;
+        font-weight: 500;
+        color: var(--navy);
+        line-height: 1.32;
+    }
+
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+        .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }
+.content{padding:30px 48px 0 48px}
+main.content h1.headline{font-size:78px;line-height:1.0;letter-spacing:-2px;margin:0 0 12px -3px}
+.framing{font-size:27px;margin-bottom:16px;max-width:none}
+.framing b{color:var(--navy);font-weight:700}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:18px;flex-shrink:0}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--hairline);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-card);font-variant-numeric:lining-nums tabular-nums}
+th{background:var(--ink-wash);font-size:12.5px;font-weight:700;color:var(--slate);letter-spacing:1px;padding:3px 0 2px;text-align:center}
+th.g{font-family:var(--font-display);font-size:19px;color:var(--navy);letter-spacing:2px;padding-top:6px}
+th.a{font-size:12.5px;line-height:1.3;text-align:left;padding-left:10px}
+th.w,td.w{border-left:2px solid #d3d9e6}
+td{font-size:22px;font-weight:700;color:var(--navy);text-align:center;padding:0;height:29px;line-height:29px;border-top:1px solid #efece7}
+td.a{font-family:var(--font-display);font-weight:700;text-align:left;padding-left:12px;color:var(--navy)}
+td.h{background:#cfdcee}
+td.m{background:#eaeff7}
+tr.f td{border-top:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);font-size:23px}
+tr.f td.a{background:var(--navy);color:var(--cream)}
+.legend{display:flex;justify-content:center;gap:30px;margin:9px 0 11px;font-size:18px;font-weight:600;color:var(--ink-soft);flex-shrink:0}
+.legend i{display:inline-block;width:30px;height:18px;border-radius:4px;vertical-align:-3px;margin-right:8px;border:1px solid #dde2ec}
+.hero{display:flex;align-items:center;gap:22px;background:var(--navy);border-radius:14px;padding:12px 26px;margin-bottom:10px;flex-shrink:0}
+.hero .lab{font-size:23px;font-weight:600;color:#dfe3ee;line-height:1.25;flex:1}
+.hero .lab b{color:var(--cream);font-size:26px}
+.hero .n{text-align:center}
+.hero .n b{display:block;font-family:var(--font-display);font-size:54px;line-height:1;color:var(--cream);font-variant-numeric:lining-nums tabular-nums}
+.hero .n span{font-size:14px;font-weight:700;letter-spacing:1.6px;color:#aab2c8}
+.src{font-size:14px;color:#5b6478;line-height:1.35;flex-shrink:0}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Retirement</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">Your Odds of Reaching</span><span class="hl">85, 90, and 95, From</span><span class="hl">the Age You Are Now</span></h1>
+<p class="framing">Find your age. <b>The older you already are, the better your odds.</b></p>
+<div class="tables"><table><thead><tr><th class="a" rowspan="2">AGE<br>NOW</th><th colspan="3" class="g">MEN</th><th colspan="3" class="g w">WOMEN</th></tr><tr><th>TO 85</th><th>TO 90</th><th>TO 95</th><th class="w">TO 85</th><th>TO 90</th><th>TO 95</th></tr></thead><tbody><tr><td class="a">50</td><td class="m">39%</td><td class="">21%</td><td class="">7%</td><td class="h w">52%</td><td class="m">32%</td><td class="">13%</td></tr><tr><td class="a">51</td><td class="m">39%</td><td class="">21%</td><td class="">7%</td><td class="h w">52%</td><td class="m">32%</td><td class="">13%</td></tr><tr><td class="a">52</td><td class="m">39%</td><td class="">21%</td><td class="">7%</td><td class="h w">52%</td><td class="m">32%</td><td class="">13%</td></tr><tr><td class="a">53</td><td class="m">40%</td><td class="">21%</td><td class="">7%</td><td class="h w">52%</td><td class="m">32%</td><td class="">13%</td></tr><tr><td class="a">54</td><td class="m">40%</td><td class="">21%</td><td class="">7%</td><td class="h w">53%</td><td class="m">32%</td><td class="">13%</td></tr><tr><td class="a">55</td><td class="m">40%</td><td class="">22%</td><td class="">7%</td><td class="h w">53%</td><td class="m">33%</td><td class="">13%</td></tr><tr><td class="a">56</td><td class="m">40%</td><td class="">22%</td><td class="">7%</td><td class="h w">53%</td><td class="m">33%</td><td class="">14%</td></tr><tr><td class="a">57</td><td class="m">41%</td><td class="">22%</td><td class="">7%</td><td class="h w">53%</td><td class="m">33%</td><td class="">14%</td></tr><tr><td class="a">58</td><td class="m">41%</td><td class="">22%</td><td class="">7%</td><td class="h w">54%</td><td class="m">33%</td><td class="">14%</td></tr><tr><td class="a">59</td><td class="m">42%</td><td class="">22%</td><td class="">7%</td><td class="h w">54%</td><td class="m">33%</td><td class="">14%</td></tr><tr><td class="a">60</td><td class="m">42%</td><td class="">23%</td><td class="">7%</td><td class="h w">54%</td><td class="m">33%</td><td class="">14%</td></tr><tr><td class="a">61</td><td class="m">43%</td><td class="">23%</td><td class="">8%</td><td class="h w">55%</td><td class="m">34%</td><td class="">14%</td></tr><tr><td class="a">62</td><td class="m">43%</td><td class="">23%</td><td class="">8%</td><td class="h w">55%</td><td class="m">34%</td><td class="">14%</td></tr><tr><td class="a">63</td><td class="m">44%</td><td class="">23%</td><td class="">8%</td><td class="h w">56%</td><td class="m">34%</td><td class="">14%</td></tr><tr><td class="a">64</td><td class="m">44%</td><td class="">24%</td><td class="">8%</td><td class="h w">56%</td><td class="m">35%</td><td class="">14%</td></tr><tr class="f"><td class="a">65</td><td class="m">45%</td><td class="">24%</td><td class="">8%</td><td class="h w">57%</td><td class="m">35%</td><td class="">14%</td></tr><tr><td class="a">66</td><td class="m">46%</td><td class="m">25%</td><td class="">8%</td><td class="h w">57%</td><td class="m">35%</td><td class="">15%</td></tr><tr><td class="a">67</td><td class="m">46%</td><td class="m">25%</td><td class="">8%</td><td class="h w">58%</td><td class="m">36%</td><td class="">15%</td></tr></tbody></table><table><thead><tr><th class="a" rowspan="2">AGE<br>NOW</th><th colspan="3" class="g">MEN</th><th colspan="3" class="g w">WOMEN</th></tr><tr><th>TO 85</th><th>TO 90</th><th>TO 95</th><th class="w">TO 85</th><th>TO 90</th><th>TO 95</th></tr></thead><tbody><tr><td class="a">68</td><td class="m">47%</td><td class="m">25%</td><td class="">8%</td><td class="h w">58%</td><td class="m">36%</td><td class="">15%</td></tr><tr><td class="a">69</td><td class="m">48%</td><td class="m">26%</td><td class="">9%</td><td class="h w">59%</td><td class="m">37%</td><td class="">15%</td></tr><tr><td class="a">70</td><td class="m">49%</td><td class="m">27%</td><td class="">9%</td><td class="h w">60%</td><td class="m">37%</td><td class="">15%</td></tr><tr><td class="a">71</td><td class="h">51%</td><td class="m">27%</td><td class="">9%</td><td class="h w">61%</td><td class="m">38%</td><td class="">16%</td></tr><tr><td class="a">72</td><td class="h">52%</td><td class="m">28%</td><td class="">9%</td><td class="h w">62%</td><td class="m">38%</td><td class="">16%</td></tr><tr><td class="a">73</td><td class="h">53%</td><td class="m">29%</td><td class="">9%</td><td class="h w">63%</td><td class="m">39%</td><td class="">16%</td></tr><tr><td class="a">74</td><td class="h">55%</td><td class="m">29%</td><td class="">10%</td><td class="h w">64%</td><td class="m">40%</td><td class="">16%</td></tr><tr><td class="a">75</td><td class="h">57%</td><td class="m">30%</td><td class="">10%</td><td class="h w">66%</td><td class="m">41%</td><td class="">17%</td></tr><tr><td class="a">76</td><td class="h">59%</td><td class="m">31%</td><td class="">10%</td><td class="h w">67%</td><td class="m">42%</td><td class="">17%</td></tr><tr><td class="a">77</td><td class="h">61%</td><td class="m">33%</td><td class="">11%</td><td class="h w">69%</td><td class="m">43%</td><td class="">18%</td></tr><tr><td class="a">78</td><td class="h">63%</td><td class="m">34%</td><td class="">11%</td><td class="h w">71%</td><td class="m">44%</td><td class="">18%</td></tr><tr><td class="a">79</td><td class="h">66%</td><td class="m">36%</td><td class="">12%</td><td class="h w">74%</td><td class="m">45%</td><td class="">19%</td></tr><tr><td class="a">80</td><td class="h">70%</td><td class="m">38%</td><td class="">12%</td><td class="h w">77%</td><td class="m">47%</td><td class="">20%</td></tr><tr><td class="a">81</td><td class="h">74%</td><td class="m">40%</td><td class="">13%</td><td class="h w">80%</td><td class="m">49%</td><td class="">20%</td></tr><tr><td class="a">82</td><td class="h">79%</td><td class="m">42%</td><td class="">14%</td><td class="h w">84%</td><td class="h">52%</td><td class="">21%</td></tr><tr><td class="a">83</td><td class="h">85%</td><td class="m">45%</td><td class="">15%</td><td class="h w">88%</td><td class="h">54%</td><td class="">22%</td></tr><tr><td class="a">84</td><td class="h">92%</td><td class="m">49%</td><td class="">16%</td><td class="h w">94%</td><td class="h">58%</td><td class="">24%</td></tr><tr><td class="a">85</td><td class="h">100%</td><td class="h">54%</td><td class="">18%</td><td class="h w">100%</td><td class="h">62%</td><td class="m">25%</td></tr></tbody></table></div>
+<div class="legend"><span><i style="background:#cfdcee"></i>50% or more</span><span><i style="background:#eaeff7"></i>25% to 49%</span><span><i style="background:#fff"></i>Under 25%</span></div>
+<div class="hero"><div class="lab"><b>Made it to 65?</b><br>Your odds of reaching 90</div><div class="n"><b>35%</b><span>WOMEN</span></div><div class="n"><b>24%</b><span>MEN</span></div></div>
+<div class="src">Source: Social Security Administration, Period Life Table 2023, as used in the 2026 Trustees Report. Each figure is the share of people alive at that age who reach 85, 90, or 95, computed from the table. Population averages from 2023 death rates, with no future improvement; not a forecast for one person. Checked Nov. 20, 2026.</div>
+</main>
+<footer class="footer">
+            <div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+                <span class="footer-text">thewaystowealth.com</span>
+                <span class="footer-div">|</span>
+                <span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+            </div>
+            <div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+        </footer>
+</div>
+</body></html>

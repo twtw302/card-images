@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>heirs</title><style>
+    /* TWTW MASTER SKELETON v4.3, the footer headshot (October 22, 2026):
+       .rj-face is standing on every TWTW card (Creation System v15.10, 7.2).
+       ---- v4.2 notes follow ----
+       TWTW MASTER SKELETON v4.2, the geometry pass
+       Change from v4.1: the .hl nowrap headline convention (v6.6 G1) is
+       baked in. Author every headline line as its own .hl span; the CSS
+       below enforces the hand-set break as the only wrap. Everything
+       else is identical to v4.1.
+       ---- v4.1 notes follow ----
+       TWTW MASTER SKELETON v4.1, the unified-architecture pass
+       Changes from v4.0:
+       1. ONE comparison architecture: thesis + detail rows merged into two
+          full-height program columns; each program is named exactly once
+       2. The vs. coin overlaps the seam between the columns (bound, not floating)
+       3. Line-wrap parity enforced row by row (copy edited to match)
+       4. Kicker lives inside the strip header (no floating chip axis)
+       5. Value hierarchy: the hero statement is the column anchor
+       6. Corner washes raised to a visible register */
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+
+    /* THE UNIFIED COMPARISON: one architecture, two program columns,
+       the coin bound to the seam. Each program named exactly once. */
+    .compare {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-bottom: 30px;
+    }
+
+    .col {
+        background: var(--card);
+        border: 1px solid var(--hairline);
+        border-radius: var(--r-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-hero);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .col-strip {
+        background: linear-gradient(180deg, var(--ink-wash) 0%, var(--ink-wash-deep) 100%);
+        padding: 14px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .col-name {
+        font-family: var(--font-display);
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--navy);
+        letter-spacing: -0.3px;
+    }
+
+    .col-kicker {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        opacity: 0.72;
+    }
+
+    .col-hero {
+        padding: 26px 30px 24px;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .hero-main {
+        font-family: var(--font-display);
+        font-size: 60px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -1.2px;
+    }
+
+    .hero-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.28;
+        margin-top: 10px;
+    }
+
+    .col-rows { padding: 18px 30px 24px; }
+
+    .row {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid rgba(229,226,220,0.74);
+    }
+
+    .row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+
+    .row-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+    }
+
+    .row-label {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--slate);
+        text-transform: uppercase;
+        letter-spacing: 0.75px;
+    }
+
+    .row-value {
+        font-family: var(--font-display);
+        font-size: 31px;
+        font-weight: 700;
+        color: var(--navy);
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .row-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.26;
+        margin-top: 5px;
+    }
+
+    .vs-coin {
+        position: absolute;
+        left: 50%;
+        top: 128px;
+        transform: translateX(-50%);
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        background: linear-gradient(160deg, #313c62 0%, #222b48 100%);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        box-shadow: inset 0 0 0 1px rgba(250,249,247,0.16), 0 0 0 7px var(--cream), var(--shadow-dark);
+        z-index: 2;
+    }
+
+    .takeaway {
+        position: relative;
+        background: var(--soft-fill);
+        border-radius: var(--r-sm);
+        padding: 24px 30px 24px 38px;
+        margin-bottom: 12px;
+    }
+
+    .takeaway::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 18px;
+        bottom: 18px;
+        width: 5px;
+        border-radius: 99px;
+        background: var(--navy);
+    }
+
+    .takeaway-label {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.45px;
+        margin-bottom: 7px;
+    }
+
+    .takeaway-text {
+        font-size: 26px;
+        font-weight: 500;
+        color: var(--navy);
+        line-height: 1.32;
+    }
+
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* FOOTER HEADSHOT (v15.10, October 22, 2026): R.J.'s real photo, full color,
+       58px circle, left of the domain line. Standing on every TWTW card. */
+    .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }
+
+
+.content{padding:28px 52px 0 52px}
+main.content h1.headline{font-size:80px;line-height:1.0;letter-spacing:-2px;margin-bottom:14px}
+.framing{font-size:26px;margin-bottom:16px;max-width:960px}
+.form{position:relative;background:#fff;border:2px solid #c9cdd8;border-radius:18px;padding:20px 26px 18px;box-shadow:var(--shadow-card);margin-bottom:14px;overflow:hidden;flex-shrink:0}
+.form .ft{font-size:21px;font-weight:700;color:var(--navy);letter-spacing:.6px}
+.form .fs{font-size:20px;color:var(--ink-soft);margin-top:2px;padding-bottom:12px;border-bottom:2px solid var(--navy);margin-bottom:14px}
+.stamp{position:absolute;right:26px;top:18px;border:3px solid var(--navy);border-radius:8px;padding:2px 14px;font-weight:700;font-size:22px;letter-spacing:4px;color:var(--navy);transform:rotate(-4deg)}
+.boxes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px}
+.bx{border:1px solid #d5d9e2;border-radius:10px;padding:10px 14px}
+.bx.k{border:3px solid var(--navy);background:var(--ink-wash)}
+.bx .bl{font-size:17px;font-weight:700;color:var(--ink-soft);line-height:1.25;min-height:44px}
+.num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:16px;align-items:center;justify-content:center;margin-right:6px;vertical-align:1px}
+.bx .bv{font-family:var(--font-display);font-size:44px;font-weight:700;color:var(--navy);line-height:1.1;font-variant-numeric:lining-nums tabular-nums}
+.desc{border:1px dashed #cfd3dc;border-radius:10px;padding:8px 16px}
+.desc .dl{font-size:16px;font-weight:700;color:var(--slate);letter-spacing:1.4px}
+.dr{display:flex;justify-content:space-between;align-items:baseline;font-size:22px;color:var(--navy);line-height:1.45}
+.dr b{font-family:var(--font-display);font-size:26px;font-variant-numeric:lining-nums tabular-nums}
+.dr.red{color:var(--red);font-weight:700}
+.gap{display:flex;align-items:center;gap:22px;background:#fcf2f3;border-left:6px solid var(--red);border-radius:12px;padding:12px 24px;margin-bottom:16px;flex-shrink:0}
+.gap .gv{font-family:var(--font-display);font-size:54px;font-weight:700;color:var(--red);line-height:1;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.gap .gt{font-size:24px;color:var(--navy);line-height:1.3;font-weight:500}
+.pt{display:flex;gap:14px;margin-bottom:6px;flex-shrink:0}
+.pt .num{flex-shrink:0;margin-top:3px}
+.pt p{font-size:23px;color:var(--ink-soft);line-height:1.32}
+.pt p b{color:var(--navy)}
+.pay{background:var(--navy);border-radius:14px;padding:14px 26px;margin:6px 0 12px;flex-shrink:0}
+.pay p{color:var(--cream);font-size:26px;line-height:1.3;font-weight:500}
+.src{font-size:14px;color:#5b6478;line-height:1.35;flex-shrink:0}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Social Security</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">3 Boxes to Read on Your</span><span class="hl">Social Security Tax Form</span></h1>
+<p class="framing">Form SSA-1099 for 2026 is mailed in January. Here is how to read it, with one example.</p>
+<div class="form">
+<div class="stamp">SAMPLE</div>
+<div class="ft">FORM SSA-1099, BENEFIT STATEMENT</div>
+<div class="fs">Illustration only. Name: Sample Person. SSN: XXX-XX-XXXX</div>
+<div class="boxes">
+<div class="bx"><div class="bl"><span class="num">1</span>Box 3: Benefits paid in 2026</div><div class="bv">$26,000</div></div>
+<div class="bx"><div class="bl"><span class="num">2</span>Box 4: Benefits repaid to SSA</div><div class="bv">$400</div></div>
+<div class="bx k"><div class="bl"><span class="num">3</span>Box 5: Net benefits for 2026</div><div class="bv">$25,600</div></div>
+</div>
+<div class="desc"><div class="dl">DESCRIPTION OF AMOUNT IN BOX 3</div>
+<div class="dr"><span>Paid by direct deposit</span><b>$23,565.20</b></div>
+<div class="dr red"><span>Medicare Part B premiums deducted</span><b>$2,434.80</b></div>
+</div>
+</div>
+<div class="gap"><div class="gv">$2,434.80</div><div class="gt">more on the form than reached the bank: 12 months of the 2026 standard Part B, $202.90.</div></div>
+<div class="pt"><span class="num">1</span><p><b>Box 3 is bigger than your deposits.</b> It counts the Medicare premiums taken out before the money reached you.</p></div>
+<div class="pt"><span class="num">2</span><p><b>Box 4 is money you paid back,</b> such as an overpayment returned to Social Security. For most people it is $0.</p></div>
+<div class="pt"><span class="num">3</span><p><b>Box 5 is the number for your tax return.</b> It is Box 3 minus Box 4, and it goes on Form 1040, line 6a.</p></div>
+<div class="pay"><p><b>Next year's form:</b> standard Part B is $209.40 a month in 2027, $2,512.80 a year.</p></div>
+<div class="src">Sources: IRS Publication 915 (2026); SSA, Get Your Social Security Benefit Statement; CMS 2026 Part B premium and 2027 Part B notice (CMS-8094-N). Example figures are illustrative. Checked Dec. 11, 2026.</div>
+</main>
+<footer class="footer">
+            <div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+                <span class="footer-text">thewaystowealth.com</span>
+                <span class="footer-div">|</span>
+                <span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+            </div>
+            <div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+        </footer>
+</div></body></html>
