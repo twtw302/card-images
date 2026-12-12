@@ -1,0 +1,10 @@
+# Pool status, Dec 12, 2026, 8:22 AM Refresh build B. Read this as a top section of claude/repost-pool-status.md, beside claude/repost-pool-status-2026-12-12.md (4:50 AM run).
+
+Run B (8:22 AM Refresh build B), CLAIMED about 9:05 AM before any build; final statuses about 10:05 AM (rows checked against Buffer scheduled posts Dec 12 to 19 on both pages, key-index.csv, ledger-working.csv, today's 4:50 AM and chat files):
+TW | reopen 43 | 6a19ec6daf2f5d557c01a72a (The Property Tax Breaks Most Homeowners Never Claim) | 2026-12-12 | USED | REFRESH FULL built TW-20261212-RER-21; earliest 2026-12-21
+TW | reopen 18 | 6abbe825f11f17cac06b3f62 (Every Phone in Your Family Has an Ad ID for Tracking) | 2026-12-12 | USED | REFRESH LIGHT built TW-20261212-RER-22; earliest 2026-12-17
+TW | oct-nov | 6ad89f7b9bea483c1d62c23b (8 Places to Keep Your Photos and Files at No Extra Cost) | 2026-12-12 | USED | REFRESH FULL built TW-20261212-RER-23; earliest 2026-12-14
+RJ | reopen 23 | 69fc7e204f3b88cd090b0353 (8 Things to Do Before Your Card Gets Skimmed) | 2026-12-12 | USED | REFRESH FULL built RJ-20261212-RER-24; earliest 2026-12-20
+RJ | rj-jan-sep | 69d6b8016fb0d73871015b34 (Clear vs. PreCheck vs. Global Entry vs. Mobile Passport) | 2026-12-12 | USED | REFRESH FULL built RJ-20261212-RER-25; earliest 2026-12-14
+RJ | rj-jan-sep | 69d047236a37cefa530746de (6 Account Security Upgrades to Make Today) | 2026-12-12 | USED | REFRESH FULL built RJ-20261212-RER-26; earliest 2026-12-21
+Screened out by run B before claiming: RJ reopen 28 Roth IRA (a 2027 Roth IRA refresh is already scheduled Dec 18 12:30 PM); TW reopen 10 S-Corp math (an S-Corp card ran Dec 3; original is an AI-style render in sentences); TW reopen 36 four retirement rules (held in R.J.'s chat today as H2); TW oct-nov three children one will (joint account vs will ran Dec 7 and Nov 23); RJ reopen 13 twelve official phone numbers (same question as the TWTW phone-numbers cards); RJ reopen 9 airline refunds (lineage last ran Nov 19; earliest Dec 19; DOT rule status needs a read).
