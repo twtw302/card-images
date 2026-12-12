@@ -1,0 +1,377 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>same 120k</title><style>
+
+    /* TWTW MASTER SKELETON v4.3, the footer headshot (October 22, 2026):
+       .rj-face is standing on every TWTW card (Creation System v15.10, 7.2).
+       ---- v4.2 notes follow ----
+       TWTW MASTER SKELETON v4.2, the geometry pass
+       Change from v4.1: the .hl nowrap headline convention (v6.6 G1) is
+       baked in. Author every headline line as its own .hl span; the CSS
+       below enforces the hand-set break as the only wrap. Everything
+       else is identical to v4.1.
+       ---- v4.1 notes follow ----
+       TWTW MASTER SKELETON v4.1, the unified-architecture pass
+       Changes from v4.0:
+       1. ONE comparison architecture: thesis + detail rows merged into two
+          full-height program columns; each program is named exactly once
+       2. The vs. coin overlaps the seam between the columns (bound, not floating)
+       3. Line-wrap parity enforced row by row (copy edited to match)
+       4. Kicker lives inside the strip header (no floating chip axis)
+       5. Value hierarchy: the hero statement is the column anchor
+       6. Corner washes raised to a visible register */
+    :root {
+        --navy: #293352;
+        --red: #A51C30;
+        --cream: #FAF9F7;
+        --slate: #5b6478;
+        --ink-soft: #3f4a64;
+        --card: #ffffff;
+        --hairline: #e5e2dc;
+        --soft-fill: #eeeae4;
+        --ink-wash: #e9ecf3;
+        --ink-wash-deep: #dde2ec;
+
+        --r-sm: 12px;
+        --r-md: 18px;
+
+        --shadow-card: 0 1px 2px rgba(41,51,82,0.05), 0 12px 32px rgba(41,51,82,0.07);
+        --shadow-hero: 0 2px 4px rgba(41,51,82,0.06), 0 24px 56px rgba(41,51,82,0.11);
+        --shadow-dark: 0 2px 4px rgba(41,51,82,0.14), 0 16px 36px rgba(41,51,82,0.22);
+
+        --font-display: 'Lora', Georgia, serif;
+        --font-body: 'Poppins', system-ui, sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        width: 1080px;
+        height: 1350px;
+        background: var(--cream);
+        font-family: var(--font-body);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    .container {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        border: 8px solid var(--navy);
+        background:
+            radial-gradient(circle at 90% 2%, rgba(41,51,82,0.09), transparent 380px),
+            radial-gradient(circle at 2% 100%, rgba(41,51,82,0.07), transparent 400px),
+            linear-gradient(180deg, #fbfaf8 0%, var(--cream) 100%);
+    }
+
+    .top-bar, .footer { flex-shrink: 0; }
+
+    .content {
+        flex: 1;
+        min-height: 0;
+        padding: 42px 52px 0 52px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .top-bar {
+        background: linear-gradient(180deg, #2d3859 0%, var(--navy) 100%);
+        padding: 19px 52px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-brand {
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--cream);
+        letter-spacing: -0.2px;
+    }
+
+    .top-bar-hashtag {
+        font-size: 18px;
+        font-weight: 700;
+        color: #9aa2b5;
+        text-transform: uppercase;
+        letter-spacing: 3.5px;
+    }
+
+    .footer {
+        margin-top: auto;
+        padding: 6px 52px 14px 52px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .footer::before {
+        content: '';
+        width: 72px;
+        height: 1px;
+        background: var(--hairline);
+        margin-bottom: 6px;
+    }
+
+    .footer-main { display: flex; align-items: center; gap: 20px; }
+    .footer-text { font-size: 24px; font-weight: 600; color: var(--navy); }
+    .footer-div { color: var(--slate); font-size: 22px; }
+    .footer-text sup { font-size: 60%; }
+
+    .footer-disclaimer {
+        font-size: 13px;
+        font-weight: 400;
+        color: #8a8f9c;
+        line-height: 1.25;
+        text-align: center;
+    }
+
+    .headline {
+        font-family: var(--font-display);
+        font-size: 86px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -2px;
+        margin: 0 0 14px -4px;
+    }
+    /* v6.6 HEADLINE GEOMETRY (G1): every headline line is its own
+       block-level nowrap span. The hand-set break is the ONLY way a
+       headline can wrap; a too-long line overflows horizontally and
+       render.js blocks the render. Never remove nowrap. */
+    .headline .hl { display: block; white-space: nowrap; }
+
+    .framing {
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.34;
+        max-width: 860px;
+        margin-bottom: 34px;
+    }
+
+    /* THE UNIFIED COMPARISON: one architecture, two program columns,
+       the coin bound to the seam. Each program named exactly once. */
+    .compare {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        margin-bottom: 30px;
+    }
+
+    .col {
+        background: var(--card);
+        border: 1px solid var(--hairline);
+        border-radius: var(--r-md);
+        overflow: hidden;
+        box-shadow: var(--shadow-hero);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .col-strip {
+        background: linear-gradient(180deg, var(--ink-wash) 0%, var(--ink-wash-deep) 100%);
+        padding: 14px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .col-name {
+        font-family: var(--font-display);
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--navy);
+        letter-spacing: -0.3px;
+    }
+
+    .col-kicker {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        opacity: 0.72;
+    }
+
+    .col-hero {
+        padding: 26px 30px 24px;
+        border-bottom: 1px solid var(--hairline);
+    }
+
+    .hero-main {
+        font-family: var(--font-display);
+        font-size: 60px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.0;
+        letter-spacing: -1.2px;
+    }
+
+    .hero-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.28;
+        margin-top: 10px;
+    }
+
+    .col-rows { padding: 18px 30px 24px; }
+
+    .row {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid rgba(229,226,220,0.74);
+    }
+
+    .row:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+
+    .row-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 16px;
+    }
+
+    .row-label {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--slate);
+        text-transform: uppercase;
+        letter-spacing: 0.75px;
+    }
+
+    .row-value {
+        font-family: var(--font-display);
+        font-size: 31px;
+        font-weight: 700;
+        color: var(--navy);
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .row-detail {
+        font-size: 23px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        line-height: 1.26;
+        margin-top: 5px;
+    }
+
+    .vs-coin {
+        position: absolute;
+        left: 50%;
+        top: 128px;
+        transform: translateX(-50%);
+        width: 82px;
+        height: 82px;
+        border-radius: 50%;
+        background: linear-gradient(160deg, #313c62 0%, #222b48 100%);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 28px;
+        font-weight: 700;
+        box-shadow: inset 0 0 0 1px rgba(250,249,247,0.16), 0 0 0 7px var(--cream), var(--shadow-dark);
+        z-index: 2;
+    }
+
+    .takeaway {
+        position: relative;
+        background: var(--soft-fill);
+        border-radius: var(--r-sm);
+        padding: 24px 30px 24px 38px;
+        margin-bottom: 12px;
+    }
+
+    .takeaway::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 18px;
+        bottom: 18px;
+        width: 5px;
+        border-radius: 99px;
+        background: var(--navy);
+    }
+
+    .takeaway-label {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1.45px;
+        margin-bottom: 7px;
+    }
+
+    .takeaway-text {
+        font-size: 26px;
+        font-weight: 500;
+        color: var(--navy);
+        line-height: 1.32;
+    }
+
+    .tnum { font-variant-numeric: lining-nums tabular-nums; }
+
+    /* FOOTER HEADSHOT (v15.10, October 22, 2026): R.J.'s real photo, full color,
+       58px circle, left of the domain line. Standing on every TWTW card. */
+    .rj-face { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+               box-shadow: 0 0 0 2px var(--cream, #FAF9F7), 0 0 0 3px var(--hairline, #e5e2dc); }.content{padding:30px 52px 0 52px}
+main.content h1.headline{font-size:68px;line-height:1.02;letter-spacing:-2px;margin-bottom:10px}
+.framing{font-size:25px;margin-bottom:16px;max-width:960px;line-height:1.3}
+.tbl{background:#fff;border:1px solid var(--hairline);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-card);flex-shrink:0;margin-bottom:14px}
+.r{display:grid;grid-template-columns:1fr 200px 170px;align-items:baseline;padding:7px 26px;border-top:1px solid rgba(229,226,220,.8);font-size:23px;color:var(--ink-soft)}
+.r b{text-align:right;font-weight:500;color:var(--navy);font-variant-numeric:lining-nums tabular-nums}
+.r.h{border-top:0;font-size:16px;font-weight:700;letter-spacing:1.6px;color:var(--navy);padding:14px 26px 8px}
+.r.h span:nth-child(n+2){text-align:right}
+.r.t{background:#f3f5f9}
+.r.t span,.r.t b{font-weight:700;color:var(--navy)}
+.r.tax{padding:14px 26px;align-items:center}
+.r.tax span{font-weight:700;color:var(--navy);font-size:25px}
+.r.tax b{font-family:var(--font-display);font-size:58px;font-weight:700;line-height:1}
+.r.tax b.x{color:var(--red)} .r.tax b.y{color:#3e74b4}
+.pay{background:var(--navy);border-radius:14px;padding:16px 28px;color:#fff;font-size:26px;line-height:1.3;font-weight:500;margin-bottom:12px;flex-shrink:0}
+.y26{display:flex;justify-content:space-between;align-items:center;background:var(--soft-fill);border-radius:12px;padding:12px 26px;margin-bottom:12px;flex-shrink:0;position:relative}
+.y26::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.y26 .l{font-size:24px;color:var(--navy);font-weight:600;line-height:1.25}
+.y26 .l small{display:block;font-size:22px;font-weight:500;color:var(--slate)}
+.y26 .v{font-family:var(--font-display);font-size:38px;font-weight:700;color:var(--navy);white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.y26 .v .x{color:var(--red)} .y26 .v .y{color:#3e74b4}
+.src{font-size:14px;color:#5b6478;line-height:1.35;flex-shrink:0}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Taxes</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">Same $120,000 in Retirement:</span><span class="hl">$7,192 of Federal Tax, or $0</span></h1>
+<p class="framing">Walt and June are both 65 or older and file jointly in 2027. Both versions spend $120,000. Only where it comes from changes.</p>
+<div class="tbl">
+<div class="r h"><span>2027 FEDERAL</span><span>ALL FROM THE IRA</span><span>THE MIX</span></div>
+<div class="r"><span>Social Security</span><b>$48,000</b><b>$48,000</b></div>
+<div class="r"><span>Traditional IRA withdrawals</span><b>$72,000</b><b>$0</b></div>
+<div class="r"><span>Qualified dividends and gains</span><b>$0</b><b>$32,000</b></div>
+<div class="r"><span>Roth IRA withdrawals (qualified)</span><b>$0</b><b>$40,000</b></div>
+<div class="r t"><span>Taxable Social Security</span><b>$40,800</b><b>$16,200</b></div>
+<div class="r t"><span>Adjusted gross income</span><b>$112,800</b><b>$48,200</b></div>
+<div class="r"><span>Standard deduction plus age 65 add-ons</span><b>$36,600</b><b>$36,600</b></div>
+<div class="r"><span>Senior deduction (2025 to 2028)</span><b>$12,000</b><b>$12,000</b></div>
+<div class="r t"><span>Taxable income</span><b>$64,200</b><b>$0</b></div>
+<div class="r tax"><span>Federal income tax</span><b class="x">$7,192</b><b class="y">$0</b></div>
+</div>
+<div class="pay">The Roth money is not income, and less IRA income keeps most of the Social Security untaxed. That pair moves the bill to zero.</div>
+<div class="y26"><div class="l">Their 2026 return, filed next spring<small>Same couple, 2026 deductions and brackets</small></div><div class="v"><span class="x">$7,340</span> or <span class="y">$0</span></div></div>
+<div class="src">Illustration, federal only, no other income or state tax. Roth withdrawals assume a qualified distribution (59&frac12; and the 5-year rule). Taxable Social Security from the IRS Publication 915 worksheet ($32,000 and $44,000 joint bases). 2027: $33,200 standard deduction plus $1,700 for each spouse 65 or older; 10% bracket to $25,600, then 12%; senior deduction $6,000 each, phased out above $150,000 MAGI. Sources: IRS Rev. Proc. 2026-35 and 2025-32; IRS Pub. 915; 26 U.S.C. 151(d)(5)(C). Checked Dec. 11, 2026.</div>
+</main>
+<footer class="footer">
+            <div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="">
+                <span class="footer-text">thewaystowealth.com</span>
+                <span class="footer-div">|</span>
+                <span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span>
+            </div>
+            <div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+        </footer>
+</div></body></html>

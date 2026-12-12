@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Month of death refresh</title><style>:root{--navy:#293352;--red:#A51C30;--blue:#4E84C4;--bluet:#3e74b4;--cream:#FAF9F7;--slate:#5b6478;--ink:#3f4a64;--hair:#e5e2dc;--wash:#e9ecf3;--wash2:#dde2ec;--soft:#efece7;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar{flex-shrink:0;background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:'Lora',serif;font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.content{flex:1;min-height:0;padding:34px 52px 0;display:flex;flex-direction:column}
+.headline{font-family:'Lora',serif;font-weight:700;color:var(--navy);line-height:1.02;letter-spacing:-2px;margin:0 0 14px -4px}
+.headline .hl{display:block;white-space:nowrap}
+.framing{font-size:27px;font-weight:500;color:var(--ink);line-height:1.34;margin-bottom:26px}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 14px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hair);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-text sup{font-size:60%}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hair)}
+.src{font-size:15px;color:var(--slate);line-height:1.35;margin:16px 0 6px}
+.card{background:#fff;border:1px solid var(--hair);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,.05),0 12px 32px rgba(41,51,82,.07)}
+
+.headline{font-size:84px}
+.tl{padding:28px 34px 26px;margin-bottom:24px}
+.ev{display:grid;grid-template-columns:30px 1fr;gap:16px;padding:12px 0}
+.dot{width:18px;height:18px;border-radius:50%;background:var(--navy);margin-top:8px;box-shadow:0 0 0 5px var(--wash)}
+.dot.red{background:var(--red);box-shadow:0 0 0 5px #f5e3e6}
+.when{font-size:16px;font-weight:700;color:var(--slate);letter-spacing:1.4px;text-transform:uppercase}
+.what{font-size:24px;font-weight:500;color:var(--ink);line-height:1.3}
+.what b{color:var(--navy)} .what .rd{color:var(--red);font-weight:700}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:6px}
+.box{border-radius:16px;padding:28px 28px}
+.step{background:linear-gradient(160deg,#313c62,#222b48)}
+.step .lab{color:#f0c9ce} .step .txt{color:var(--cream)}
+.relief{background:#e3ecf5;border-left:8px solid var(--blue)}
+.relief .lab{color:var(--navy)} .relief .txt{color:var(--navy)}
+.lab{font-size:18px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+.txt{font-size:26px;font-weight:500;line-height:1.3}
+.big{font-family:'Lora',serif;font-size:56px;font-weight:700;color:var(--bluet);line-height:1;margin:2px 0 6px}
+</style></head><body><div class="container">
+<div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">Social Security</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">Dad Died on the 28th.</span><span class="hl">His Check Went Back.</span></h1>
+<p class="framing">A hypothetical. Social Security pays nothing for the month a person dies, even if he lived 28 days of it.</p>
+<section class="tl card">
+ <div class="ev"><div class="dot"></div><div><div class="when">July 28</div><div class="what">Dad dies. The funeral home reports it to Social Security.</div></div></div>
+ <div class="ev"><div class="dot"></div><div><div class="when">Early August</div><div class="what">A deposit still arrives. It is <b>July's benefit</b>, because Social Security pays a month behind.</div></div></div>
+ <div class="ev"><div class="dot red"></div><div><div class="when">Then</div><div class="what">The Treasury <span class="rd">pulls it back from the bank.</span> No benefit is payable for the month of death.</div></div></div>
+</section>
+<section class="duo">
+ <div class="box step"><div class="lab">The step</div><div class="txt">Tell his bank right away, and don't spend any deposit that lands after the death.</div><div class="txt" style="font-size:22px;margin-top:14px;color:#dfe3ee">If the bank sends back a payment he was owed, the family can claim it from Social Security on <span style="white-space:nowrap">form SSA-1724</span>.</div></div>
+ <div class="box relief"><div class="lab">What the family keeps</div><div class="txt">The deposit that came in July, for June. A spouse who lived with him can claim</div><div class="big">$255</div><div class="txt" style="font-size:22px">within 2 years, and may qualify for a survivor check.</div></div>
+</section>
+<p class="src">Source: Social Security Administration, POMS GN 02408.650 and NL 00711.115, 20 CFR 404.390, ssa.gov lump-sum death payment page. Example is hypothetical. Checked Dec. 12, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
