@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A Roth Conversion at 63 Sets Your Medicare Premium at 65</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--ink-wash:#e9ecf3;--blue:#3e74b4;--warm:#efece7;
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.top-bar,.footer{flex-shrink:0;}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center;}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream);letter-spacing:-0.2px;}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column;}
+.headline{font-family:var(--font-display);font-size:78px;font-weight:700;color:var(--navy);line-height:1.0;letter-spacing:-2px;margin:0 0 14px -3px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:25px;font-weight:500;color:var(--ink-soft);line-height:1.32;margin-bottom:20px;}
+.framing b{color:var(--navy);}
+.steps{display:grid;grid-template-columns:1fr 120px 1fr;gap:0;align-items:center;margin-bottom:18px;}
+.step{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);padding:14px 20px;}
+.step-k{font-size:16px;font-weight:700;color:var(--slate);letter-spacing:1.6px;text-transform:uppercase;}
+.step-t{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--navy);line-height:1.15;margin-top:2px;}
+.step-s{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.25;}
+.arrow{text-align:center;color:var(--red);font-size:16px;font-weight:700;letter-spacing:1.4px;line-height:1.2;}
+.arrow svg{display:block;margin:6px auto 0;}
+.chart{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);padding:18px 22px 14px;}
+.chart-k{font-size:18px;font-weight:700;color:var(--navy);letter-spacing:1.8px;text-transform:uppercase;}
+.chart-s{font-size:22px;font-weight:500;color:var(--ink-soft);margin:2px 0 4px;}
+.src{font-size:14.5px;color:var(--slate);line-height:1.35;margin-top:12px;}
+.footer{flex-shrink:0;}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center;}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream);letter-spacing:-0.2px;}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column;}
+.headline{font-family:var(--font-display);font-size:78px;font-weight:700;color:var(--navy);line-height:1.0;letter-spacing:-2px;margin:0 0 14px -3px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:25px;font-weight:500;color:var(--ink-soft);line-height:1.32;margin-bottom:20px;}
+.framing b{color:var(--navy);}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;}
+.col{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);padding:18px 20px 18px;display:flex;flex-direction:column;}
+.age{font-family:var(--font-display);font-size:50px;font-weight:700;color:var(--navy);line-height:1;}
+.name{font-size:15px;font-weight:700;color:var(--slate);letter-spacing:1.2px;text-transform:uppercase;line-height:1.25;margin-top:6px;min-height:38px;}
+.barwrap{height:180px;display:flex;align-items:flex-end;margin:12px 0 8px;border-bottom:2px solid var(--navy);}
+.bar{width:100%;border-radius:8px 8px 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:8px;}
+.pct{font-family:var(--font-display);font-size:50px;font-weight:700;color:#fff;line-height:1;font-variant-numeric:tabular-nums;}
+.cap{font-size:16px;font-weight:600;color:var(--slate);text-align:center;margin-bottom:8px;}
+.pts{list-style:none;}
+.pts li{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.28;padding:9px 0;border-top:1px solid var(--hairline);}
+.pts li b{color:var(--navy);}
+.panel{background:var(--navy);border-radius:14px;padding:18px 28px 20px;margin-top:20px;}
+.panel-label{font-size:15px;font-weight:700;color:#c9cfdd;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:6px;}
+.panel-text{font-size:27px;font-weight:500;color:var(--cream);line-height:1.3;}
+.panel-text b{font-weight:700;}
+.src{font-size:14.5px;color:var(--slate);line-height:1.3;margin-top:12px;}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:20px;}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy);}
+.footer-div{color:var(--slate);font-size:22px;}
+.footer-text sup{font-size:60%;}
+.footer-disclaimer{font-size:13px;font-weight:400;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">IRMAA</span></div>
+  <main class="content">
+    <h1 class="headline"><span class="hl">A Roth Conversion at 63</span><span class="hl">Sets Your Medicare</span><span class="hl">Premium at 65</span></h1>
+    <section class="steps">
+      <div class="step"><div class="step-k">The year you turn 63</div><div class="step-t">The conversion is income</div><div class="step-s">It lands on that year's tax return.</div></div>
+      <div class="arrow">TWO-YEAR<br>LOOKBACK<svg width="96" height="16" viewBox="0 0 96 16"><line x1="2" y1="8" x2="80" y2="8" stroke="#A51C30" stroke-width="3"/><polygon points="78,1 94,8 78,15" fill="#A51C30"/></svg></div>
+      <div class="step"><div class="step-k">The year you turn 65</div><div class="step-t">It sets the premium</div><div class="step-s">Every month of Part B and Part D.</div></div>
+    </section>
+    <section class="chart">
+      <div class="chart-k">A $50,000 conversion at 6 incomes</div>
+      <div class="chart-s">Cross a line and the 2027 premium steps up for the whole year.</div>
+      <svg width="912" height="552" viewBox="0 0 912 552"><rect x="140.0" y="153.1" width="224.5" height="46.9" fill="#c5cbd8"/><text x="253.2" y="143.1" text-anchor="middle" font-family="Lora" font-weight="700" font-size="27" fill="#293352">$209</text><rect x="366.5" y="130.8" width="89.2" height="69.2" fill="#293352"/><text x="412.1" y="120.8" text-anchor="middle" font-family="Lora" font-weight="700" font-size="27" fill="#293352">$309</text><rect x="457.7" y="97.2" width="111.2" height="102.8" fill="#293352"/><text x="514.3" y="87.2" text-anchor="middle" font-family="Lora" font-weight="700" font-size="27" fill="#293352">$459</text><rect x="570.9" y="63.6" width="108.1" height="136.4" fill="#293352"/><text x="625.9" y="53.6" text-anchor="middle" font-family="Lora" font-weight="700" font-size="27" fill="#293352">$608</text><rect x="681.0" y="30.0" width="42.0" height="170.0" fill="#293352"/><text x="703.0" y="20.0" text-anchor="middle" font-family="Lora" font-weight="700" font-size="27" fill="#293352">$758</text><line x1="140" y1="200" x2="725" y2="200" stroke="#293352" stroke-width="2"/><text x="366.5" y="230" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="19" fill="#293352">$112K</text><text x="457.7" y="230" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="19" fill="#293352">$141K</text><text x="570.9" y="230" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="19" fill="#293352">$177K</text><text x="681.0" y="230" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="19" fill="#293352">$212K</text><rect x="0" y="252" width="912" height="46" rx="8" fill="#f1efea"/><line x1="178.5" y1="275.0" x2="316.7" y2="275.0" stroke="#293352" stroke-width="3"/><polygon points="314.7,267.0 327.7,275.0 314.7,283.0" fill="#293352"/><circle cx="171.5" cy="275.0" r="6" fill="#fff" stroke="#293352" stroke-width="3"/><text x="159.5" y="284.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="25" fill="#5b6478">$50K</text><text x="336.7" y="284.0" font-family="Lora" font-weight="700" font-size="25" fill="#293352">$100K</text><text x="908" y="285.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="29" fill="#5b6478">$0</text><line x1="225.6" y1="325.0" x2="363.9" y2="325.0" stroke="#293352" stroke-width="3"/><polygon points="361.9,317.0 374.9,325.0 361.9,333.0" fill="#293352"/><circle cx="218.6" cy="325.0" r="6" fill="#fff" stroke="#293352" stroke-width="3"/><text x="206.6" y="334.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="25" fill="#5b6478">$65K</text><text x="383.9" y="334.0" font-family="Lora" font-weight="700" font-size="25" fill="#293352">$115K</text><text x="908" y="335.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="29" fill="#A51C30">+$1,189</text><rect x="0" y="352" width="912" height="46" rx="8" fill="#f1efea"/><line x1="320.0" y1="375.0" x2="458.2" y2="375.0" stroke="#293352" stroke-width="3"/><polygon points="456.2,367.0 469.2,375.0 456.2,383.0" fill="#293352"/><circle cx="313.0" cy="375.0" r="6" fill="#fff" stroke="#293352" stroke-width="3"/><text x="301.0" y="384.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="25" fill="#5b6478">$95K</text><text x="478.2" y="384.0" font-family="Lora" font-weight="700" font-size="25" fill="#293352">$145K</text><text x="908" y="385.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="29" fill="#A51C30">+$2,989</text><line x1="398.6" y1="425.0" x2="536.9" y2="425.0" stroke="#293352" stroke-width="3"/><polygon points="534.9,417.0 547.9,425.0 534.9,433.0" fill="#293352"/><circle cx="391.6" cy="425.0" r="6" fill="#fff" stroke="#293352" stroke-width="3"/><text x="379.6" y="434.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="25" fill="#5b6478">$120K</text><text x="556.9" y="434.0" font-family="Lora" font-weight="700" font-size="25" fill="#293352">$170K</text><text x="908" y="435.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="29" fill="#A51C30">+$1,800</text><rect x="0" y="452" width="912" height="46" rx="8" fill="#f1efea"/><line x1="430.1" y1="475.0" x2="568.3" y2="475.0" stroke="#293352" stroke-width="3"/><polygon points="566.3,467.0 579.3,475.0 566.3,483.0" fill="#293352"/><circle cx="423.1" cy="475.0" r="6" fill="#fff" stroke="#293352" stroke-width="3"/><text x="411.1" y="484.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="25" fill="#5b6478">$130K</text><text x="588.3" y="484.0" font-family="Lora" font-weight="700" font-size="25" fill="#293352">$180K</text><text x="908" y="485.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="29" fill="#A51C30">+$3,599</text><line x1="555.9" y1="525.0" x2="694.1" y2="525.0" stroke="#293352" stroke-width="3"/><polygon points="692.1,517.0 705.1,525.0 692.1,533.0" fill="#293352"/><circle cx="548.9" cy="525.0" r="6" fill="#fff" stroke="#293352" stroke-width="3"/><text x="536.9" y="534.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="25" fill="#5b6478">$170K</text><text x="714.1" y="534.0" font-family="Lora" font-weight="700" font-size="25" fill="#293352">$220K</text><text x="908" y="535.0" text-anchor="end" font-family="Lora" font-weight="700" font-size="29" fill="#A51C30">+$3,598</text><line x1="366.5" y1="238" x2="366.5" y2="552" stroke="#8996A0" stroke-width="1.2" stroke-dasharray="4,4"/><line x1="457.7" y1="238" x2="457.7" y2="552" stroke="#8996A0" stroke-width="1.2" stroke-dasharray="4,4"/><line x1="570.9" y1="238" x2="570.9" y2="552" stroke="#8996A0" stroke-width="1.2" stroke-dasharray="4,4"/><line x1="681.0" y1="238" x2="681.0" y2="552" stroke="#8996A0" stroke-width="1.2" stroke-dasharray="4,4"/><text x="0" y="230" font-family="Poppins" font-weight="700" font-size="17" letter-spacing="1.5" fill="#5b6478">INCOME</text><text x="912" y="230" text-anchor="end" font-family="Poppins" font-weight="700" font-size="17" letter-spacing="1.5" fill="#5b6478">ADDED A YEAR</text><text x="0" y="40" font-family="Poppins" font-weight="700" font-size="17" letter-spacing="1.5" fill="#5b6478">MONTHLY</text><text x="0" y="62" font-family="Poppins" font-weight="700" font-size="17" letter-spacing="1.5" fill="#5b6478">AT 65</text></svg>
+
+    </section>
+    <p class="src">2027 Part B premium plus Part D surcharge, single filer, per person, rounded; top line starts at $500,000. Married filing jointly: lines are twice these up to $424,000, and each spouse on Medicare pays. Lines rise with inflation most years. Sources: CMS 2027 premium notice; Social Security Administration.</p>
+  </main>
+  <footer class="footer">
+    <div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+    <div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div>
+  </footer>
+</div>
+</body>
+</html>

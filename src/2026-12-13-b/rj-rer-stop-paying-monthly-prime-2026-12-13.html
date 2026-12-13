@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stop Paying Monthly</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#3e74b4;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 52px 0 52px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--ink-wash);border-radius:99px;padding:6px 16px;margin:16px 0 10px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:66px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:10px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:22px;}
+.framing b{color:var(--navy);}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:14px;}
+.col{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:2px 20px 4px;}
+.slab{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--red);padding:11px 0 5px;}
+.st{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:start;padding:10px 0;border-top:1px solid rgba(229,226,220,.9);}
+.st .k{width:34px;height:34px;border-radius:50%;background:var(--navy);font-weight:700;font-size:17px;color:var(--cream);display:flex;align-items:center;justify-content:center;margin-top:1px;}
+.tt{font-size:23px;font-weight:700;color:var(--navy);line-height:1.2;}
+.td{font-size:21px;font-weight:500;color:var(--ink-soft);line-height:1.27;margin-top:1px;}
+.td b{color:var(--navy);font-weight:700;}
+.why{background:var(--navy);border-radius:12px;padding:14px 26px 15px;margin-bottom:10px;}
+.wl{font-size:15px;font-weight:700;letter-spacing:1.6px;color:#c9cfdd;margin-bottom:4px;}
+.wt{font-size:24px;color:var(--cream);line-height:1.3;font-weight:500;}
+.wt b{font-weight:700;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+.headline{font-size:68px;margin:22px 0 10px;}
+.row{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:20px 26px 24px;margin-bottom:18px;}
+.rtop{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;}
+.rname{font-size:30px;font-weight:700;color:var(--navy);}
+.rsave{font-family:var(--font-display);font-size:52px;font-weight:700;color:var(--blue);line-height:1;}
+.rsave small{font-family:var(--font-body);font-size:18px;font-weight:600;color:var(--slate);letter-spacing:1px;margin-left:8px;}
+.bar{display:grid;grid-template-columns:200px 1fr;align-items:center;gap:12px;margin-top:12px;}
+.bl{font-size:20px;font-weight:600;color:var(--slate);}
+.bf{height:52px;border-radius:8px;display:flex;align-items:center;padding-left:14px;font-size:23px;font-weight:700;color:#fff;}
+.bf.m{background:var(--red);}
+.bf.a{background:#4E84C4;}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:18px;}
+.stp{background:#fff;border:1px solid var(--hairline);border-radius:14px;padding:16px 18px 18px;}
+.stp .k{width:34px;height:34px;border-radius:50%;background:var(--navy);font-weight:700;font-size:17px;color:var(--cream);display:flex;align-items:center;justify-content:center;margin-bottom:8px;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">If You Renew Every Year</span><span class="hl">and Can Afford It,</span><span class="hl">Stop Paying Monthly</span></h1>
+<p class="framing">Twelve months of the same service, <b>two prices.</b> What one year costs each way:</p>
+<div class="row"><div class="rtop"><span class="rname">Amazon Prime</span><span class="rsave">$40.88<small>LESS A YEAR</small></span></div>
+<div class="bar"><span class="bl">$14.99 a month</span><div class="bf m" style="width:100%">$179.88</div></div>
+<div class="bar"><span class="bl">Annual plan</span><div class="bf a" style="width:77.3%">$139.00</div></div></div>
+<div class="row"><div class="rtop"><span class="rname">Hulu (With Ads)</span><span class="rsave">$24.89<small>LESS A YEAR</small></span></div>
+<div class="bar"><span class="bl">$12.49 a month</span><div class="bf m" style="width:100%">$149.88</div></div>
+<div class="bar"><span class="bl">Annual plan</span><div class="bf a" style="width:83.4%">$124.99</div></div></div>
+<div class="steps">
+<div class="stp"><span class="k">1</span><div class="tt">List what you pay monthly</div><div class="td">Streaming, storage, software, insurance.</div></div>
+<div class="stp"><span class="k">2</span><div class="tt">Look for an annual option</div><div class="td">Account settings, then billing.</div></div>
+<div class="stp"><span class="k">3</span><div class="tt">Switch only if you can float it</div><div class="td">The full year is charged at once.</div></div>
+</div>
+<div class="why"><div class="wl">THE CATCH</div><div class="wt">Stay monthly if you <b>might cancel in the next few months.</b> Hulu&rsquo;s annual plan gives <b>no refund for unused months.</b></div></div>
+<p class="src">Prices: Amazon (Prime) and Hulu (Hulu With Ads), listed U.S. prices, as of Dec. 13, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
