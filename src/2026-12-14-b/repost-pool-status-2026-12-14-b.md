@@ -1,0 +1,10 @@
+DECEMBER 14, 2026, 8:22 AM Refresh build B, run B (page | row | date | status | note). CLAIMED about 8:45 AM before any build. Full statuses in claude/repost-pool-status-2026-12-14-b.md.
+TW | top 12 | 6997769f2806cdaa860162a0 (5 Costly Mistakes People Make Before Retiring; last run Buffer 6afb31520db12e0a127de8a8, exact repost sent Nov 18; opens Dec 18) | 2026-12-14 | CLAIMED | run B
+TW | top 45 | 69b9b8ad3e1200421c010582 (Irrevocable Trusts: What the Trustee Can Do That You Cannot; last run Buffer 6b0436efe94d538757bc7de7, sent Nov 24; opens Dec 24) | 2026-12-14 | CLAIMED | run B
+RJ | reopen 9 | 69d40be298078bd28800c023 (airline refunds; last run Buffer 6af224164edc9538ca00a10c, Flight Canceled? Your Refund Is Money Back, sent Nov 19; opens Dec 19) | 2026-12-14 | CLAIMED | run B
+
+Final statuses about 9:35 AM (captions claude/rer-captions-2026-12-14-b.md, ledger claude/ledger/2026-12-14-rerun-b.csv, log claude/rerun-log-2026-12-14-b.md, HTML in the project with __FACE__). 3 built.
+TW | top 12 | 6997769f2806cdaa860162a0 | 2026-12-14 | USED | REFRESH FULL built TW-20261214-RER-05 (old chrome to current; 2027 IRMAA $112,000 / $224,000, $1,189 a year focal number); earliest 2026-12-18
+TW | top 45 | 69b9b8ad3e1200421c010582 | 2026-12-14 | USED | REFRESH LIGHT SMALL-TWEAK RESTRICTED built TW-20261214-RER-06 (3 questions band); earliest 2026-12-24
+RJ | reopen 9 | 69d40be298078bd28800c023 | 2026-12-14 | USED | REFRESH FULL SMALL-TWEAK built RJ-20261214-RER-02 (5-year credit row; "any cancellation"; rule read Dec 14); earliest 2026-12-21
+Not claimed, left for later runs: TW top 15 will vs trust 696b80c4 (opens Dec 24; a will/revocable/irrevocable card ran Nov 29, so it needs a visibly different card); TW top 28 SHIP counselors 6ad0da2f (not run since Oct 18; 50-plus state numbers to re-read at shiphelp.org, too long for this run; hook: Medicare Advantage open enrollment Jan 1 to Mar 31); RJ reopen 29 8 ways to lower a medical bill (itemized-bill card Dec 16, so not before Dec 23).

@@ -1,0 +1,5 @@
+# Bench section, Dec 14, 2026, 8:22 AM Refresh build B (run B). WAITING FOR FACT-CHECK (Dec 14, 11:03 AM), then the 1:30 PM upload run. Read as a top section of claude/repost-bench.md.
+Captions claude/rer-captions-2026-12-14-b.md; ledger claude/ledger/2026-12-14-rerun-b.csv; log claude/rerun-log-2026-12-14-b.md; HTML in the project with __FACE__.
+TW-20261214-RER-05 | 5 Costly Mistakes People Make Before Retiring | REFRESH FULL | claude/twtw-rer-5-costly-mistakes-before-retiring-2026-12-14.html | earliest 2026-12-18 | IG NO | WAITING FOR FACT-CHECK (flags: 8% / FRA 67 and RMD 73 / 75 not re-read today)
+TW-20261214-RER-06 | Irrevocable Trusts: What the Trustee Can Do That You Cannot | REFRESH LIGHT SMALL-TWEAK RESTRICTED | claude/twtw-rer-irrevocable-trustee-can-do-2026-12-14.html | earliest 2026-12-24 | IG NO | WAITING FOR FACT-CHECK (flag: 5-year look-back confirm at 42 U.S.C. 1396p)
+RJ-20261214-RER-02 | Flight Canceled? Your Refund Is Money Back, Not a Voucher | REFRESH FULL SMALL-TWEAK | claude/rj-rer-flight-canceled-refund-money-back-2026-12-14.html | earliest 2026-12-21 (airline cards Dec 16 to 19) | IG YES | WAITING FOR FACT-CHECK
