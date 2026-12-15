@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Passkeys Replace Passwords: 4 Things to Know</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--blue:#3e74b4;--bluefill:#e3ecf5;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--ink-wash:#e9ecf3;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 52px 0 52px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--ink-wash);border-radius:99px;padding:6px 16px;margin:20px 0 12px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:70px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:14px;}
+.headline .hl{display:block;white-space:nowrap;}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+.cell{border-radius:16px;padding:18px 22px 19px;text-align:center;border:1px solid var(--hairline);background:#fff;box-shadow:var(--shadow-card);}
+.cell.pk{background:var(--bluefill);border-color:#c9d8ea;}
+.cl{font-size:16px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--slate);}
+.cb{font-family:var(--font-display);font-size:60px;font-weight:700;line-height:1.05;margin:2px 0 2px;}
+.cell.pw .cb{color:var(--red);}
+.cell.pk .cb{color:var(--blue);}
+.cd{font-size:21px;font-weight:500;color:var(--ink-soft);line-height:1.25;}
+.col{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:2px 24px 4px;margin-bottom:12px;}
+.st{display:grid;grid-template-columns:50px 1fr;gap:12px;align-items:start;padding:17px 0;border-top:1px solid rgba(229,226,220,.9);}
+.st:first-child{border-top:none;}
+.st .k{width:40px;height:40px;border-radius:50%;background:var(--navy);font-weight:700;font-size:19px;color:var(--cream);display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.tt{font-size:26px;font-weight:700;color:var(--navy);line-height:1.2;}
+.td{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin-top:2px;}
+.td b{color:var(--navy);font-weight:700;}
+.why{background:var(--navy);border-radius:12px;padding:16px 28px 17px;margin-bottom:10px;}
+.wl{font-size:15px;font-weight:700;letter-spacing:1.6px;color:#c9cfdd;margin-bottom:4px;}
+.wt{font-size:24px;color:var(--cream);line-height:1.3;font-weight:500;}
+.wt b{font-weight:700;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<div class="pill">Don't get taken</div>
+<h1 class="headline"><span class="hl">Passkeys Replace Passwords:</span><span class="hl">4 Things to Know</span></h1>
+<div class="vs">
+<div class="cell pw"><div class="cl">Password</div><div class="cb">1 secret</div><div class="cd">You and the site share it. A breach or a fake login page can expose it.</div></div>
+<div class="cell pk"><div class="cl">Passkey</div><div class="cb">0 secrets</div><div class="cd">The site keeps only a public key. The private key stays with you.</div></div>
+</div>
+<div class="col">
+<div class="st"><span class="k">1</span><div><div class="tt">Your face or fingerprint stays on your phone</div><div class="td">You unlock it the way you unlock your device. The site <b>never receives your biometric data</b>.</div></div></div>
+<div class="st"><span class="k">2</span><div><div class="tt">A fake look-alike site gets nothing</div><div class="td">Each passkey is made for one site and one account, and <b>no shared secret is ever sent</b>.</div></div></div>
+<div class="st"><span class="k">3</span><div><div class="tt">A broken phone doesn't lose them</div><div class="td">Passkeys sync, end-to-end encrypted, through your Apple or Google account or a manager like <b>1Password</b>.</div></div></div>
+<div class="st"><span class="k">4</span><div><div class="tt">Set one up in security settings</div><div class="td">Look for <b>"Passkeys"</b>. On a computer, the site can show a QR code you scan with your phone.</div></div></div>
+</div>
+<div class="why"><div class="wl">THE CATCH</div><div class="wt">Adding a passkey <b>doesn't remove your password</b> as a way in. Keep that password strong and used nowhere else.</div></div>
+<p class="src">Sources: FIDO Alliance, Passkeys FAQ; Apple, About the security of passkeys; Google Account Help. Checked Dec. 15, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
