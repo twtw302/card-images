@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Car insurance cost in every state</title><style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--card:#ffffff;
+--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:26px 52px 0 52px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:53px;font-weight:700;color:var(--navy);line-height:1.02;letter-spacing:-1.6px;margin:0 0 4px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.hl.sub{font-size:44px;letter-spacing:-1px;color:var(--ink-soft);margin-top:6px}
+.tnum{font-variant-numeric:lining-nums tabular-nums}
+.card{background:var(--card);border:1px solid var(--hairline);border-radius:18px;box-shadow:var(--shadow-card)}
+.strip{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px;margin:12px 0 12px}
+.cell{background:#fff;border:1px solid var(--hairline);border-top:4px solid var(--navy);border-radius:12px;padding:8px 18px 9px}
+.cell.h{border-top-color:var(--red)}.cell.l{border-top-color:var(--blue)}
+.cell .lab{font-size:15px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--slate)}
+.cell .num{font-family:var(--font-display);font-weight:700;font-size:44px;color:var(--navy);line-height:1.05}
+.cell.h .num{color:var(--red)}.cell.l .num{color:var(--blue-text)}
+.cell .who{font-size:19px;color:var(--ink-soft);font-weight:500}
+.def{font-size:18px;color:var(--ink-soft);line-height:1.3;margin-bottom:10px}
+.def b{color:var(--navy)}
+.tbl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 0;padding:6px 6px}
+.col{padding:0 14px}
+.col+.col{border-left:1px solid var(--hairline)}
+.r{display:flex;justify-content:space-between;align-items:center;height:29px;padding:0 8px;border-radius:6px}
+.col .r:nth-child(even){background:#f6f5f2}
+.st{font-size:20px;font-weight:500;color:var(--ink-soft)}
+.v{font-size:20px;font-weight:700;color:var(--navy)}
+.r.hi{background:var(--red-tint)!important}.r.hi .v,.r.hi .st{color:var(--red);font-weight:700}
+.r.lo{background:var(--blue-tint)!important}.r.lo .v,.r.lo .st{color:var(--blue-text);font-weight:700}
+.why-label{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:1.5px;text-transform:uppercase;margin:12px 0 7px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+.w{display:flex;gap:10px;align-items:flex-start;background:var(--soft-fill);border-radius:12px;padding:8px 14px}
+.w.wide{grid-column:1 / span 2}
+.n{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.w p{font-size:21px;line-height:1.26;color:var(--ink-soft)}
+.w p b{color:var(--navy)}
+.source{font-size:15px;color:var(--slate);line-height:1.3;margin-top:8px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">CARS</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">What Car Insurance Costs in Every State</span><span class="hl sub">(and Why Yours Might Be Higher)</span></h1>
+<div class="strip">
+<div class="cell"><div class="lab">U.S. average, 2024</div><div class="num tnum">$1,432</div><div class="who">per insured car, per year</div></div>
+<div class="cell h"><div class="lab">Highest</div><div class="num tnum">$2,018</div><div class="who">Florida</div></div>
+<div class="cell l"><div class="lab">Lowest</div><div class="num tnum">$907</div><div class="who">North Dakota</div></div>
+</div>
+<div class="card tbl"><div class="col"><div class="r"><span class="st">Alabama</span><span class="v tnum">$1,178</span></div><div class="r"><span class="st">Alaska</span><span class="v tnum">$1,231</span></div><div class="r"><span class="st">Arizona</span><span class="v tnum">$1,471</span></div><div class="r"><span class="st">Arkansas</span><span class="v tnum">$1,172</span></div><div class="r"><span class="st">California</span><span class="v tnum">$1,454</span></div><div class="r"><span class="st">Colorado</span><span class="v tnum">$1,601</span></div><div class="r"><span class="st">Connecticut</span><span class="v tnum">$1,564</span></div><div class="r"><span class="st">Delaware</span><span class="v tnum">$1,620</span></div><div class="r"><span class="st">D.C.</span><span class="v tnum">$1,840</span></div><div class="r hi"><span class="st">Florida</span><span class="v tnum">$2,018</span></div><div class="r"><span class="st">Georgia</span><span class="v tnum">$1,758</span></div><div class="r"><span class="st">Hawaii</span><span class="v tnum">$935</span></div><div class="r"><span class="st">Idaho</span><span class="v tnum">$956</span></div><div class="r"><span class="st">Illinois</span><span class="v tnum">$1,264</span></div><div class="r"><span class="st">Indiana</span><span class="v tnum">$1,019</span></div><div class="r"><span class="st">Iowa</span><span class="v tnum">$973</span></div><div class="r"><span class="st">Kansas</span><span class="v tnum">$1,064</span></div></div><div class="col"><div class="r"><span class="st">Kentucky</span><span class="v tnum">$1,150</span></div><div class="r"><span class="st">Louisiana</span><span class="v tnum">$1,880</span></div><div class="r"><span class="st">Maine</span><span class="v tnum">$935</span></div><div class="r"><span class="st">Maryland</span><span class="v tnum">$1,626</span></div><div class="r"><span class="st">Massachusetts</span><span class="v tnum">$1,504</span></div><div class="r"><span class="st">Michigan</span><span class="v tnum">$1,631</span></div><div class="r"><span class="st">Minnesota</span><span class="v tnum">$1,232</span></div><div class="r"><span class="st">Mississippi</span><span class="v tnum">$1,315</span></div><div class="r"><span class="st">Missouri</span><span class="v tnum">$1,274</span></div><div class="r"><span class="st">Montana</span><span class="v tnum">$1,081</span></div><div class="r"><span class="st">Nebraska</span><span class="v tnum">$1,108</span></div><div class="r"><span class="st">Nevada</span><span class="v tnum">$1,704</span></div><div class="r"><span class="st">New Hampshire</span><span class="v tnum">$1,073</span></div><div class="r"><span class="st">New Jersey</span><span class="v tnum">$1,748</span></div><div class="r"><span class="st">New Mexico</span><span class="v tnum">$1,180</span></div><div class="r"><span class="st">New York</span><span class="v tnum">$1,981</span></div><div class="r"><span class="st">North Carolina</span><span class="v tnum">$1,038</span></div></div><div class="col"><div class="r lo"><span class="st">North Dakota</span><span class="v tnum">$907</span></div><div class="r"><span class="st">Ohio</span><span class="v tnum">$1,037</span></div><div class="r"><span class="st">Oklahoma</span><span class="v tnum">$1,183</span></div><div class="r"><span class="st">Oregon</span><span class="v tnum">$1,269</span></div><div class="r"><span class="st">Pennsylvania</span><span class="v tnum">$1,267</span></div><div class="r"><span class="st">Rhode Island</span><span class="v tnum">$1,671</span></div><div class="r"><span class="st">South Carolina</span><span class="v tnum">$1,498</span></div><div class="r"><span class="st">South Dakota</span><span class="v tnum">$1,037</span></div><div class="r"><span class="st">Tennessee</span><span class="v tnum">$1,165</span></div><div class="r"><span class="st">Texas</span><span class="v tnum">$1,578</span></div><div class="r"><span class="st">Utah</span><span class="v tnum">$1,281</span></div><div class="r"><span class="st">Vermont</span><span class="v tnum">$942</span></div><div class="r"><span class="st">Virginia</span><span class="v tnum">$1,218</span></div><div class="r"><span class="st">Washington</span><span class="v tnum">$1,416</span></div><div class="r"><span class="st">West Virginia</span><span class="v tnum">$1,179</span></div><div class="r"><span class="st">Wisconsin</span><span class="v tnum">$1,015</span></div><div class="r"><span class="st">Wyoming</span><span class="v tnum">$1,012</span></div></div></div>
+<div class="why-label">Why your bill might be higher</div>
+<div class="why">
+<div class="w"><span class="n">1</span><p><b>Full coverage.</b> The average includes liability-only cars. A policy with all three averaged <b>$1,612</b>.</p></div>
+<div class="w"><span class="n">2</span><p><b>Your limits and deductibles.</b> Check the declarations page.</p></div>
+<div class="w"><span class="n">3</span><p><b>Where the car is kept,</b> down to the ZIP code.</p></div>
+<div class="w"><span class="n">4</span><p><b>Your record:</b> accidents, tickets, and claims in recent years.</p></div>
+<div class="w"><span class="n">5</span><p><b>The car:</b> its make, model, and age.</p></div>
+<div class="w"><span class="n">6</span><p><b>Your credit-based insurance score,</b> where your state allows it.</p></div>
+</div>
+<p class="source">Average expenditure: liability, collision, and comprehensive premium written in a state, divided by insured cars; not a quote. Source: NAIC, 2024 Auto Insurance Database Average Premium Supplement (Sept. 2026), Tables 4 and 5; rating factors from the NAIC and the Maine Bureau of Insurance. Checked Dec. 15, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

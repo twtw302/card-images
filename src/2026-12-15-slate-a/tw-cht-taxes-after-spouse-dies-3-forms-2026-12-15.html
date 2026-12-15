@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Taxes after a spouse dies</title><style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--card:#ffffff;
+--hairline:#e5e2dc;--soft-fill:#efece7;--blush:#f5eeec;--ink-wash:#e9ecf3;--navy50:#f3f5f9;
+--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--navy-tint:#f2f3f8;--creme:#F4EDCA;
+--r-sm:12px;--r-md:18px;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.02;letter-spacing:-1.8px;margin:0 0 6px -4px}
+.headline .hl{display:block;white-space:nowrap}
+.hl.sub{font-size:44px;letter-spacing:-1px;color:var(--ink-soft);margin-top:8px}
+.framing{font-size:25px;font-weight:500;color:var(--ink-soft);line-height:1.34;max-width:960px;margin:8px 0 18px}
+.tnum{font-variant-numeric:lining-nums tabular-nums}
+.card{background:var(--card);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+.takeaway{position:relative;background:var(--soft-fill);border-radius:var(--r-sm);padding:14px 26px 14px 34px}
+.takeaway::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:5px;border-radius:99px;background:var(--navy)}
+.source{font-size:15px;color:var(--slate);line-height:1.35;margin-top:10px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">TAXES</span></div>
+<main class="content">
+<style>
+.relief{background:var(--navy);border-radius:16px;padding:16px 28px;margin:4px 0 16px;color:var(--cream);font-size:26px;font-weight:500;line-height:1.3}
+.relief b{color:#fff}
+.lab{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;display:flex;justify-content:space-between}
+.ladder{overflow:hidden;margin-bottom:16px}
+.step{display:grid;grid-template-columns:170px 1fr 200px;gap:18px;align-items:center;padding:17px 24px;border-top:1px solid var(--hairline)}
+.step:first-child{border-top:none}
+.when{font-size:17px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--slate);line-height:1.25}
+.st h3{font-size:25px;font-weight:700;color:var(--navy);line-height:1.2}
+.st p{font-size:22px;color:var(--ink-soft);line-height:1.27}
+.amt{font-family:var(--font-display);font-weight:700;font-size:46px;color:var(--navy);text-align:right;line-height:1;letter-spacing:-.5px}
+.amt.blue{color:var(--blue-text)}
+.amt.red{color:var(--red)}
+.amt small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);letter-spacing:.3px;margin-top:4px}
+.step.s3{background:var(--red-tint)}
+.alt{font-size:22px;color:var(--ink-soft);margin-top:4px}
+.alt b{color:var(--navy)}
+.forms{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.f{background:#fff;border:1px solid var(--hairline);border-top:4px solid var(--navy);border-radius:12px;padding:12px 18px}
+.f .fn{font-family:var(--font-display);font-weight:700;font-size:36px;color:var(--navy);line-height:1.05}
+.f p{font-size:22px;color:var(--ink-soft);line-height:1.27;margin-top:6px}
+.f p b{color:var(--navy)}
+.also{font-size:22px;color:var(--ink-soft);margin:12px 0 14px;line-height:1.3}
+.tk{font-size:26px;font-weight:500;color:var(--navy);line-height:1.3}
+.also b{color:var(--navy)}
+</style>
+<h1 class="headline"><span class="hl">What Changes on Your Taxes</span><span class="hl">After a Spouse Dies</span><span class="hl sub">(and the 3 Forms to Update)</span></h1>
+<div class="relief">The year your spouse dies, you can still <b>file jointly</b>: the joint tax brackets and the full joint standard deduction.</div>
+<div class="lab"><span>Your filing status, year by year</span><span>2027 standard deduction</span></div>
+<div class="card ladder tnum">
+<div class="step"><div class="when">Year of death</div><div class="st"><h3>Married filing jointly</h3><p>If you don't remarry that year.</p></div><div class="amt blue">$33,200</div></div>
+<div class="step"><div class="when">Next 2 years</div><div class="st"><h3>Qualifying surviving spouse</h3><p>Only with a dependent child living with you, and you pay over half the home's costs.</p></div><div class="amt blue">$33,200</div></div>
+<div class="step s3"><div class="when">After that, or no child</div><div class="st"><h3>Single</h3><p class="alt">Or <b>head of household</b>, $24,925, if you keep up a home for a qualifying person.</p></div><div class="amt red">$16,600</div></div>
+</div>
+<div class="lab"><span>The 3 forms to update, and who gets each</span></div>
+<div class="forms">
+<div class="f"><div class="fn">Form W-4</div><p>To your <b>employer</b>, if you still work.</p></div>
+<div class="f"><div class="fn">Form W-4P</div><p>To the <b>pension or annuity</b> payer.</p></div>
+<div class="f"><div class="fn">Form W-4V</div><p>To <b>Social Security</b>: 7%, 10%, 12%, or 22%.</p></div>
+</div>
+<p class="also">Taking IRA withdrawals? <b>Form W-4R.</b> No withholding? <b>Form 1040-ES</b> estimates.</p>
+<div class="takeaway"><p class="tk">The step: before your first year filing single or head of household, give each payer a new form. Otherwise withholding can keep running at married rates.</p></div>
+<p class="source">2027 amounts, before the extra deduction for age 65 or blindness. Sources: IRS Publications 501, 505, and 559; IRS 2027 inflation adjustments (Rev. Proc. 2026-35); Forms W-4P and W-4V. As of Dec. 15, 2026.</p>
+
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
