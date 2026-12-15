@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Retire on 40000 a year</title><style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--card:#ffffff;
+--hairline:#e5e2dc;--soft-fill:#efece7;--blush:#f5eeec;--ink-wash:#e9ecf3;--navy50:#f3f5f9;
+--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--navy-tint:#f2f3f8;--creme:#F4EDCA;
+--r-sm:12px;--r-md:18px;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:62px;font-weight:700;color:var(--navy);line-height:1.02;letter-spacing:-1.8px;margin:0 0 6px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.hl.sub{font-size:42px;letter-spacing:-1px;color:var(--ink-soft);margin-top:8px}
+.framing{font-size:25px;font-weight:500;color:var(--ink-soft);line-height:1.34;max-width:960px;margin:8px 0 18px}
+.framing b{color:var(--navy)}
+.tnum{font-variant-numeric:lining-nums tabular-nums}
+.card{background:var(--card);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+.steps-label{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.st{display:flex;gap:12px;align-items:flex-start;background:var(--soft-fill);border-radius:12px;padding:14px 16px}
+.n{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.st p{font-size:22px;line-height:1.28;color:var(--ink-soft)}
+.st p b{color:var(--navy)}
+.takeaway{position:relative;background:var(--soft-fill);border-radius:var(--r-sm);padding:14px 26px 14px 34px}
+.takeaway::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-text{font-size:26px;font-weight:500;color:var(--navy);line-height:1.3}
+.fn{font-size:15px;color:var(--slate);line-height:1.35;margin:10px 4px 0}
+
+.cmp{overflow:hidden;margin-bottom:20px}.headline{font-size:62px}
+.ch{display:grid;grid-template-columns:1fr 230px 230px;background:var(--navy);color:var(--cream);font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:11px 26px;margin:-1px -1px 0;border-radius:17px 17px 0 0}
+.ch span:not(:first-child),.cr span:not(:first-child){text-align:right}
+.cr{display:grid;grid-template-columns:1fr 230px 230px;padding:32px 26px;border-top:1px solid var(--hairline);align-items:center;font-size:23px;color:var(--ink-soft)}
+.cr:nth-child(2){border-top:none}
+.cr b{font-size:30px;color:var(--navy);text-align:right}
+.cr small{display:block;font-size:17px;color:var(--slate)}
+.cr.gap b{color:var(--red)}
+.cr.save{background:var(--navy50)}
+.cr.save b{font-family:var(--font-display);font-size:50px;line-height:1}
+.cr.save b.blue{color:var(--blue-text)}
+.math{position:relative;background:var(--soft-fill);border-radius:12px;padding:18px 26px 18px 34px;margin-bottom:16px}
+.math::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:5px;border-radius:99px;background:var(--navy)}
+.math p{font-size:27px;font-weight:500;color:var(--navy);line-height:1.3}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content">
+<h1 class="headline"><span class="hl">Who Can Retire on $40,000 a Year</span><span class="hl sub">(and the Savings It Takes)</span></h1>
+<p class="framing">Spending $40,000 a year in retirement: what an average Social Security check covers, and the savings needed for the rest.</p>
+<div class="card cmp">
+<div class="ch"><span>Yearly</span><span>Single retiree</span><span>Retired couple</span></div>
+<div class="cr"><span>Spending</span><b class="tnum">$40,000</b><b class="tnum">$40,000</b></div>
+<div class="cr"><span>Average Social Security<small>$2,170 and $3,355 a month, Jan. 2027</small></span><b class="tnum">$26,040</b><b class="tnum">$40,260</b></div>
+<div class="cr gap"><span>Gap savings must fill</span><b class="tnum">$13,960</b><b class="tnum" style="color:var(--blue-text)">$0</b></div>
+<div class="cr save"><span>Savings it takes</span><b class="tnum">$349,000</b><b class="tnum blue">$0</b></div>
+</div>
+<div class="math"><p>Savings = the yearly gap &times; 25. That is a 4% first-year withdrawal, a rule of thumb, not a guarantee: $13,960 &times; 25 = $349,000.</p></div>
+<div class="takeaway"><p class="takeaway-text">A couple with two average checks can cover $40,000. A single retiree needs about $349,000 saved.</p></div>
+<p class="fn">Averages are SSA's estimates for January 2027 after the 3.6% raise, before Medicare premiums. Taxes and health costs are not included, and they raise the savings needed. Your own check may be higher or lower. Sources: SSA 2027 COLA fact sheet. Checked Dec. 15, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
