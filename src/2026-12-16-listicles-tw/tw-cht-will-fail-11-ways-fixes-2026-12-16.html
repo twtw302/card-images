@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:78px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 8px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.hl.sub{font-size:40px;letter-spacing:-0.8px;color:var(--ink-soft);margin-top:6px}
+.framing{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin:4px 0 14px}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07)}
+.tbl{overflow:hidden}
+.th{display:grid;grid-template-columns:40px 1fr 420px;gap:0 16px;background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:9px 22px}
+.row{display:grid;grid-template-columns:40px 1fr 420px;gap:0 16px;padding:5px 22px;border-top:1px solid var(--hairline);align-items:center}
+.th + .row{border-top:none}
+.n{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.item{font-size:22px;font-weight:700;color:var(--navy);line-height:1.18}
+.note{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.22;margin-top:2px}
+.val{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--navy);line-height:1.15;text-align:right;font-variant-numeric:lining-nums}
+.val small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);line-height:1.2}
+.row.hero{background:var(--soft-fill)}
+.row.hero .val{font-size:46px;color:var(--navy)}
+.row.blue .val{color:var(--blue-text)}
+.row.red .val{color:var(--red)}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:8px 4px 10px}
+.takeaway{position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:26px;font-weight:500;color:var(--navy);line-height:1.26}
+.row .val{font-family:var(--font-body);font-weight:500;font-size:22px;text-align:left;color:var(--ink-soft);line-height:1.22} .row .item{font-weight:700}</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">ESTATE</span></div>
+<main class="content"><h1 class="headline"><span class="hl">11 Ways a Will Can Fail,</span><span class="hl">and the Fix for Each</span></h1>
+<div class="card tbl"><div class="th"><span>#</span><span>How it fails</span><span>The fix</span></div><div class="row"><span class="n">1</span><div class="it"><div class="item">Not signed or witnessed the way the state requires</div></div><div class="val">Sign with 2 witnesses (or a notary where allowed).</div></div><div class="row"><span class="n">2</span><div class="it"><div class="item">Handwritten, in a state that won't accept it</div></div><div class="val">New York limits them to military and mariners. Use witnesses.</div></div><div class="row"><span class="n">3</span><div class="it"><div class="item">A beneficiary form says something else</div></div><div class="val">Accounts with a beneficiary pass outside the will. Update the forms.</div></div><div class="row"><span class="n">4</span><div class="it"><div class="item">A joint account goes to the co-owner</div></div><div class="val">Joint money skips the will. Retitle it if that's not the plan.</div></div><div class="row"><span class="n">5</span><div class="it"><div class="item">You divorced and never updated it</div></div><div class="val">Gifts to an ex are usually revoked. Rewrite the will anyway.</div></div><div class="row"><span class="n">6</span><div class="it"><div class="item">An heir died before you</div></div><div class="val">Name an alternate for every gift.</div></div><div class="row"><span class="n">7</span><div class="it"><div class="item">No executor, or no backup</div></div><div class="val">The court picks, starting with your spouse. Name two.</div></div><div class="row"><span class="n">8</span><div class="it"><div class="item">The original is lost</div></div><div class="val">A copy needs extra proof in court. Tell your executor where it is.</div></div><div class="row"><span class="n">9</span><div class="it"><div class="item">No guardian named for minor children</div></div><div class="val">Name one in the will.</div></div><div class="row"><span class="n">10</span><div class="it"><div class="item">Challenged for undue influence or capacity</div></div><div class="val">The challenger must prove it. Sign with witnesses who can say so.</div></div><div class="row"><span class="n">11</span><div class="it"><div class="item">Filed too late</div></div><div class="val">3 years under the model code, 4 in Texas. File promptly.</div></div></div><p class="fn">Rules vary by state. Rows 1, 5, 6, 7, 9, 10, and 11 follow the Uniform Probate Code (2-502, 2-804, 2-603, 3-203, 5-202, 3-407, 3-108), the model many states use. Also N.Y. EPTL 3-2.2; Tex. Est. Code 256.003, 256.156. Checked Dec. 16, 2026.</p><div class="takeaway"><div class="takeaway-label">Your first step</div><div class="takeaway-text">Read your will next to every beneficiary form. Where they disagree, the form wins.</div></div></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
