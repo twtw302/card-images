@@ -1,0 +1,6 @@
+REPOST POOL STATUS, DECEMBER 2, 2026, 11:00 AM, main chat, next batch of broad refreshes (replaces the 10:25 AM version of this file). Companion to claude/repost-pool-status.md; fold in. page | pool row | date | status | note
+TW | oct-nov 6ad36b3ef8e6d48c17dd0ffa (cars most likely to reach 250,000 miles; key cars-toyota-sequoia-42-3) | 2026-12-02 | USED | REFRESH FULL built TW-20261202-CHT-RF21, scheduled Dec 4 8:54 PM (6b104244f76f7f8c83475621)
+TW | oct-nov 6ad8a34fc94a4e12cc855065 (buying a home at 30, 1981 against 2025; key home-30-year-old-buying) | 2026-12-02 | USED | REFRESH FULL built TW-20261202-CHT-RF22, scheduled Dec 5 8:01 PM (6b1042452d7a230724db0cfb)
+TW | oct-nov 6adf2f5db11a0f7a8e86c1de (FBI alert, a family safe word; key protect-fbi-s-alert-ai) | 2026-12-02 | OPEN | claim released; not built; the card is already in current chrome, so a refresh needs a second visible change
+TW | oct-nov 6addf58b0e9f0eb6b2eb1a48 (medical debt, 1 in 6 households; key home-about-one-six-u) | 2026-12-02 | OPEN | claim released; not built
+TW | oct-nov 6ae4f453e6135a6bfceca741 (every federal student loan rule that changed in 2026; key family-student-loan-rules-2026) | 2026-12-02 | OPEN | claim released; not built; stop-list subject, allowed as a dated change list

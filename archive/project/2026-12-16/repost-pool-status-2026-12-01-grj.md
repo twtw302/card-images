@@ -1,0 +1,1 @@
+CLAIMED 2026-12-01 14:20 chat | TW | GR-J | BUF-693b3393443a8c567205abc2 (2025-12-13, 16.6x, times_run 1) | REFRESH (FULL) | TW-20261201-RER-GRJ | READY FOR 1:30, earliest 2026-12-05. Built as 2025 SCF median net worth by age with each stage's rule; R.J. picked FULL by-age numbers in chat.

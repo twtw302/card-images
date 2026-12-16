@@ -1,0 +1,3 @@
+TW | oct-nov 6af0d078562f2e6de9dabb6f (Disabled Before 22? An Adult Child Can Collect on a Parent's Record) | 2026-12-14 | CLAIMED | w6
+TW | oct-nov 6af0d078562f2e6de9dabb6f (Disabled Before 22? An Adult Child Can Collect on a Parent's Record) | 2026-12-14 | USED | REFRESH FULL, SMALL-TWEAK built TW-20261214-RER-04 (twtw-rer-disabled-adult-child-parent-record-2026-12-14.html); SGA to $1,770 for 2027, step in navy panel, regulation sources; earliest 2026-12-24
+TW | oct-nov 6aef802fd6bbae6fa1a95c67 (3 Tax Mistakes in Your 60s, and 3 More in Your 70s) | 2026-12-14 | SKIPPED | already refreshed as TW-20261203-RER-90 and SENT on The Ways To Wealth 2026-12-11 (Buffer 6b1468058f3fff7d7280df65); next open 2027-01-10

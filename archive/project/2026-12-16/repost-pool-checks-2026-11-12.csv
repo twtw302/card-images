@@ -1,0 +1,23 @@
+post_id,pool,checked,status
+6aac46288e95c5c63edc0f9f,twtw,2026-11-12,USED 2026-11-12 TW-20261112-RER-01
+6ac62cdffd181a4cc1682e4a,twtw,2026-11-12,USED 2026-11-12 TW-20261112-RER-02
+6aaafd3c479bc176cf2f5d36,twtw,2026-11-12,USED 2026-11-12 TW-20261112-RER-03
+6abbd16ee288bad4a9980152,twtw,2026-11-12,REBUILD (banned word unlock on card; VA rate changes Dec 1; SNAP fiscal 2027)
+6ac780f4acaabc1ddb15fd3e,twtw,2026-11-12,REBUILD (2025 SCF released Oct 9 2026; card uses 2022)
+6aa453437507b9e8f15064aa,twtw,2026-11-12,WAIT (2026 rules card; rebuild for 2027)
+6abc12e8eff1bf0bbefffc35,twtw,2026-11-12,OPEN (50 rates secondary; re-derive from Census before running)
+6aa3e983f7adbf28b3529c04,twtw,2026-11-12,DROPPED (URL on card; phone settings are the R.J. Weiss page subject)
+6ac55498e9b09d4fa0b315ae,twtw,2026-11-12,DROPPED (other page's card: Costco gas pump skimming ran on R.J. Weiss first)
+6ac40d07a23d5fe791c47974,twtw,2026-11-12,DROPPED (other page's subject: SIM swap ran on R.J. Weiss first)
+6abfd04b128c7d87741f2295,twtw,2026-11-12,DROPPED (Costco membership is the R.J. Weiss page subject)
+6ac4079d803ba4661974b21d,twtw,2026-11-12,DROPPED (Costco membership is the R.J. Weiss page subject)
+6aaaed00ff30d595ee9483df,twtw,2026-11-12,DROPPED (other page's card: obituary scam ran on R.J. Weiss first, Aug 17)
+6ab19b6c10ff4aa66a8d0ec6,twtw,2026-11-12,DROPPED (22 percent bracket is the R.J. Weiss page subject; ran there Nov 4 to 7)
+6a73275b9e40227961e0357d,rj-summer,2026-11-12,REBUILD (banned word quietly on card)
+6a9094c47a992aa2dd5342b3,rj-summer,2026-11-12,REBUILD after Dec 5 (Grubhub perk replaced; Amex offer not Tier-clean)
+6a4cfab55cb899a6e80c6642,rj-summer,2026-11-12,REBUILD (not 4:5; Prime perks changed)
+6a3d4b1d01403018290cbef7,rj-summer,2026-11-12,REBUILD (not 4:5; prices need re-reading)
+69c1949636144207350c5d3a,rj-spring,2026-11-12,REBUILD candidate (1278449 impr; DEALS. POINTS. HACKS. masthead)
+69e23cf97a3cd7a6600ae860,rj-spring,2026-11-12,REBUILD candidate (1199797 impr; old masthead)
+69dd1bd1fa5ca6414c09f316,rj-spring,2026-11-12,REBUILD candidate (736644 impr; old masthead)
+69c3c65b69dc43d2540ce9f0,rj-spring,2026-11-12,REBUILD candidate (517169 impr; old masthead; legroom figures need re-reading)

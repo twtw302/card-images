@@ -1,0 +1,2 @@
+TW | oct-nov 6aeba4a44cb090f0ac3e2227 (13 States Don't Tax IRA and 401(k) Withdrawals) | 2026-12-05 | CLAIMED | 4:50 AM run, worker d
+TW | oct-nov 6aeba4a44cb090f0ac3e2227 (13 States Don't Tax IRA and 401(k) Withdrawals) | 2026-12-05 | REFRESH | worker d, card TW-20261205-RER-01 FULL, IG YES; earliest Dec 7 (suggest Dec 8+); counts unchanged 13/21/16 (Oregon credit sunset is 2032 in the 2025 ORS edition, so run C's Oregon note does not apply)

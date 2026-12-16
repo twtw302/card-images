@@ -1,0 +1,3 @@
+REPOST POOL STATUS, December 3, 2026, worker w2 (wins over the CLAIMED lines in claude/repost-pool-status-2026-12-03.md)
+TW | oct-nov 6ae8fb4475f67556d88f5784 (SNAP's Income Limits for Every Household Size) | 2026-12-03 | USED (REFRESH FULL built TW-20261203-RER-11, SMALL-TWEAK; earliest 2026-12-03)
+TW | oct-nov 6ad7d2169d5a6d3732589f51 (Still working at 65: the Medicare question; image headline "5 Medicare Mistakes That Cost Retirees for Life") | 2026-12-03 | WAIT until 2026-12-24 (same headline and card sent Nov 23 as TW-20261122-RER-01, Buffer 6b0434cde94d538757bb7f4a; same question again Nov 29; 30-day rule)

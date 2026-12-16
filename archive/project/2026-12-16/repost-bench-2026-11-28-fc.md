@@ -1,0 +1,4 @@
+BENCH UPDATE, Nov 28, 11:03 AM fact-check (companion to claude/repost-bench.md and claude/repost-bench-2026-11-28.md)
+READY (fact-check Nov 28; use claude/factcheck-fixes-2026-11-28.md for copy changes):
+The Ways To Wealth: TW-20261128-RER-01 (PASS WITH FIX, earliest Nov 29); TW-20261128-RER-02 (PASS WITH FIX, Nov 29); TW-20261128-RER-12 (PASS WITH FIX, Nov 29); TW-20261128-RER-11 (PASS WITH FIX, Nov 28, not same day as TW-20261117-CHT-RF302); TW-20261128-RER-21 (PASS WITH FIX, Dec 1); TW-20261127-RER-11 (PASS WITH FIX, Dec 1); TW-20261127-RER-12 (PASS WITH FIX, Dec 1, 7 days after TRUST8 if that runs); TW-20261128-RER-33 (PASS WITH FIX, Dec 2); TW-20261128-RER-32 (PASS WITH FIX, Dec 4); TW-20261128-RER-31 (PASS, Dec 5); TW-20261127-RER-13 (PASS WITH FIX, Dec 6); TW-20261128-RER-03 (PASS WITH FIX, Dec 7).
+R.J. Weiss: RJ-20261128-RER-01 (PASS, Nov 29); RJ-20261127-RER-04 (PASS WITH FIX, headline now "...Is Mostly a Myth", Dec 13).

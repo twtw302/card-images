@@ -1,0 +1,2 @@
+TW | oct-nov 6ad1327bb1b4c606479fb969 (After a Spouse Dies: 6 Rules That Protect You) | 2026-12-03 | DROPPED (loser screen: tax explainer in sentences; six sentence boxes plus a timeline, not a table, worked example, or dated change)
+TW | oct-nov 6ac406c2af9454bddc691f40 (The Millionaire Tax Checklist: 10 Ways to Keep More of What You've Saved) | 2026-12-03 | USED (REFRESH FULL built TW-20261203-RER-41; earliest 2026-12-15)

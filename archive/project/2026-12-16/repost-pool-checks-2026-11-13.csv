@@ -1,0 +1,7 @@
+post_id,pool,checked,status
+6abbd12300f89723511ad89d,twtw,2026-11-13,WAIT until 2027-01-10 (separate pages: R.J. Weiss page ran the same question Nov 11 as RJ-20261111-ADO-02 Adding a child to Mom's bank account can override her will; original waits 60 days after the copy)
+6ac63213f3e0f76ae237012e,twtw,2026-11-13,DROPPED (pool image URL is the Federal Tax Changes for 2026 and 2027 card, not the 62 card: the October 9 wrong-caption pairing; find the true 62 image before any rerun)
+6ac012821ad576ca665b518c,twtw,2026-11-13,WAIT (same question ran Nov 10 as Two Spouses, Two Retirement Calendars; clears 2026-12-10)
+6abad3426fb4acd9368d5686,twtw,2026-11-13,OPEN (150 state cells need re-verification at each state's revenue department for tax year 2026; too large for a morning run, give it a dedicated pass)
+6ab507b83f5e4dffb440ddee,twtw,2026-11-13,REBUILD (image is 1080 by 1530, not 4:5)
+6abfd2d1ab02e32aefc012da,twtw,2026-11-13,REBUILD (historical return chart lacks the backtest line at LEAD size, Creation System 2.5 item 9a)

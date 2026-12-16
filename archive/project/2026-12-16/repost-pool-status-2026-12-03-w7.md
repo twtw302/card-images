@@ -1,0 +1,2 @@
+TWTW | oct-nov 6ad66525f656a32cf7f5a355 (One more year of work at 66) | 2026-12-03 | USED (REFRESH FULL built TW-20261203-RER-61; earliest 2026-12-09)
+TWTW | oct-nov 6acfebab20bdc95f5622e814 ($50,000 IRA withdrawal, state by state) | 2026-12-03 | REFRESH NEEDED (50-state dollar figures not re-verified in the time box; confirmed OH, IN, MI, RI, KY, NJ, NY only; CT threshold conflict flagged; earliest 2026-12-11 once built; see claude/rerun-log-2026-12-03-w7.md)

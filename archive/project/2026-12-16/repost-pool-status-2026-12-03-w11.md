@@ -1,0 +1,1 @@
+RJ | oct-nov 6af4c72c2f8776bfa37a5902 (How Much of a Typical Full-Time Paycheck Goes to Basic Living Costs for One Adult) | 2026-12-03 | USED (REFRESH FULL built RJ-20261203-RER-51; SMALL-TWEAK; earliest 2026-12-13)

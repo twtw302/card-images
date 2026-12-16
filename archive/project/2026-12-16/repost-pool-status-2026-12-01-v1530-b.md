@@ -1,0 +1,4 @@
+REPOST POOL STATUS, DECEMBER 1, 2026, 3:45 PM, v15.30 re-screen, amendment b (chat). Companion to claude/repost-pool-status-2026-12-01-v1530.md; where the two differ, this file wins. page | pool row | date | status | note
+TW | oct-nov row with key tax-over-car-s-first (10-year upkeep cost by car brand, Oct 23, 888,165) | 2026-12-01 | STAYS OUT | R.J., Dec 1, 3:43 PM: the card stays on the R.J. Weiss page, where it first ran (April 23); its rows there are rj-jan-sep and top RJ 29, which wait to about Dec 20 under the 60-day rule
+TW | every BROAD oct-nov row | 2026-12-01 | OPEN as listed | R.J., Dec 1, 3:43 PM: a refresh of a broad card that already ran on The Ways To Wealth builds without a daily pick and counts toward the 6 broad cards a day
+TW | the ten largest oct-nov rows | 2026-12-01 | PACING | two or three a day in strong slots; the two-bedroom rent wage card first; the one-bedroom card (key home-rent-wage-one-bedroom-by-state) at least 7 days after it

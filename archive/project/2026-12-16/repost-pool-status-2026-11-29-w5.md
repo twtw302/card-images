@@ -1,0 +1,3 @@
+REPOST POOL STATUS, NOVEMBER 29, 2026, 4:50 AM run, worker 5 (round 2). page | pool row | date | status | note. Checked about 5:05 AM; nothing built.
+TW | jan-sep 6a7322a4163d1fbc0194f543 (tax torpedo, Aug 7) | 2026-11-29 | DROPPED | already refreshed Nov 28 as TW-20261128-RER-11 (The Tax Torpedo That Hits Middle-Class Retirees), scheduled Dec 1 12:57 PM; same lineage, not before 2027-01-15
+TW | jan-sep 6a7630ac314479438e125e70 (couple takes in $120,000 and owes $0, Aug 10) | 2026-11-29 | WAIT | rebuilt as TW-20261109-RER-03 (Same $120,000 in Retirement: $7,192 of Federal Tax, or $0; key tax-couple-120k-zero-tax), sent about Nov 18; not before 2027-01-02 (45 days); move to 2027 figures then (Rev. Proc. 2026-35, $33,200 MFJ, $1,700 additional per spouse)

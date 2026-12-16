@@ -1,0 +1,3 @@
+REPOST POOL STATUS, DECEMBER 2, 2026, 4:50 AM Refreshes + Scores run, worker w3 (fold into claude/repost-pool-status.md). page | pool row | date | status | note
+TW | 6ac62a769490a3d23ded7fe8 (Key Retirement Ages, Oct 12, 675,880) | 2026-12-02 | WAIT | same card ran Nov 21 as Key Retirement Ages in 2027 (Buffer 6aff4fc1e5f83edb5732921f, already on the 2027 limits); clears 2026-12-21; 2027 IRS figures verified today in claude/rerun-log-2026-12-02-w3.md
+TW | 6ad28dbec6089b01309a4927 (5 Reasons to Claim Social Security at 62, and 5 to Wait Until 70, Oct 19, 701,573) | 2026-12-02 | USED | TW-20261202-RER-21, REFRESH FULL, earliest 2026-12-15 at 7:39 AM or later (claiming-age one a week)

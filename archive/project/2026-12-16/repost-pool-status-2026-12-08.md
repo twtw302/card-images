@@ -1,0 +1,15 @@
+DECEMBER 8, 2026, 4:50 AM Refreshes + Scores (page | row | date | status | note). Companion to claude/repost-pool-status.md; fold in. 30-day spacing (R.J., Dec 1).
+Rows taken from the "Not claimed" and "opening later" lists in claude/repost-pool-status-2026-12-07-runc.md (supply note there: the screen of every TWTW post since Oct 1 and every R.J. Weiss post since Sep 28 left no other strong unrefreshed row).
+CLAIMED about 5:00 AM, before any build:
+TW | buffer 6af484d55e84a1f10e5d1d71 (How Long Retirement Savings Lasted, by Withdrawal Rate; heat table; sent Nov 16, 169,226; opens Dec 16) | 2026-12-08 | CLAIMED | batch h
+TW | buffer 6af4c935 (12 Rules Too Late; opens Dec 14; build for Dec 20 or later, away from 8 Retirement Nightmares Dec 13) | 2026-12-08 | CLAIMED | batch i
+RJ | buffer 6af35907 (family health insurance quotes; opens Dec 16) | 2026-12-08 | CLAIMED | batch j
+RJ | buffer 6aede0aee45c1855cb441140 (Hotel Senior Rates: The Age Rule at 6 Big Chains; opens Dec 15; Marriott blocker) | 2026-12-08 | CLAIMED | batch j, second
+RJ | buffer 6af3259f (13 luxuries; opens Dec 21) | 2026-12-08 | CLAIMED | batch k
+Final statuses, about 5:05 AM (captions claude/rer-captions-2026-12-08-[h-k].md, ledger claude/ledger/2026-12-08-rerun-[h-k].csv, logs claude/rerun-log-2026-12-08-[h-k].md):
+TW | buffer 6af484d55e84a1f10e5d1d71 | 2026-12-08 | REFRESH | TW-20261208-RER-01 FULL, SMALL-TWEAK (all 40 cells and the fewest-years row recomputed from Damodaran Jan 2026 and CPI-U; 4 edge cells moved by one; worst start year under each fewest-years figure; backtest line at LEAD under the headline); earliest Dec 16; IG NO; CPI-U SECONDARY ONLY (FRED copy); keep 7 days from the Dec 7 S&P backtests (RER-12, RER-13 Dec 17)
+TW | buffer 6af4c935f75ab77b0ec50052 | 2026-12-08 | REFRESH | TW-20261208-RER-02 FULL, SMALL-TWEAK (Part D penalty row now "for as long as you have Part D"; direct transfers note on the one-rollover row; sublines 22 px); earliest Dec 20; IG NO; the 3 Social Security rows not re-fetched (ssa.gov error), confirm at 11:03
+RJ | buffer 6af35907341cea4af6257aab | 2026-12-08 | DROPPED | an X-post style text card in R.J.'s own voice about his family's 2026 quote; text cards are built outside the project (0A item 3) and his household quote cannot be checked at a primary source
+RJ | buffer 6aede0aee45c1855cb441140 | 2026-12-08 | REFRESH | RJ-20261208-RER-02 FULL, SMALL-TWEAK (Marriott offer page now lists stays through Nov 30, 2027, so all 6 chains stay; "rechecked Dec. 8, 2026"; IHG and Wyndham wording tightened); earliest Dec 15; IG YES; Marriott's 62+ age SECONDARY ONLY today (confirmed on Marriott's page Nov 6), hold if 11:03 cannot see it
+RJ | buffer 6af3259f3fb3e0f9eadd4698 | 2026-12-08 | REFRESH | RJ-20261208-RER-03 LIGHT, SMALL-TWEAK (My 13 Real Luxuries of Adult Life; R.J.'s 13 items word for word; his caption line as a deck; striped rows); earliest Dec 25 (same key ran Nov 25 as "My Version of Modern Luxury"); IG NO
+Not claimed: TW widow's 10 programs 6addf538 still needs R.J.'s word on the MSP refresh. No other strong unrefreshed row is open in the Dec 1 to 7 status files.

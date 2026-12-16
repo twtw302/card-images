@@ -1,0 +1,3 @@
+REPOST POOL STATUS, NOVEMBER 29, 2026, 4:50 AM run, worker 7 (fold into claude/repost-pool-status.md). page | pool row | date | status | note
+RJ | rj-jan-sep 69e0f05d858953ac6c0cb8c4 (dashcam pros and cons, Apr 18) | 2026-11-29 | USED | REFRESH FULL built RJ-20261129-RER-03; earliest 2026-11-30
+RJ | rj-jan-sep 69dd1157b63c5ee8ef0fc091 (salary to afford a home by state, Apr 14) | 2026-11-29 | WAIT | home-mortgage-wage-by-state ran on this page Nov 22 (clears 2027-01-06) and on TWTW Oct 26 to 28; figures are MoneyLion on Zillow (SECONDARY ONLY), needs a 50-state recompute from Zillow ZHVI and Freddie Mac before any refresh

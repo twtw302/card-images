@@ -1,0 +1,3 @@
+REPOST POOL STATUS, DECEMBER 3, 2026, worker w9. page | pool row | date | status
+TW | top 134 6a0f2fc73348c45be10b6b04 (How Long It Takes to Earn Each $100K at 7% Growth, May 22; BROAD) | 2026-12-03 | WAIT: same card already refreshed by R.J.'s Dec 2 chat as TW-20261202-CHT-GRP ("The First $100,000 Is the Slowest") and scheduled on TWTW Dec 4, 12:57 PM (Buffer 6b1040f6d6a04e456adfdc36); earliest 2027-01-03
+TW | top 148 69bafc8a13f30db8ff06d759 (What $2 Million Costs Per Month at Every Age, Mar 22; BROAD) | 2026-12-03 | USED (REFRESH FULL built TW-20261203-RER-72; earliest 2026-12-03; last run of the question Nov 1, 6ae245f431c05a08cfdcf782, drew 23,403)

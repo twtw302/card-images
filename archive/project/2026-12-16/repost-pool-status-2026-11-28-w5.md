@@ -1,0 +1,18 @@
+REPOST POOL STATUS, NOVEMBER 28, 2026, 4:50 AM Refreshes + Scores run, worker w5 (companion to claude/repost-pool-status.md; fold in). Pool: The Ways To Wealth only; estate transfer, taxes in retirement, RMDs, home and property tax, family around the retiree. Sources: claude/repost-pool-twtw.csv and the "TWTW, WAIT (clear date)" list in claude/repost-pool-status.md. Spacing checked against the ledger fragments and Buffer sent posts (TWTW channel, pulled 4:53 AM today): same lineage 45 days, same reader question 7 days. page | pool row | date | status | note
+TW | 6abd6c98558e8eac66571612 (The 12 Ages That Change Your Money After 50) | 2026-11-28 | USED | REFRESH FULL built TW-20261128-RER-31 (2027 catch-ups $8,500 and $11,750; 67 row; footer headshot); earliest 2026-11-28 by rule, recommended 2026-12-05 (RF101 same key Nov 21)
+TW | 6abfd49884e2280fd2017b74 (annual gift tax exclusion) | 2026-11-28 | WAIT | lineage refreshed as TW-20261102-RER-08, sent Nov 18; earliest 2027-01-02. 2027 gift exclusion card sent Nov 13 and 2027 estate and gift numbers Nov 19 as well
+TW | 6aa3e983f7adbf28b3529c04 (Apple and Google legacy settings) | 2026-11-28 | USED | already refreshed Nov 26 as TW-20261126-RER-11 (claude/ledger fragment 2026-11-26-rerun-b2.csv); pool CSV not marked
+TW | 6ac785014db75362b39eb048 (home gains since 1990 by state) | 2026-11-28 | USED | already refreshed Nov 26 as TW-20261126-RER-13 (2026-11-26-rerun-b2.csv); pool CSV not marked
+TW | 6abfd09cc0c6db24e70483c9 (ten numbers that decide what you keep, 2026) | 2026-11-28 | WAIT | sent again Nov 20 (Buffer 6afc7b98, 2026 caption); earliest 2027-01-04, as a 2027 REBUILD (the 2027 Money Cheat Sheet ran Nov 15)
+TW | 6abd6b02f96245e2ab76d21d (ten years from retirement, ages for those born 1960 or later) | 2026-11-28 | WAIT | same key-ages question as RF101 (Nov 21) and today's TW-20261128-RER-31; 2026 limits on card; earliest 7 days after RER-31 runs, FULL
+TW | 6abebb6edb21b232ffd5c833 (turn 73 with $500,000, RMD $18,868; Oct 5, 475,250 impressions) | 2026-11-28 | WAIT | RMD-by-age question sent Nov 23 (Buffer 6b00b201, $1 million at 73 is $37,736); RMD lineage WAIT Dec 16 from the Nov 16 check; earliest 2026-12-16; P.S. on original is the retired free-newsletter wording
+TW | 6ab54a81, 6aa9b367, 6ac500d5, 6abd6fd4 (RMD lineage) | 2026-11-28 | WAIT | Dec 16 per claude/repost-pool-twtw.csv; RMD card sent Nov 23
+TW | 6aac46288e95c5c63edc0f9f (14 documents in the first 21 days after a death) | 2026-11-28 | WAIT | refreshed as TW-20261112-RER-01, sent Nov 20; earliest 2027-01-04
+TW | 6abbd123 (one child on a bank account) | 2026-11-28 | WAIT | refreshed Nov 20 as TW-20261120-RER-08; earliest 2027-01-04
+TW | 6abadc7b56ad33861f08c702 (die without a will) | 2026-11-28 | WAIT | sent again Nov 17 as TW-20261116-RER-09; earliest 2027-01-01
+TW | 6ab50f96ad3d4278d47f875c (a will does not avoid probate) | 2026-11-28 | WAIT | probate cards sent Nov 25 (6b043716, 6b049580), "we have a will" Nov 24 (6b0434e5), pour-over will Nov 27 (6b045a51); earliest 2026-12-04; wills and probate is a below-the-page subject, weak slot only
+TW | 6ac69b9362a75048a6d6009c (will or trust: what your family faces) | 2026-11-28 | WAIT | will vs trust sent Nov 24, living trust Nov 27, trust words Nov 20; earliest 2026-12-04
+TW | 6aac4752620a444fd62dab6e (payable on death) | 2026-11-28 | WAIT | POD and TOD card sent Nov 26 (6b045a32); earliest 2026-12-03
+TW | 6abc13087837663a47356e64 (lowest-tax years before RMDs, Roth conversion) | 2026-11-28 | WAIT | Roth conversion cards sent Nov 19, 23, and 27 (6b049610); earliest 2026-12-04
+
+TW-20261128-RER-32 to -35 not used: no other row in this pool clears the spacing rules today.

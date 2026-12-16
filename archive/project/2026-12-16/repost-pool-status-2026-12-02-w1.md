@@ -1,0 +1,3 @@
+REPOST POOL STATUS, DECEMBER 2, 2026, worker w1 (4:50 AM Refreshes + Scores run). page | pool row | date | status | note
+TW | oct-nov 6acfd5379632ae1f9a9b7959 (2026 Federal Tax Brackets, with the retired couple $100,000 panel; last run Oct 16) | 2026-12-02 | WAIT | same reader question ran Nov 25 as TW-20261123-RER-06 "2026 Federal Tax Brackets For Every Filing Status" (Buffer 6b0495a683d02a16338bd588); clears 2026-12-25; not built
+TW | oct-nov 6ad68083152c25ddf7f15724 (How 9 Accounts Get Taxed Going In and Coming Out; last run Oct 22) | 2026-12-02 | USED | TW-20261202-RER-01, REFRESH FULL, earliest 2026-12-03, IG YES

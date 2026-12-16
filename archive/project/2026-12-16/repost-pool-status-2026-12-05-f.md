@@ -1,0 +1,2 @@
+REPOST POOL STATUS, December 5, 2026, worker f. page | pool row | date | status
+TW | jan-sep 6a45770e1d569a2d520a3620 (IRS audit rates by income; same card 69527af3f3932bd701040a17) | 2026-12-05 | SKIPPED: already refreshed Dec 3 as TW-20261203-RER-81 (worker w10, fact-checked PASS WITH FIX) and scheduled in Buffer for 2026-12-06 3:31 AM CT (FB 6b11c5a0bc1152233c78cf48, IG 6b11c693a00cc1d0fe0e0e5a). Next refresh no earlier than 2027-01-05 (30 days after Dec 6). The Dec 1 status doc (OPEN) was stale.

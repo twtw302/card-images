@@ -1,0 +1,4 @@
+REPOST POOL STATUS, DECEMBER 2, 2026, worker w4 (4:50 AM Refreshes + Scores). page | pool row | date | status | note
+RJ | oct-nov 6aeb612fde5163115e16ef3c (lease vs loan on the same $29,500 SUV, Nov 5) | 2026-12-02 | USED | RJ-20261202-RER-01, REFRESH FULL, SMALL-TWEAK, earliest 2026-12-05 (ADO-25 on Nov 13 is the same Nov 5 post, no second run)
+RJ | oct-nov 6aeb6131610a51b44dda8ca5 (Consumer Reports, all 31 car brands, Nov 5) | 2026-12-02 | USED | RJ-20261202-RER-02, REFRESH FULL, SMALL-TWEAK, earliest 2026-12-05; hold if CR publishes a 2027 brand report card before the slot (ADO-24 on Nov 13 is the same Nov 5 post)
+RJ | oct-nov 6ae72f65cf3a3112f3f7f61a (34 grocery chains ranked against Walmart on price, Nov 4) | 2026-12-02 | USED | RJ-20261202-RER-03, REFRESH FULL, SMALL-TWEAK, earliest 2026-12-04

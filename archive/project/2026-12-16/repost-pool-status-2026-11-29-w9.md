@@ -1,0 +1,4 @@
+REPOST POOL STATUS, NOVEMBER 29, 2026, 4:50 AM Refreshes + Scores run, worker w9 (round 3; fold into claude/repost-pool-status.md). page | pool row | date | status | note
+TW | jan-sep 6a99788ad65ca5c62f41113e (out of 100 people turning 65, long-term care, Sep 6) | 2026-11-29 | DROPPED | lineage refreshed Nov 5 as TW-20261105-RER-04 (recorded in claude/rerun-log-2026-11-28-w1.md); 45-day rule, not before 2026-12-20; ASPE study not read this run
+TW | jan-sep 6a232def81d1b3e4a50f483f (paying a family caregiver, Medicaid 60-month look-back, Jun 8) | 2026-11-29 | DROPPED | refreshed Nov 28 as TW-20261128-RER-02 (REFRESH LIGHT, passed with caption fix); next not before 2027-01-12
+Note for the run: jan-sep 6a7083c1 (worker 10's row) was refreshed Nov 28 as TW-20261128-RER-03, and 6a99c1f5 and 6a1f31f4 (worker 8's rows) were listed checked or skipped in claude/repost-pool-status-2026-11-28-w1.md (6a99c1f5 refreshed Nov 7 as TW-20261107-RER-04).

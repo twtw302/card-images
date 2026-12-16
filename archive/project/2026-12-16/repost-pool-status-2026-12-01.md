@@ -1,0 +1,4 @@
+REPOST POOL STATUS, DECEMBER 1, 2026, 4:50 AM Refreshes + Scores run (companion to claude/repost-pool-status.md; fold in). page | pool row | date | status | note
+RJ | rj-jan-sep 6a02034fc9da2b74f70aeb59 (The 10-Year Car Rule, May 12) | 2026-12-01 | CLAIMED | 4:50 AM run, about 5:00 AM
+TW | jan-sep 6a9ae4577fcb936adc1eed78 (The Inherited IRA Tax Trap Most Heirs Walk Into) | 2026-12-01 | USED | NOT free: already refreshed Nov 29 as TW-20261129-RER-10 (claude/repost-pool-status-2026-11-29-w6.md), earliest 2026-12-07; run C's REFRESH NEEDED line of Nov 30 was written in error. Next not before 2027-01-13.
+RJ | rj-jan-sep 6a02034fc9da2b74f70aeb59 (The 10-Year Car Rule, May 12) | 2026-12-01 | USED | REFRESH FULL built RJ-20261201-RER-01 (Experian $765 Q2 2026, $35,900 focal number, current chrome); earliest 2026-12-02

@@ -1,0 +1,3 @@
+REPOST POOL STATUS, NOVEMBER 29, 2026, 4:50 AM run, worker 10 (fold into claude/repost-pool-status.md). page | pool row | date | status | note
+TW | jan-sep 6a7083c1209f32386c0b78f5 (four of seven sign-up months start Part B late, Aug 5) | 2026-11-29 | DROPPED | already refreshed: Buffer has it scheduled Dec 3, 6:15 PM Chicago ("Signing up for Medicare in the month you turn 65 feels right on time..."); same lineage, not before 2027-01-17
+TW | jan-sep 6a748a4e11414d305bddc459 ($76,000 to a married child and spouse, Aug 7) | 2026-11-29 | DROPPED | already refreshed with the 2027 $20,000 exclusion ($80,000): scheduled Nov 30, 11:11 AM Chicago ("From January 1, 2027, two parents can each give $20,000..."); same lineage, not before 2027-01-14

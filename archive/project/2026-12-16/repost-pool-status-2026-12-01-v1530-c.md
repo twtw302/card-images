@@ -1,0 +1,7 @@
+REPOST POOL STATUS, DECEMBER 1, 2026, 4:10 PM, broad refreshes built in the main chat. Companion to claude/repost-pool-status-2026-12-01-v1530.md; fold in. page | pool row | date | status | note
+TW | oct-nov 6ad8a82dbca8db70caf9e4f4 (two-bedroom rent wage; key home-rent-modest-two-bedroom) | 2026-12-01 | USED | REFRESH FULL built TW-20261201-CHT-RF11, scheduled Dec 2 8:01 PM (6b0f4506f77e1a4f4a877b11); next not before 2027-01-01
+TW | oct-nov row with key home-rent-wage-one-bedroom-by-state | 2026-12-01 | WAIT | not before 2026-12-09 (7 days after the two-bedroom card)
+TW | oct-nov 6acfe801abcae605dbc65b7b ($765 new-car loan, The 10-Year Car Rule; key cars-average-new-car-loan) | 2026-12-01 | USED | REFRESH FULL built TW-20261201-CHT-RF12, scheduled Dec 2 2:43 PM (6b0f4507a547c92df8181f39)
+TW | oct-nov 6ad9f18baa33b7ae2d55ef12 (Walmart+ and Sam's Club Plus; key estate-pay-both-walmart-sam) | 2026-12-01 | USED | REFRESH FULL built TW-20261201-CHT-RF13, scheduled Dec 3 6:46 AM (6b0f4507d1a17f10b9854788)
+TW | oct-nov 6ada6cb5a17d44d9b08b565c (15 streaming apps at $0; key tax-more-than-dozen-streaming) | 2026-12-01 | HOLD | built as TW-20261201-CHT-RF14, fact-check HOLD; fixes listed in claude/factcheck-2026-12-01-chat-broad-refresh.csv; HTML kept; a run that can read each service's own page can finish it
+TW | oct-nov row with key offcore-richest-person-alabama-made (richest person in every state) | 2026-12-01 | STAYS OUT | the card is in R.J. Weiss chrome and first ran on that page Sep 18; Forbes figures are from April 2025 and need the 2026 list
