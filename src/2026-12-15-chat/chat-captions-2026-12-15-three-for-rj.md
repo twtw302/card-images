@@ -6,7 +6,7 @@ Promise key: money-best-deals-7-with-catch | HTML claude/tw-cht-7-best-deals-per
 CAPTION
 A few deals in personal finance are better than they look, because the contract or the tax code is on your side.
 
-The 30-year fixed mortgage is the cleanest example. The lender is stuck with your rate for 30 years. You are not. If rates drop, you refinance, and most loans charge nothing to pay early. It's a one-way bet in the borrower's favor.
+The 30-year fixed mortgage is the cleanest example. The lender is stuck with your rate for 30 years. You are not. If rates drop, you refinance, and many loans charge nothing to pay early. It's a one-way bet in the borrower's favor.
 
 The tax code has its own versions. In 2027 a married couple pays 12% on taxable income up to $104,050, which makes a year between your last paycheck and Social Security a cheap time to move money into a Roth. In the same range, long-term gains are taxed at 0% up to $102,100 of taxable income.
 
@@ -21,7 +21,7 @@ R.J. Weiss, CFP®
 The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
 
 FIRST COMMENT
-The one most people skip is number 4. If your taxable income in 2027 is under $102,100 married, you can sell an investment with a long-term gain, pay 0% federal tax on it, and buy it right back to reset a higher cost basis. Which of the seven have you already used?
+The one most people skip is number 4. If your 2027 taxable income, counting the gain, stays under $102,100 married, you can sell an investment with a long-term gain, pay 0% federal tax on it, and buy it right back to reset a higher cost basis. Which of the seven have you already used?
 
 AUTHOR REPLIES
 1. On the mortgage: refinancing costs money, so the usual question is whether the monthly savings pay back the closing costs before you'd sell or pay it off. If they do, the option was worth having.
@@ -33,7 +33,7 @@ Promise key: retire-alternatives-to-living-alone | HTML claude/tw-cht-alternativ
 CAPTION
 About one in four adults 65 and older live alone, and at 85 it's closer to four in ten.
 
-Living alone isn't the problem by itself. Plenty of people love it. The risk is isolation, and the National Academies found nearly one in four older adults are socially isolated. That's the number that should shape where you live in your 70s and 80s.
+Living alone isn't the problem by itself. Plenty of people love it. The risk is isolation, and the National Academies found nearly one in four adults 65 and older living at home are socially isolated. That's the number that should shape where you live in your 70s and 80s.
 
 The good news is there are more choices now than "stay in the house" or "move in with the kids." Two friends can split one house and every bill that comes with it. A home-sharing program can match a homeowner with a screened housemate who pays rent or helps around the house. A backyard unit on a relative's lot keeps family close without sharing a kitchen.
 
@@ -77,4 +77,4 @@ Whoever you pick, name a backup too. The person you choose at 60 may not be able
 
 AUTHOR REPLIES
 1. Your health care agent and your financial agent don't have to be the same person. Many people pick the friend who stays calm in a hospital for one and the friend who's organized with paperwork for the other.
-2. Some states limit who can serve as executor if they live out of state. Florida, for example, lets a nonresident serve only if they're a relative, so check your state's rule before naming a friend who lives elsewhere.
+2. Some states limit who can serve as executor if they live out of state. Florida, for example, lets a nonresident serve only if they're a close relative, such as a sibling, niece, nephew, or cousin, so check your state's rule before naming a friend who lives elsewhere.
