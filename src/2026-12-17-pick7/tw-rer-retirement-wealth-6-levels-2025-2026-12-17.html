@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--blue:#4E84C4;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:28px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.03;letter-spacing:-1.5px;margin:0 0 10px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.deck{font-size:24px;color:var(--ink-soft);line-height:1.3;margin-bottom:16px} .deck b{color:var(--navy)}
+.st{display:grid;grid-template-columns:58px 1fr auto;align-items:center;gap:14px;border-radius:12px;padding:15px 18px 15px 12px;margin-bottom:9px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 8px 20px rgba(41,51,82,0.06)}
+.lvl{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:30px}
+.nm{font-size:25px;font-weight:700;line-height:1.15} .nm small{display:block;font-size:19px;font-weight:500;margin-top:2px}
+.rg{font-family:var(--font-display);font-size:30px;font-weight:700;text-align:right;white-space:nowrap}
+.s6,.s5{background:var(--navy);color:var(--cream)} .s6 .lvl,.s5 .lvl{background:var(--cream);color:var(--navy)} .s6 small,.s5 small{color:#c9cee0}
+.s4{background:#3b4666;color:var(--cream)} .s4 .lvl{background:var(--cream);color:#3b4666} .s4 small{color:#d5d9e6}
+.s3{background:#e3ecf5;color:var(--navy)} .s2,.s1{background:#fff;color:var(--navy);border:1px solid var(--hairline)}
+.s3 .lvl,.s2 .lvl,.s1 .lvl{background:var(--navy);color:var(--cream)} .s3 small,.s2 small,.s1 small{color:var(--ink-soft)}
+.mm{display:grid;grid-template-columns:auto auto 1fr;gap:26px;align-items:center;background:var(--navy);border-radius:16px;padding:16px 24px;margin:10px 0 12px;color:var(--cream)}
+.mm .k{font-size:15px;font-weight:700;letter-spacing:1.6px;color:#9aa2b5} .mm .v{font-family:var(--font-display);font-size:44px;font-weight:700;line-height:1.05}
+.mm p{font-size:22px;line-height:1.25}
+.note{font-size:23px;color:var(--ink-soft);line-height:1.3} .note b{color:var(--navy)}
+.fn{font-size:15px;color:var(--slate);line-height:1.3;margin:8px 0 6px}
+</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content"><h1 class="headline"><span class="hl">The 6 Levels of Retirement Wealth</span><span class="hl">in 2025, and Which One Your</span><span class="hl">Household Is In</span></h1>
+<p class="deck">Net worth of households ages 65 to 74. <b>Find your number, then climb.</b></p>
+<div class="st s6" style="margin-left:290px"><div class="lvl">6</div><div class="nm">Top 1%<small>1% of households</small></div><div class="rg">$20.5 million or more</div></div><div class="st s5" style="margin-left:232px"><div class="lvl">5</div><div class="nm">Top 10%<small>90th to 99th &middot; 9% of households</small></div><div class="rg">$3.6M to $20.5M</div></div><div class="st s4" style="margin-left:174px"><div class="lvl">4</div><div class="nm">Top 25%<small>75th to 90th &middot; 15% of households</small></div><div class="rg">$1.32M to $3.6M</div></div><div class="st s3" style="margin-left:116px"><div class="lvl">3</div><div class="nm">Upper middle<small>50th to 75th &middot; 25% of households</small></div><div class="rg">$431,300 to $1.32M</div></div><div class="st s2" style="margin-left:58px"><div class="lvl">2</div><div class="nm">Lower middle<small>25th to 50th &middot; 25% of households</small></div><div class="rg">$118,000 to $431,300</div></div><div class="st s1" style="margin-left:0px"><div class="lvl">1</div><div class="nm">Bottom 25%<small>below the 25th &middot; 25% of households</small></div><div class="rg">Under $118,000</div></div>
+<div class="mm"><div><div class="k">TYPICAL (MEDIAN)</div><div class="v">$431,300</div></div><div><div class="k">AVERAGE</div><div class="v">$1.90M</div></div><p>The average is 4.4 times the typical household, because a small group at the top pulls it up.</p></div>
+<p class="note">Net worth counts home equity, savings, investments, and businesses, minus debts. <b>Social Security and traditional pensions aren't counted</b>, so many retirees are better off than their number shows.</p>
+<p class="fn">Source: Federal Reserve, 2025 Survey of Consumer Finances, 2025 dollars. Median and average from the Fed's report; other cutoffs are our calculation from the Fed's public data (weighted, five implicates averaged). Checked Dec. 17, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

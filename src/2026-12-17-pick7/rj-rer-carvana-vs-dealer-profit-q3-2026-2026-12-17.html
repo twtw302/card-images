@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Carvana vs. a Big Dealership</title>
+<style>
+
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#3e74b4;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 52px 0 52px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--ink-wash);border-radius:99px;padding:6px 16px;margin:16px 0 10px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:66px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:10px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:16px;}
+.framing b{color:var(--navy);}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+.lg{display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:700;letter-spacing:1.4px;color:var(--slate);margin:4px 0 8px;}
+.lg .k{display:flex;gap:18px;letter-spacing:0;font-size:17px;color:var(--navy);}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-1px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:18px 24px 12px;margin-bottom:14px;}
+.br{display:grid;grid-template-columns:230px 1fr;align-items:center;margin-bottom:14px;}
+.who{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--navy);line-height:1.05;}
+.who small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);margin-top:3px;}
+.bar{display:flex;align-items:center;}
+.seg{height:64px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:27px;font-weight:700;color:#fff;}
+.s1{background:var(--navy);border-radius:6px 0 0 6px;} .s2{background:var(--red);border-radius:0 6px 6px 0;}
+.tot{font-family:var(--font-display);font-size:34px;font-weight:700;color:var(--navy);margin-left:14px;}
+.note{font-size:17px;color:var(--slate);line-height:1.3;}
+.mt{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:14px;}
+.mh,.mr{display:grid;grid-template-columns:1fr 200px 200px;align-items:center;padding:0 24px;}
+.mh{background:var(--ink-wash);font-size:15px;font-weight:700;letter-spacing:1.4px;color:var(--slate);height:42px;}
+.mh span:not(:first-child),.mr span:not(:first-child){text-align:right;}
+.mr{height:62px;border-top:1px solid var(--hairline);}
+.ml{font-size:23px;font-weight:600;color:var(--navy);}
+.ml small{font-size:16px;color:var(--slate);font-weight:500;}
+.mv{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--navy);}
+.lev{background:var(--navy);border-radius:12px;padding:14px 26px;margin-bottom:10px;}
+.ll{font-size:15px;font-weight:700;letter-spacing:1.6px;color:#c9cfdd;}
+.lt{font-size:24px;color:var(--cream);line-height:1.3;font-weight:500;}
+.lt b{font-weight:700;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">Cars</span>
+<h1 class="headline" style="font-size:58px"><span class="hl">Carvana vs. a Big Dealership,</span><span class="hl">and Who Makes More on</span><span class="hl">Your Used Car</span></h1>
+<p class="framing">Gross profit on each used car sold, July to September 2026, from each company&rsquo;s SEC filing.</p>
+<div class="lg"><span>PROFIT PER USED CAR</span><span class="k"><span><span class="sw" style="background:var(--navy)"></span>On the car</span><span><span class="sw" style="background:var(--red)"></span>On the loan and add-ons</span></span></div>
+<div class="card">
+<div class="br"><div class="who">Carvana<small>Online used-car retailer</small></div><div class="bar"><span class="seg s1" style="width:305px">$3,556</span><span class="seg s2" style="width:234px">$2,733</span><span class="tot">$6,289</span></div></div>
+<div class="br"><div class="who">AutoNation<small>Large dealership group</small></div><div class="bar"><span class="seg s1" style="width:131px">$1,524</span><span class="seg s2" style="width:231px">$2,698</span><span class="tot">$4,222</span></div></div>
+<p class="note">AutoNation&rsquo;s loan and add-on profit is per vehicle sold, new and used together. Carvana also earns $708 a car on wholesale, not shown. Totals are the two parts added.</p></div>
+<div class="mt"><div class="mh"><span>THE MARGINS, JULY TO SEPT. 2026</span><span>CARVANA</span><span>AUTONATION</span></div>
+<div class="mr"><span class="ml">Average used-car price</span><span class="mv">$28,263</span><span class="mv">$28,792</span></div>
+<div class="mr"><span class="ml">Profit on the car itself <small>(our math)</small></span><span class="mv">12.6%</span><span class="mv">5.3%</span></div>
+<div class="mr"><span class="ml">Net profit, whole company</span><span class="mv">6.0%</span><span class="mv">2.3%</span></div>
+<div class="mr"><span class="ml">Biggest profit source</span><span class="mv" style="font-size:22px">The car: 51%</span><span class="mv" style="font-size:22px">Repair shop: 51%</span></div></div>
+<div class="lev"><div class="ll">YOUR LEVERAGE</div><div class="lt">Get a loan pre-approval from your bank or credit union first, and price any warranty or GAP coverage separately. <b>The loan and add-ons are worth about $2,700 a car to either seller.</b></div></div>
+<p class="src">Sources: Carvana Q3 2026 shareholder letter (SEC Form 8-K); AutoNation Form 10-Q for the quarter ended Sept. 30, 2026. Profit on the car = gross profit per used car &divide; average price. Checked Dec. 17, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
