@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:73px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 12px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.quote{border-left:5px solid var(--red);padding:2px 0 2px 22px;margin:0 0 16px}
+.q-l{font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--slate)}
+.q-t{font-family:var(--font-display);font-style:italic;font-size:26px;color:var(--navy);line-height:1.3;margin-top:2px}
+.sec{font-size:17px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--navy);margin:0 0 8px 2px}
+.step{display:grid;grid-template-columns:64px 1fr;gap:0 18px;background:#fff;border:1px solid var(--hairline);border-radius:16px;padding:13px 22px 14px 16px;margin-bottom:12px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 10px 26px rgba(41,51,82,0.06);position:relative}
+.num{width:60px;height:60px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center}
+.step.r .num{background:var(--blue)}
+.bk{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.bn{font-family:var(--font-display);font-size:31px;font-weight:700;color:var(--navy)}
+.job{font-size:19px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--slate)}
+.rule{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.28;margin-top:3px}
+.rule b{color:var(--navy);font-weight:700}
+.step.r .rule b{color:var(--blue-text)}
+.pay{background:var(--navy);border-radius:16px;padding:12px 26px 14px;margin:4px 0 8px}
+.pay-l{font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#9aa2b5}
+.pay-row{display:flex;align-items:baseline;gap:18px;margin-top:2px}
+.big{font-family:var(--font-display);font-size:58px;font-weight:700;color:var(--cream);line-height:1}
+.pay-t{font-size:23px;font-weight:500;color:var(--cream);line-height:1.28}
+.math{font-size:18px;color:#c9cfdd;line-height:1.3;margin-top:6px}
+.fn{font-size:15px;color:var(--slate);line-height:1.3;margin:2px 4px 8px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">TAXES</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Why I Don't Put Every</span><span class="hl">Dollar in Roth, and the</span><span class="hl">Order to Draw Each Bucket</span></h1>
+<div class="quote"><div class="q-l">R.J. Weiss, CFP&reg;</div><div class="q-t">My goal has never been the biggest Roth balance. My goal is the least tax paid over my lifetime. I like Roth. I like optionality more.</div></div>
+<div class="sec">One draw order that uses all three, 2027 rules</div>
+<div class="step"><span class="num">1</span><div><div class="bk"><span class="bn">Traditional</span><span class="job">A deduction now, control later</span></div>
+<div class="rule">Fill the low layers first. A married couple, both 65+, can take out <b>$48,600</b> and owe <b>$0</b> federal income tax. The next <b>$25,600</b> is taxed at <b>10%</b>.</div></div></div>
+<div class="step"><span class="num">2</span><div><div class="bk"><span class="bn">Taxable</span><span class="job">Liquidity</span></div>
+<div class="rule">Long-term gains are taxed at <b>0%</b> while total taxable income stays at or under <b>$102,100</b> (married, filing jointly). It also covers a conversion's tax.</div></div></div>
+<div class="step r"><span class="num">3</span><div><div class="bk"><span class="bn">Roth</span><span class="job">Can come out tax-free</span></div>
+<div class="rule">Qualified withdrawals add <b>$0</b> to taxable income, and the owner never has to take an RMD from a Roth IRA. Keep it for high-income years.</div></div></div>
+<div class="pay"><div class="pay-l">Example: couple, both 65+, 2027, no other income</div>
+<div class="pay-row"><span class="big">$2,560</span><span class="pay-t">federal income tax on $74,200 from traditional accounts plus $75,800 of long-term gains</span></div>
+<div class="math">Our math: $33,200 standard deduction + $1,700 and $6,000 for each spouse 65+ = $48,600. $74,200 minus $48,600 = $25,600 at 10% = $2,560. With gains, taxable income is $101,400, so gains owe 0%.</div></div>
+<p class="fn">The $6,000 senior deduction runs through 2028 and shrinks above $150,000 of modified AGI for couples (this example is at $150,000). Leaves out Social Security, state tax, and Medicare premiums. Roth qualified = age 59&frac12; and 5 years. Sources: IRS <span style="white-space:nowrap">Rev. Proc. 2026-35</span>; IRC &sect;151(d)(5)(C); IRS Pub. 590-B. Checked Dec. 17, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

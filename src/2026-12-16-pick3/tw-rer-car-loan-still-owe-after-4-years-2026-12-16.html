@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.kicker{font-size:18px;font-weight:700;color:var(--slate);text-transform:uppercase;letter-spacing:2px;margin:0 0 8px}
+.headline{font-family:var(--font-display);font-size:68px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.8px;margin:0 0 16px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:14px;margin-bottom:14px}
+.hcell{background:#fff;border:1px solid var(--hairline);border-radius:18px;padding:14px 22px 14px;box-shadow:0 2px 4px rgba(41,51,82,0.06),0 22px 52px rgba(41,51,82,0.10)}
+.hcell.r{border-top:6px solid var(--red)}
+.hcell.b{border-top:6px solid var(--blue)}
+.hlab{font-size:17px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--slate)}
+.hnum{font-family:var(--font-display);font-weight:700;font-size:92px;line-height:1.02;letter-spacing:-2px}
+.hcell.r .hnum{color:var(--red)} .hcell.b .hnum{color:var(--blue-text)}
+.hsub{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.25}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th,.row{display:grid;grid-template-columns:130px 150px 160px 1fr;gap:0 14px;align-items:center;padding:0 22px}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;padding:9px 22px;line-height:1.2}
+.th span:last-child{}
+.row{border-top:1px solid var(--hairline);height:66px}
+.th + .row{border-top:none}
+.term{font-family:var(--font-display);font-weight:700;font-size:28px;color:var(--navy)}
+.v{font-family:var(--font-display);font-weight:700;font-size:26px;color:var(--navy);font-variant-numeric:tabular-nums lining-nums}
+.owe{display:flex;align-items:center;gap:12px}
+.bar{height:24px;border-radius:5px;background:#7b86a6}
+.owe .v{white-space:nowrap}
+.po{font-size:22px;font-weight:600;color:var(--blue-text)}
+.row.four{background:var(--blue-tint)} .row.four .owe .v{color:var(--blue-text)}
+.row.ten{background:var(--red-tint)} .row.ten .term{color:var(--red)} .row.ten .bar{background:var(--red)} .row.ten .owe .v{color:var(--red)}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.sc{background:var(--soft-fill);border-radius:12px;padding:10px 20px}
+.sc .lab{font-size:16px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--slate)}
+.sc .t{font-size:24px;font-weight:500;color:var(--navy);line-height:1.25}
+.sc .t b{font-family:var(--font-display);font-size:30px}
+.fn{font-size:14.5px;color:var(--slate);line-height:1.34;margin:10px 4px 8px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">CARS</span></div>
+<main class="content"><p class="kicker">Same $42,734 loan, same 7.54% rate. Only the length changes.</p>
+<h1 class="headline"><span class="hl">On a 10-Year Car Loan, You'd</span><span class="hl">Still Owe $29,357 After 4 Years</span></h1>
+<div class="hero"><div class="hcell r"><div class="hlab">10-year loan, after 4 years</div><div class="hnum">$29,357</div><div class="hsub">still owed on a car with 4 years of wear</div></div>
+<div class="hcell b"><div class="hlab">4-year loan, same day</div><div class="hnum">$0</div><div class="hsub">paid off, and the car is yours</div></div></div>
+<div class="card"><div class="th"><span>Loan</span><span>Monthly payment</span><span>Total interest</span><span>Still owed after 4 years</span></div><div class="row four"><span class="term">4 years</span><span class="v">$1,034</span><span class="v">$6,901</span><div class="owe"><span class="v">$0</span><span class="po">paid off</span></div></div><div class="row"><span class="term">5 years</span><span class="v">$857</span><span class="v">$8,693</span><div class="owe"><div class="bar" style="width:111px"></div><span class="v">$9,877</span></div></div><div class="row"><span class="term">6 years</span><span class="v">$740</span><span class="v">$10,525</span><div class="owe"><div class="bar" style="width:185px"></div><span class="v">$16,431</span></div></div><div class="row"><span class="term">7 years</span><span class="v">$656</span><span class="v">$12,396</span><div class="owe"><div class="bar" style="width:237px"></div><span class="v">$21,087</span></div></div><div class="row"><span class="term">8 years</span><span class="v">$594</span><span class="v">$14,307</span><div class="owe"><div class="bar" style="width:276px"></div><span class="v">$24,555</span></div></div><div class="row"><span class="term">9 years</span><span class="v">$546</span><span class="v">$16,256</span><div class="owe"><div class="bar" style="width:306px"></div><span class="v">$27,233</span></div></div><div class="row ten"><span class="term">10 years</span><span class="v">$508</span><span class="v">$18,244</span><div class="owe"><div class="bar" style="width:330px"></div><span class="v">$29,357</span></div></div></div>
+<div class="strip"><div class="sc"><div class="lab">What the 10-year loan saves</div><div class="t"><b>$526</b> a month on the payment</div></div><div class="sc"><div class="lab">What it costs</div><div class="t"><b>$11,343</b> more in interest</div></div></div>
+<p class="fn">Illustrative: one 7.54% rate on every term, so the only difference is time. Real rates vary by term, lender, and credit. Our math: standard monthly amortization, rounded to the dollar. Sources: Federal Reserve G.19, Q3 2026 (commercial bank 60-month new car rate; finance company average new car amount financed). Checked Dec. 17, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

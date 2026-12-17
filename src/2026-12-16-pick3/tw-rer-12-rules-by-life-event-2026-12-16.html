@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:66px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 8px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.hl.sub{font-size:40px;letter-spacing:-0.8px;color:var(--ink-soft);margin-top:6px}
+.framing{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin:4px 0 14px}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07)}
+.tbl{overflow:hidden}
+.th{display:grid;grid-template-columns:40px 330px 1fr;gap:0 16px;background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:9px 22px}
+.row{display:grid;grid-template-columns:40px 330px 1fr;gap:0 16px;padding:6px 22px;border-top:1px solid var(--hairline);align-items:center}
+.th + .row{border-top:none}
+.n{width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.item{font-size:23px;font-weight:700;color:var(--navy);line-height:1.18}
+.note{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.22;margin-top:2px}
+.val{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--navy);line-height:1.15;text-align:right;font-variant-numeric:lining-nums}
+.val small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);line-height:1.2}
+.row.hero{background:var(--soft-fill)}
+.row.hero .val{font-size:46px;color:var(--navy)}
+.row.blue .val{color:var(--blue-text)}
+.row.red .val{color:var(--red)}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:8px 4px 10px}
+.takeaway{position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:26px;font-weight:500;color:var(--navy);line-height:1.26}
+.row .val{font-family:var(--font-body);font-weight:500;font-size:22px;text-align:left;color:var(--ink-soft);line-height:1.22}
+.headline{font-size:64px;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.colm{display:flex;flex-direction:column;gap:10px}
+.ev{overflow:hidden}
+.evh{background:var(--navy);color:var(--cream);font-size:17px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:7px 18px}
+.r{display:grid;grid-template-columns:78px 1fr;gap:0 12px;padding:9px 12px 9px 6px;border-top:1px solid var(--hairline);align-items:start}
+.evh + .r{border-top:none}
+.clk{font-family:var(--font-display);font-weight:700;color:var(--navy);font-size:38px;line-height:1;text-align:center;padding-top:2px}
+.clk small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);letter-spacing:0.5px;margin-top:3px}
+.rule{font-size:22px;font-weight:700;color:var(--navy);line-height:1.2}
+.cost{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.2;margin-top:3px}
+.cost b{color:var(--red);font-weight:700}
+.fn{margin:14px 4px 6px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content"><h1 class="headline"><span class="hl">12 Money Clocks Your Next</span><span class="hl">Life Event Starts, and What</span><span class="hl">Missing Each One Costs</span></h1>
+<div class="grid"><div class="colm"><div class="card ev"><div class="evh">Turning 65</div><div class="r"><div class="clk">7<small>months</small></div><div><div class="rule">First Part B sign-up window</div><div class="cost"><b>Miss it:</b> +10% a year late, usually as long as you have Part B</div></div></div><div class="r"><div class="clk">63<small>days</small></div><div><div class="rule">Gap allowed without drug coverage that counts</div><div class="cost"><b>Miss it:</b> +1% of a base premium for each month without it</div></div></div><div class="r"><div class="clk">6<small>months</small></div><div><div class="rule">Buy any Medigap policy, health or not</div><div class="cost"><b>Miss it:</b> Turned down or charged more</div></div></div></div><div class="card ev"><div class="evh">Claiming Social Security</div><div class="r"><div class="clk">12<small>months</small></div><div><div class="rule">Withdraw a claim, once, repaying it all</div><div class="cost"><b>Miss it:</b> The reduction stays</div></div></div><div class="r"><div class="clk">6<small>months</small></div><div><div class="rule">Back pay limit; credits end at 70</div><div class="cost"><b>Miss it:</b> Months of checks lost</div></div></div></div><div class="card ev"><div class="evh">Needing nursing home care</div><div class="r"><div class="clk">60<small>months</small></div><div><div class="rule">Look-back on gifts before Medicaid</div><div class="cost"><b>Miss it:</b> Months Medicaid won't pay for care</div></div></div></div></div><div class="colm"><div class="card ev"><div class="evh">Leaving a job</div><div class="r"><div class="clk">8<small>months</small></div><div><div class="rule">Part B after job coverage; COBRA doesn't count</div><div class="cost"><b>Miss it:</b> A penalty and a coverage gap</div></div></div><div class="r"><div class="clk">60<small>days</small></div><div><div class="rule">Roll a payout into an IRA or plan</div><div class="cost"><b>Miss it:</b> Taxed as a withdrawal</div></div></div></div><div class="card ev"><div class="evh">Divorce or a spouse's death</div><div class="r"><div class="clk">10<small>years</small></div><div><div class="rule">Of marriage before a divorce, for benefits on an ex's record</div><div class="cost"><b>Miss it:</b> No benefit on that record</div></div></div><div class="r"><div class="clk">2<small>years</small></div><div><div class="rule">Widow or widower home sale, $500,000 exclusion</div><div class="cost"><b>Miss it:</b> The limit drops to $250,000</div></div></div></div><div class="card ev"><div class="evh">Inheriting or owning an IRA</div><div class="r"><div class="clk">10<small>years</small></div><div><div class="rule">Most non-spouse heirs empty an inherited IRA</div><div class="cost"><b>Miss it:</b> 25% tax on what should have come out</div></div></div><div class="r"><div class="clk">2<small>years</small></div><div><div class="rule">To fix a missed required minimum distribution</div><div class="cost"><b>Miss it:</b> Tax stays 25%, not 10%</div></div></div></div></div></div>
+<p class="fn">Medigap: from the first month you are 65 and have Part B. IRAs: one 60-day rollover per 12 months; direct transfers don't count. Home sale: usual ownership and use tests, not remarried. Some heirs follow other IRA rules. Sources: Medicare.gov; 42 CFR 407.14; 20 CFR 404; IRS; 26 U.S.C. 121; 42 U.S.C. 1396p. Checked Dec. 17, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
