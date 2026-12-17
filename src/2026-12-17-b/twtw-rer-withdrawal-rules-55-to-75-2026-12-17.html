@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--blue:#4E84C4;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:28px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.5px;margin:0 0 14px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.list{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{display:grid;grid-template-columns:150px 1fr;gap:0 20px;background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:8px 22px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:0 20px;padding:11px 22px;border-top:1px solid var(--hairline);align-items:center}
+.th+.row{border-top:none}
+.age{font-family:var(--font-display);font-weight:700;font-size:40px;line-height:1;color:var(--navy);font-variant-numeric:lining-nums}
+.age small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);letter-spacing:.3px;margin-top:3px;line-height:1.15}
+.item{font-size:23px;font-weight:700;color:var(--navy);line-height:1.18}
+.note{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.2;margin-top:2px}
+.note b{color:var(--red);font-weight:700}
+.row.red{background:var(--red-tint)} .row.red .age{color:var(--red)}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 8px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Your 8 Retirement Withdrawal</span><span class="hl">Rules From 55 to 75, and the</span><span class="hl">Catch in Each</span></h1>
+
+<div class="list"><div class="th"><span>When</span><span>The rule, and the catch</span></div>
+<div class="row"><div class="age">55<small>year you leave</small></div><div class="tx"><div class="item">Leave your job in or after the year you turn 55, and that 401(k) pays out with no 10% penalty</div><div class="note"><b>Catch:</b> only that employer's plan. Roll it to an IRA first and the exception is gone.</div></div></div>
+<div class="row"><div class="age">Any age</div><div class="tx"><div class="item">Equal yearly payments under 72(t) skip the 10% penalty</div><div class="note"><b>Catch:</b> change them before 5 years or 59&frac12;, whichever is later, and the penalty comes back on every past payment, plus interest.</div></div></div>
+<div class="row"><div class="age">59&frac12;</div><div class="tx"><div class="item">The 10% early penalty ends on IRAs and workplace plans</div><div class="note"><b>Catch:</b> pre-tax money is still taxed as income when it comes out.</div></div></div>
+<div class="row"><div class="age">59&frac12;<small>+ 5 years</small></div><div class="tx"><div class="item">Roth IRA earnings come out tax-free</div><div class="note"><b>Catch:</b> the 5 years start January 1 of the year of your first contribution to any Roth IRA.</div></div></div>
+<div class="row"><div class="age">73</div><div class="tx"><div class="item">Required minimum distributions start. 75 if you turn 74 in 2033 or later.</div><div class="note"><b>Catch:</b> IRAs start on time even if you're still working.</div></div></div>
+<div class="row"><div class="age">73+<small>still working</small></div><div class="tx"><div class="item">Your current job's 401(k) can wait until the year you retire</div><div class="note"><b>Catch:</b> not if you own 5% or more of the company.</div></div></div>
+<div class="row red"><div class="age">25%</div><div class="tx"><div class="item">Tax on a missed required distribution</div><div class="note"><b>Catch:</b> fix it within 2 years and it drops to 10%. Form 5329 can ask the IRS to waive it.</div></div></div>
+<div class="row"><div class="age">Never<small>while you live</small></div><div class="tx"><div class="item">Roth IRAs and Roth 401(k)s have no required withdrawals</div><div class="note"><b>Catch:</b> the people who inherit them do.</div></div></div>
+</div>
+<p class="fn">Row 1: age 50 for public safety workers in a government plan. Row 5: the 75 age is the statute's test, 26 USC 401(a)(9)(C)(v). Sources: IRS Topic 558; IRS Significant Ages for Retirement Plan Participants; IRS RMD FAQs; IRS Substantially Equal Periodic Payments FAQ; IRS Roth IRA vs. Designated Roth Account. Checked Dec. 17, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
