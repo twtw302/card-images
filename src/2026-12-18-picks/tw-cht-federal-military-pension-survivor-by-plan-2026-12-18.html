@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Pension survivor benefits by plan</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:28px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 10px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{display:grid;grid-template-columns:230px 190px 1fr;gap:0 18px;background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:9px 22px}
+.row{display:grid;grid-template-columns:230px 190px 1fr;gap:0 18px;padding:16px 22px;border-top:1px solid var(--hairline);align-items:start}
+.th + .row{border-top:none}
+.plan{font-size:24px;font-weight:700;color:var(--navy);line-height:1.15}
+.plan span{display:block;font-size:19px;font-weight:600;color:var(--slate);line-height:1.2;margin-top:3px}
+.pct{font-family:var(--font-display);font-size:58px;font-weight:700;color:var(--blue-text);line-height:1}
+.pct small{display:block;font-family:var(--font-body);font-size:19px;font-weight:600;color:var(--slate);line-height:1.2;margin-top:4px}
+.cost{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.24}
+.cost b{color:var(--navy);font-weight:700}
+.cost .dl{display:block;margin-top:5px;color:var(--red);font-weight:600}
+.fn{font-size:16px;color:var(--slate);line-height:1.32;margin:8px 4px 10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:8px}
+.takeaway{position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 20px 12px 30px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway.step::before{background:var(--red)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway.step .takeaway-label{color:var(--red)}
+.takeaway-text{font-size:26px;font-weight:500;color:var(--navy);line-height:1.24}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Who Gets a Federal or Military</span><span class="hl">Pension After You Die, and</span><span class="hl">How Much Each Plan Pays</span></h1>
+<div class="card"><div class="th"><span>Plan</span><span>Survivor gets</span><span>What it costs you, and when to decide</span></div>
+<div class="row"><div class="plan">FERS<span>Federal workers hired since 1984</span></div><div class="pct">50%<small>or 25% partial</small></div><div class="cost">Your pension is cut <b>10%</b> for the full benefit, <b>5%</b> for the partial.<span class="dl">Chosen at retirement. Spouse signs to take less.</span></div></div>
+<div class="row"><div class="plan">CSRS<span>Older federal system</span></div><div class="pct">55%<small>of the base you elect</small></div><div class="cost"><b>2.5%</b> of the first $3,600 of the base, plus <b>10%</b> of the rest.<span class="dl">Chosen at retirement. Spouse signs to take less.</span></div></div>
+<div class="row"><div class="plan">Military SBP<span>Survivor Benefit Plan</span></div><div class="pct">55%<small>of the base amount</small></div><div class="cost"><b>6.5%</b> of the base amount each month, ending after 30 years paid and age 70.<span class="dl">Chosen before retirement. Spouse signs to take less.</span></div></div>
+<div class="row"><div class="plan">Texas TRS<span>Teacher Retirement System of Texas</span></div><div class="pct">100%<small>75% or 50% also offered</small></div><div class="cost">A <b>smaller check</b> for life, set by your age and your beneficiary's age.<span class="dl">Chosen on the retirement application.</span></div></div>
+</div>
+<p class="fn">Survivor shares are of the retiree's pension, not their full pay. Other state and teacher plans set their own options. Sources: OPM Retirement Services (FERS, CSRS); DFAS Survivor Benefit Plan; TRS of Texas payment options. Checked Dec. 18, 2026.</p>
+<div class="pair"><div class="takeaway step"><div class="takeaway-label">The step</div><div class="takeaway-text">Decide together before the papers are signed. Adding it later is limited or not allowed.</div></div>
+<div class="takeaway"><div class="takeaway-label">The relief</div><div class="takeaway-text">Once elected, the survivor's check usually continues for the rest of their life.</div></div></div>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

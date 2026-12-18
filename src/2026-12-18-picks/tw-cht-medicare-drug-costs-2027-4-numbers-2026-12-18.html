@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>2027 Medicare drug costs</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:66px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 8px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.hl.sub{font-size:40px;letter-spacing:-0.8px;color:var(--ink-soft);margin-top:6px}
+
+.content{padding-top:26px}
+.headline{font-size:64px;margin-bottom:14px}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--navy);border-radius:18px;padding:22px 30px;margin-bottom:16px}
+.hero .big{font-family:var(--font-display);font-weight:700;color:var(--cream);font-size:118px;line-height:0.95;letter-spacing:-2px}
+.hero .lab{font-size:16px;font-weight:700;letter-spacing:1.6px;color:#c9cfdd;text-transform:uppercase;margin-bottom:4px}
+.hero .t{font-size:26px;line-height:1.28;color:var(--cream);font-weight:500}
+.hero .t b{font-weight:700}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th,.row{display:grid;grid-template-columns:44px 1fr 150px 170px;gap:0 14px;padding:0 22px;align-items:center}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:9px;padding-bottom:9px}
+.th .r{text-align:right}
+.row{border-top:1px solid var(--hairline);padding-top:16px;padding-bottom:16px}
+.th + .row{border-top:none}
+.n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.item{font-size:25px;font-weight:700;color:var(--navy);line-height:1.15}
+.note{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.24;margin-top:3px}
+.v{font-family:var(--font-display);font-weight:700;font-size:34px;text-align:right;font-variant-numeric:lining-nums tabular-nums;line-height:1.05}
+.v.old{color:#8a8f9c;font-size:30px}
+.v.new{color:var(--navy)}
+.v.txt{font-family:var(--font-body);font-size:22px;font-weight:600;line-height:1.2}
+.v.txt.old{color:var(--slate)}
+.v small{display:block;font-family:var(--font-body);font-size:22px;font-weight:600;color:var(--red);margin-top:3px}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 10px}
+.takeaway{position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:25px;font-weight:500;color:var(--navy);line-height:1.26}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">MEDICARE</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Your 2027 Medicare Drug Costs,</span><span class="hl">and the 4 Things That Changed</span></h1>
+<div class="hero"><div class="big">$2,400</div><div><div class="lab">The most you pay in 2027</div><div class="t">for drugs your Part D plan covers, up from <b>$2,100</b> in 2026. The cap counts your deductible and copays.</div></div></div>
+<div class="card"><div class="th"><span>#</span><span>What changed</span><span class="r">2026</span><span class="r">2027</span></div>
+<div class="row"><span class="n">1</span><div><div class="item">Yearly out-of-pocket cap</div><div class="note">After it, covered drugs cost $0 for the rest of the year.</div></div><div class="v old">$2,100</div><div class="v new">$2,400<small>+$300</small></div></div>
+<div class="row"><span class="n">2</span><div><div class="item">Most a plan can charge as a deductible</div><div class="note">Many plans set a lower one, or none.</div></div><div class="v old">$615</div><div class="v new">$700<small>+$85</small></div></div>
+<div class="row"><span class="n">3</span><div><div class="item">Base premium</div><div class="note">Not your premium: the number Medicare uses to figure the late penalty and the high-income surcharge.</div></div><div class="v old">$38.99</div><div class="v new">$41.33<small>+$2.34</small></div></div>
+<div class="row"><span class="n">4</span><div><div class="item">Monthly payment option</div><div class="note">Spreads your drug costs over the year with no interest or fees.</div></div><div class="v txt old">Spreads up to $2,100</div><div class="v txt new">Spreads up to $2,400, renews if you keep your plan</div></div>
+</div>
+<p class="fn">Row 4: renewal is automatic unless you opt out; switching plans ends it, so ask the new plan to sign you up. Sources: CMS 2027 Rate Announcement, Table V-2; CMS Part D 2027 bid fact sheet and notice (July 28, 2026); CMS 2026 final rule fact sheet; Medicare.gov. Checked Dec. 18, 2026.</p>
+<div class="takeaway"><div class="takeaway-label">The step</div><div class="takeaway-text">Check your plan's 2027 deductible on its Evidence of Coverage. A plan that hit you with $615 can now charge up to $700 before it pays.</div></div>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

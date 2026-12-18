@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Your Bank Fails, and 5 Things That Happen to Your Money</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 52px 0 52px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--ink-wash);border-radius:99px;padding:5px 16px;margin:12px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:70px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:6px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.framing b{color:var(--navy);}
+.col{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:2px 24px 4px;margin-bottom:10px;}
+.sec{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--slate);text-transform:uppercase;padding:10px 0 2px 62px;}
+.st{display:grid;grid-template-columns:50px 1fr;gap:12px;align-items:start;padding:11px 0;border-top:1px solid rgba(229,226,220,.9);}
+.st:first-child{border-top:none;}
+.st .k{width:40px;height:40px;border-radius:50%;background:var(--navy);font-weight:700;font-size:19px;color:var(--cream);display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.st.hot .k{background:var(--red);}
+.tt{font-size:25px;font-weight:700;color:var(--navy);line-height:1.2;}
+.td{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.28;margin-top:1px;}
+.td b{color:var(--navy);font-weight:700;}
+.math{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:4px 0 10px;}
+.box{border-radius:12px;padding:14px 20px 14px;}
+.box.cr{background:var(--navy);}
+.box.db{background:#fff;border:2px solid var(--red);}
+.bl{font-size:15px;font-weight:700;letter-spacing:1.6px;margin-bottom:2px;}
+.cr .bl{color:#c9cfdd;} .db .bl{color:var(--red);}
+.bn{font-family:var(--font-display);font-size:50px;font-weight:700;line-height:1.05;}
+.cr .bn{color:var(--cream);} .db .bn{color:var(--red);font-size:40px;line-height:1.15;}
+.bt{font-size:20px;line-height:1.28;font-weight:500;margin-top:3px;}
+.cr .bt{color:var(--cream);} .db .bt{color:var(--ink-soft);}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+.headline{font-size:64px;margin-bottom:10px;}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:var(--navy);border-radius:16px;padding:16px 28px;margin:4px 0 12px;}
+.hero .n{font-family:var(--font-display);font-weight:700;color:var(--cream);font-size:80px;line-height:1;}
+.hero .lab{font-size:15px;font-weight:700;letter-spacing:1.6px;color:#c9cfdd;margin-bottom:4px;}
+.hero .t{font-size:24px;line-height:1.3;color:var(--cream);font-weight:500;}
+.hero .t b{font-weight:700;}
+.col{padding:2px 24px 6px;}
+.st{padding:15px 0;}
+.st .k{width:44px;height:44px;font-size:22px;}
+.tt{font-size:27px;}
+.td{font-size:22px;}
+.relief{position:relative;background:var(--soft-fill);border-radius:12px;padding:14px 24px 14px 32px;margin:2px 0 8px;}
+.relief::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:5px;border-radius:99px;background:var(--navy);}
+.relief .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);margin-bottom:2px;}
+.relief .x{font-size:24px;font-weight:500;color:var(--navy);line-height:1.3;}
+.src{font-size:14px;margin-bottom:4px;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<div class="pill">First steps</div>
+<h1 class="headline"><span class="hl">Your Bank Fails, and 5 Things</span><span class="hl">That Happen to Your Money</span></h1>
+<div class="hero"><div class="n">$250,000</div><div><div class="lab">FDIC INSURANCE LIMIT</div><div class="t">Per depositor, per insured bank, <b>for each ownership category</b> (single, joint, IRA, trust).</div></div></div>
+<div class="col">
+<div class="st"><div class="k">1</div><div><div class="tt">The FDIC takes over the bank</div><div class="td">Regulators close it, the FDIC steps in as receiver, and you get a letter at the address the bank has for you.</div></div></div>
+<div class="st hot"><div class="k">2</div><div><div class="tt">Insured money moves, usually by the next business day</div><div class="td">Most often a healthy bank takes your accounts and reopens the branches. If none does, the FDIC aims to pay you <b>within two business days.</b></div></div></div>
+<div class="st"><div class="k">3</div><div><div class="tt">Direct deposits follow, checks usually clear</div><div class="td">Social Security and paychecks go to the new bank automatically. If none does, <b>checks presented after closing come back unpaid.</b></div></div></div>
+<div class="st"><div class="k">4</div><div><div class="tt">Your loans are still owed</div><div class="td">Keep paying your mortgage, car loan, or card. Within a few days you're told where payments go now.</div></div></div>
+<div class="st"><div class="k">5</div><div><div class="tt">Money over the limit waits</div><div class="td">You get a receiver's certificate and are paid as the bank's assets are sold, <b>which can take years.</b></div></div></div>
+</div>
+<div class="relief"><div class="l">THE RELIEF</div><div class="x">No depositor has lost a penny of FDIC-insured money since 1933.</div></div>
+<p class="src">Not insured: stocks, bonds, mutual funds, annuities, crypto, and what's in a safe deposit box. Source: FDIC, When a Bank Fails, Payment to Depositors, Borrowers, and Understanding Deposit Insurance pages. Checked Dec. 18, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
