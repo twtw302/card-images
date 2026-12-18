@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>How Long Your Bank Can Hold Your Deposit</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blush:#f5eeec;--red-tint:#fcf2f3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content>*{flex-shrink:0}
+.content{flex:1;min-height:0;padding:4px 46px 0 46px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--ink-wash);border-radius:99px;padding:6px 16px;margin:14px 0 8px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:57px;font-weight:700;color:var(--navy);line-height:1.05;letter-spacing:-1px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;}
+.th{display:grid;grid-template-columns:1fr 250px;gap:16px;background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:9px 22px;}
+.th span:last-child{text-align:right;}
+.r{display:grid;grid-template-columns:1fr 250px;gap:16px;padding:9px 22px;border-top:1px solid var(--hairline);align-items:center;}
+.th + .r{border-top:none;}
+.d{font-size:22px;font-weight:600;color:var(--navy);line-height:1.22;}
+.d span{font-weight:500;color:var(--ink-soft);}
+.w{text-align:right;font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--blue-text);line-height:1.1;}
+.r.hero{background:var(--blue-tint);}
+.r.hero .d{font-size:24px;}
+.r.hero .w{font-size:28px;}
+.r.hero .big{font-family:var(--font-display);font-size:46px;font-weight:700;color:var(--navy);display:inline-block;margin-right:10px;vertical-align:middle;}
+.w.slow{color:var(--navy);}
+.w.slowest{color:var(--red);}
+.exc{margin-top:10px;background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:12px 20px 14px;}
+.exl{font-size:16px;font-weight:700;letter-spacing:1.2px;color:var(--red);text-transform:uppercase;margin-bottom:8px;}
+.exs{font-size:20px;color:var(--ink-soft);font-weight:500;margin-bottom:8px;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;}
+.c{display:flex;gap:12px;align-items:center;background:var(--red-tint);border-radius:12px;padding:6px 12px;}
+.c .k{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-family:var(--font-display);font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center;}
+.c .ct{white-space:nowrap;font-size:22px;font-weight:600;color:var(--navy);line-height:1.18;}
+.why{margin-top:10px;background:var(--blush);border-left:6px solid var(--red);border-radius:12px;padding:12px 24px;}
+.wl{font-size:16px;font-weight:700;letter-spacing:1.6px;color:var(--red);margin-bottom:3px;}
+.wt{font-size:25px;color:var(--navy);line-height:1.3;font-weight:500;}
+.src{font-size:14px;color:var(--slate);line-height:1.32;text-align:center;margin:9px 0 6px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">Your money rights</span>
+<h1 class="headline"><span class="hl">How Long Your Bank Can Hold</span><span class="hl">Your Deposit, and 6 Reasons</span><span class="hl">It Can Hold It Longer</span></h1>
+<p class="framing">Federal rules set the latest your money must be ready. Many banks are faster.</p>
+<div class="card">
+<div class="th"><span>What you deposited</span><span>Ready by</span></div>
+<div class="r"><div class="d">Cash, handed to a teller</div><div class="w">Next business day</div></div>
+<div class="r"><div class="d">Direct deposit or another electronic payment</div><div class="w">Next business day</div></div>
+<div class="r"><div class="d">Government, cashier's, certified, or teller's check <span>deposited in person</span></div><div class="w">Next business day</div></div>
+<div class="r"><div class="d">A check written on your own bank <span>(same state)</span></div><div class="w">Next business day</div></div>
+<div class="r hero"><div class="d"><span class="big">$275</span>The first $275 of your other checks that day</div><div class="w">Next business day</div></div>
+<div class="r"><div class="d">The rest of an ordinary check</div><div class="w slow">2nd business day</div></div>
+<div class="r"><div class="d">Cash or checks at another bank's ATM</div><div class="w slowest">5th business day</div></div>
+</div>
+<div class="exc"><div class="exl">6 reasons it can hold longer, usually up to 5 more business days</div>
+<div class="grid">
+<div class="c"><span class="k">1</span><span class="ct">A new account (first 30 days)</span></div>
+<div class="c"><span class="k">2</span><span class="ct">Over $6,725 in checks in a day</span></div>
+<div class="c"><span class="k">3</span><span class="ct">A redeposited bounced check</span></div>
+<div class="c"><span class="k">4</span><span class="ct">Repeated overdrafts</span></div>
+<div class="c"><span class="k">5</span><span class="ct">Real doubt the check will clear</span></div>
+<div class="c"><span class="k">6</span><span class="ct">An emergency, like an outage</span></div>
+</div></div>
+<div class="why"><div class="wl">IF THEY HOLD IT LONGER</div><div class="wt">The bank must tell you in writing how much is held, why, and the day it will be ready. At the counter, you get that notice before you leave.</div></div>
+<p class="src">Business days are weekdays except federal holidays. After the bank's cutoff (no earlier than 2 p.m. at a branch, noon at an ATM), a deposit counts the next day. Mobile deposits can follow the bank's own schedule. Repeated overdrafts: negative on 6 or more days in 6 months. Source: Regulation CC, 12 CFR 229.10, 229.12, 229.13, 229.19; CFPB. Checked Dec. 18, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
