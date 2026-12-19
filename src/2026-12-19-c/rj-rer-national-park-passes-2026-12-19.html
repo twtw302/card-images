@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>The 9 National Parks Passes, and Which One You Qualify For</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 44px 0 44px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:14px 0 8px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.03;letter-spacing:-1.3px;text-align:center;margin-bottom:8px;}
+.headline .hl2{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.framing b{color:var(--navy);}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:12px;}
+.tbl{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:var(--shadow-card);overflow:hidden;}
+.tr{display:grid;grid-template-columns:1.25fr 1fr 1fr;align-items:center;}
+.tr>div{padding:9px 12px;font-size:23px;line-height:1.2;}
+.tr+.tr{border-top:1px solid var(--hairline);}
+.th{background:var(--red);}
+.th>div{font-size:15px;font-weight:700;letter-spacing:1.2px;color:#fff;text-transform:uppercase;padding:9px 12px;}
+.r{text-align:right;}
+.s{font-weight:700;color:var(--navy);}
+.v{text-align:right;font-family:var(--font-display);font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;}
+.v.b{color:var(--blue);}
+.tr.hl{background:var(--warm);}
+.med{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:12px 20px;margin-bottom:12px;}
+.med .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.med .x{font-size:21px;color:var(--navy);line-height:1.3;}
+.bl{background:var(--navy);border-radius:14px;padding:12px 24px;margin-bottom:8px;}
+.bl .x{font-size:24px;color:var(--cream);line-height:1.28;font-weight:500;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:4px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+.pt{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:12px;}
+.pr{display:grid;grid-template-columns:1.05fr 1.8fr 0.48fr 0.67fr;align-items:center;}
+.pr>div{padding:7px 12px;font-size:22px;line-height:1.2;color:var(--ink-soft);}
+.pr+.pr{border-top:1px solid var(--hairline);}
+.pr.th{background:var(--red);}
+.pr.th>div{font-size:15px;font-weight:700;letter-spacing:1.2px;color:#fff;text-transform:uppercase;padding:9px 12px;}
+.pr .s{font-weight:700;color:var(--navy);}
+.pr .v{text-align:right;font-family:var(--font-display);font-weight:700;color:var(--navy);font-size:26px;}
+.pr .v.f{color:var(--blue);}
+.pr .v.c{color:var(--red);}
+.pr .r{text-align:right;}
+.pr.grp{background:#f3f5f9;}
+.strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px;}
+.sc{background:#fff;border:1px solid var(--hairline);border-top:3px solid var(--navy);border-radius:12px;box-shadow:var(--shadow-card);padding:9px 14px;text-align:center;}
+.sc .n{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--navy);line-height:1.1;}
+.sc .d{font-size:19px;color:var(--ink-soft);line-height:1.22;}
+.nr{background:#fcf2f3;border-left:5px solid var(--red);border-radius:12px;padding:10px 20px;margin-bottom:10px;}
+.nr .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--red);}
+.nr .x{font-size:22px;color:var(--navy);line-height:1.28;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">Travel</span>
+<h1 class="headline"><span class="hl2">The 9 National Parks Passes,</span><span class="hl2">and Which One You Qualify For</span></h1>
+<p class="framing">Prices set <b>Jan. 1, 2026</b>. Each pass covers <b>more than 2,000</b> federal recreation sites.</p>
+<div class="pt">
+<div class="pr th"><div>Pass</div><div>Who qualifies</div><div class="r">Price</div><div class="r">Lasts</div></div>
+<div class="pr"><div class="s">Annual</div><div>U.S. residents, any age</div><div class="v">$80</div><div class="r">1 year</div></div>
+<div class="pr"><div class="s">Senior Annual</div><div>U.S. citizens or residents 62+</div><div class="v">$20</div><div class="r">1 year</div></div>
+<div class="pr"><div class="s">Senior Lifetime</div><div>U.S. citizens or residents 62+</div><div class="v">$80</div><div class="r">Life</div></div>
+<div class="pr"><div class="s">Military Annual</div><div>Current military and dependents</div><div class="v f">$0</div><div class="r">1 year</div></div>
+<div class="pr"><div class="s">Military Lifetime</div><div>Veterans and Gold Star families</div><div class="v f">$0</div><div class="r">Life</div></div>
+<div class="pr"><div class="s">Access</div><div>U.S. residents, permanent disability</div><div class="v f">$0</div><div class="r">Life</div></div>
+<div class="pr"><div class="s">4th Grade</div><div>U.S. fourth graders</div><div class="v f">$0</div><div class="r">School year</div></div>
+<div class="pr"><div class="s">Volunteer</div><div>250 hours of federal volunteering</div><div class="v f">$0</div><div class="r">1 year</div></div>
+<div class="pr grp"><div class="s">Non-Resident Annual</div><div>Visitors who live outside the U.S.</div><div class="v c">$250</div><div class="r">1 year</div></div>
+</div>
+<div class="strip">
+<div class="sc"><div class="n">Whole car</div><div class="d">At per-vehicle gates, everyone in one private car</div></div>
+<div class="sc"><div class="n">You + 3</div><div class="d">At per-person gates, the holder and 3 adults 16+</div></div>
+<div class="sc"><div class="n">Under 16</div><div class="d">Children are always admitted at no charge</div></div>
+</div>
+<div class="nr"><div class="l">NEW IN 2026 FOR VISITORS FROM ABROAD</div><div class="x">Without a pass, nonresidents 16+ pay <b>$100 a person</b> on top of entry at 11 parks: Acadia, Bryce Canyon, Everglades, Glacier, Grand Canyon, Grand Teton, Rocky Mountain, Sequoia and Kings Canyon, Yellowstone, Yosemite, and Zion. Fee-free days are for U.S. residents only.</div></div>
+<div class="bl"><div class="x">Senior and Access passes take 50% off some camping fees. Bring photo ID; no pass can be transferred.</div></div>
+<p class="src">Sources: National Park Service, Entrance Passes, Nonresident Fees, and Senior Pass pages; Department of the Interior release, Nov. 25, 2025. Sold at federal sites and online, as physical or digital passes. Checked Dec. 19, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
