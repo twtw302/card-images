@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:68px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 8px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.dek{font-size:23px;color:var(--ink-soft);line-height:1.3;margin:0 0 14px}
+.dek b{color:var(--navy)}
+.grid{display:grid;grid-template-columns:150px 1fr 1fr;gap:10px 10px}
+.ch{font-size:19px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--cream);background:var(--navy);border-radius:10px;padding:8px 14px;text-align:center}
+.acct{grid-column:1/4;display:flex;align-items:baseline;gap:14px;margin:12px 2px 0}
+.an{font-family:var(--font-display);font-size:34px;font-weight:700;color:var(--navy)}
+.al{font-size:21px;color:var(--slate);font-weight:500}
+.rl{font-size:19px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--slate);padding:10px 4px 0;line-height:1.2}
+.c{background:#fff;border:1px solid var(--hairline);border-radius:12px;padding:10px 14px 11px;font-size:22px;line-height:1.25;color:var(--ink-soft)}
+.c b{font-weight:700}
+.g b{color:var(--blue-text)} .g{border-left:5px solid var(--blue)}
+.r b{color:var(--red)} .r{border-left:5px solid var(--red)}
+.k b{color:var(--navy)} .k{border-left:5px solid #aab2c8}
+.pay{background:var(--navy);border-radius:16px;padding:11px 24px 13px;margin:18px 0 8px}
+.pay-l{font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#f0c9ce}
+.pay-t{font-size:26px;font-weight:500;color:var(--cream);line-height:1.3;margin-top:3px}
+.fn{font-size:15px;color:var(--slate);line-height:1.3;margin:2px 4px 6px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">TAXES</span></div>
+<main class="content"><h1 class="headline"><span class="hl">HSA or Roth IRA, Your</span><span class="hl">Answer Before 65 and After 65</span></h1>
+<p class="dek">Both grow tax-free. What changes at 65 is <b>what you can spend each one on</b> without a tax bill.</p>
+<div class="grid">
+<div></div><div class="ch">Before 65</div><div class="ch">After 65</div>
+<div class="acct"><span class="an">HSA</span><span class="al">2027 limit $4,500 self-only, $9,000 family, +$1,000 at 55+</span></div>
+<div class="rl">Going in</div><div class="c g"><b>Deductible</b>, needs an HSA-eligible health plan</div><div class="c r"><b>Stops</b> the month Medicare starts</div>
+<div class="rl">Medical bills</div><div class="c g"><b>Tax-free</b></div><div class="c g"><b>Tax-free</b></div>
+<div class="rl">Anything else</div><div class="c r"><b>Income tax plus a 20% penalty</b></div><div class="c k"><b>Income tax, no penalty</b>, like a traditional IRA</div>
+<div class="acct"><span class="an">Roth IRA</span><span class="al">2027 limit $7,500, $8,600 at 50+</span></div>
+<div class="rl">Going in</div><div class="c k"><b>After tax</b>, needs earned income, income limits</div><div class="c k"><b>After tax</b>, still allowed with earned income</div>
+<div class="rl">Your own deposits</div><div class="c g"><b>Out anytime</b>, no tax or penalty</div><div class="c g"><b>Out anytime</b>, no tax or penalty</div>
+<div class="rl">Growth</div><div class="c r">Before 59&frac12;: <b>can be taxed plus 10%</b>. From 59&frac12;, tax-free if 5 years are met</div><div class="c g"><b>Tax-free for any use</b> once 5 years are met</div>
+</div>
+<div class="pay"><div class="pay-l">Bottom line</div><div class="pay-t">If you'll spend it on health care, the HSA is hard to beat. For everything else, the Roth is more flexible. Many households use both.</div></div>
+<p class="fn">Roth: no required withdrawals for the owner. The 5-year clock starts with your first Roth IRA contribution. Sources: IRS Pub. 969; Pub. 590-B; <span style="white-space:nowrap">Rev. Proc. 2026-24;</span> <span style="white-space:nowrap">Notice 2026-66.</span> Checked Dec. 20, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

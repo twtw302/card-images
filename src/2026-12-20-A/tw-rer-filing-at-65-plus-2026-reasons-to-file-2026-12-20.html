@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:66px;font-weight:700;color:var(--navy);line-height:1.05;letter-spacing:-1.5px;margin:0 0 10px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.kick{font-size:18px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--slate);margin:0 0 8px 2px}
+.dek{font-size:24px;color:var(--ink-soft);line-height:1.3;margin:0 0 14px}
+.dek b{color:var(--navy)}
+.tbl{background:#fff;border:1px solid var(--hairline);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07)}
+.th{display:flex;justify-content:space-between;background:#e9ecf3;padding:9px 24px;font-size:17px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--navy)}
+.tr{display:flex;justify-content:space-between;align-items:center;padding:7px 24px;border-top:1px solid var(--hairline)}
+.tr .s{font-size:24px;font-weight:600;color:var(--navy)}
+.tr .v{font-family:var(--font-display);font-size:38px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums}
+.tr .v.r{color:var(--red)}
+.ss{margin:12px 0 12px;background:var(--soft-fill);border-left:5px solid var(--navy);border-radius:12px;padding:10px 20px;font-size:22px;color:var(--ink-soft);line-height:1.3}
+.ss b{color:var(--navy)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{background:#fff;border:1px solid var(--hairline);border-radius:16px;padding:12px 18px 12px}
+.box.red{background:var(--red-tint);border-color:#efd3d8}
+.box.blue{background:var(--blue-tint);border-color:#c9daee}
+.bl{font-size:17px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:6px}
+.red .bl{color:var(--red)} .blue .bl{color:var(--blue-text)}
+.it{display:flex;gap:10px;font-size:22px;color:var(--ink-soft);line-height:1.26;margin-bottom:7px}
+.it .n{font-family:var(--font-display);font-weight:700;font-size:26px;color:var(--navy);min-width:20px}
+.it b{color:var(--navy)}
+.fn{font-size:15px;color:var(--slate);line-height:1.3;margin:10px 4px 6px}
+</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">TAXES</span></div>
+<main class="content"><div class="kick">Your 2026 federal return, filed in 2027</div>
+<h1 class="headline"><span class="hl">When You Must File a 2026</span><span class="hl">Return at 65+, and 5</span><span class="hl">Reasons to File Anyway</span></h1>
+<p class="dek">You must file if gross income reaches your line. <b>65 or older means born before January 2, 1962.</b></p>
+<div class="tbl"><div class="th"><span>Filing status, 65 or older</span><span>Must file at</span></div>
+<div class="tr"><span class="s">Single</span><span class="v">$18,150</span></div>
+<div class="tr"><span class="s">Head of household</span><span class="v">$26,200</span></div>
+<div class="tr"><span class="s">Married jointly, one spouse 65+</span><span class="v">$33,850</span></div>
+<div class="tr"><span class="s">Married jointly, both 65+</span><span class="v">$35,500</span></div>
+<div class="tr"><span class="s">Married filing separately, any age</span><span class="v r">$5</span></div></div>
+<div class="ss"><b>Social Security left out</b> unless half of your benefits plus other income, tax-exempt interest included, tops <b>$25,000</b> ($32,000 joint).</div>
+<div class="cols"><div class="box red"><div class="bl">Below the line, you still must file if</div>
+<div class="it"><span class="n">1</span><span>You had <b>$400</b> or more of self-employment earnings</span></div>
+<div class="it"><span class="n">2</span><span>You took money out of an <b>HSA</b> or a Medicare Advantage MSA</span></div>
+<div class="it"><span class="n">3</span><span>A Marketplace plan got <b>advance</b> premium tax credit payments</span></div></div>
+<div class="box blue"><div class="bl">Below the line, filing can pay if</div>
+<div class="it"><span class="n">4</span><span>Tax was <b>withheld</b> from a pension, IRA, or paycheck. A refund is generally claimed within <b>3 years</b> of the due date.</span></div>
+<div class="it"><span class="n">5</span><span>You qualify for a <b>refundable credit</b>, such as the earned income credit</span></div></div></div>
+<p class="fn">Lines = 2026 standard deduction plus the extra amount for age. The new $6,000 senior deduction does not change them. Sources: IRS Pub. 554 (2026, draft), Table 1-1; 2026 Form 1040 instructions (draft), Chart C. Checked Dec. 20, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

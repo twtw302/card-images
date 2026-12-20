@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 8px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.dek{font-size:23px;color:var(--ink-soft);line-height:1.3;margin:0 0 12px}
+.dek b{color:var(--navy)}
+.q{background:#fff;border:1px solid var(--hairline);border-radius:16px;padding:11px 18px 12px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 8px 22px rgba(41,51,82,0.06)}
+.qt{font-family:var(--font-display);font-size:29px;font-weight:700;color:var(--navy);line-height:1.15}
+.qt .qn{display:inline-block;width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-size:24px;text-align:center;line-height:40px;margin-right:12px;vertical-align:3px}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.yn.three{grid-template-columns:1fr 1fr 1fr}
+.a{border-radius:12px;padding:7px 14px 8px;font-size:22px;line-height:1.25;color:var(--ink-soft)}
+.a .t{font-size:17px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+.a b{color:var(--navy)}
+.y{background:var(--blue-tint)} .y .t{color:var(--blue-text)}
+.n{background:var(--red-tint)} .n .t{color:var(--red)}
+.m{background:#f2f3f8} .m .t{color:var(--slate)}
+.arrow{height:20px;display:flex;justify-content:center}
+.arrow::before{content:'';width:3px;height:20px;background:var(--navy)}
+.pay{background:var(--navy);border-radius:16px;padding:10px 22px 12px;margin:10px 0 6px}
+.pay-l{font-size:16px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#9aa2b5}
+.lim{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;margin-top:4px}
+.big{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--cream);line-height:1.05}
+.lt{font-size:19px;color:#dfe3ec;line-height:1.25}
+.fn{font-size:15px;color:var(--slate);line-height:1.3;margin:2px 4px 6px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Which Retirement Account to</span><span class="hl">Fill First in 2027, Yes or No</span></h1>
+<p class="dek">The order I'd use starting today. Then <b>fill whichever one you skipped.</b></p>
+<div class="q"><div class="qt"><span class="qn">1</span>Does your employer match 401(k) money?</div>
+<div class="yn"><div class="a y"><div class="t">Yes</div>Put in enough to collect <b>every matching dollar</b> first.</div><div class="a n"><div class="t">No</div>Go straight to question 2.</div></div></div>
+<div class="arrow"></div>
+<div class="q"><div class="qt"><span class="qn">2</span>What's your federal tax bracket?</div>
+<div class="yn three"><div class="a y"><div class="t">10% or 12%</div><b>Lean Roth</b></div><div class="a m"><div class="t">22%</div><b>A mix of both</b></div><div class="a n"><div class="t">24% or higher</div><b>Lean pretax</b></div></div></div>
+<div class="arrow"></div>
+<div class="q"><div class="qt"><span class="qn">3</span>Does your 401(k) offer low-cost index funds?</div>
+<div class="yn"><div class="a y"><div class="t">Yes</div><b>Keep adding to the 401(k).</b> Raise it 1% every quarter.</div><div class="a n"><div class="t">No</div><b>Open a Roth IRA</b> and pick your own funds. At 24% or higher, pretax may still win.</div></div></div>
+<div class="arrow"></div>
+<div class="q"><div class="qt"><span class="qn">4</span>Are you on a high-deductible health plan?</div>
+<div class="yn"><div class="a y"><div class="t">Yes</div>An <b>HSA invested for the long run</b> sits beside them.</div><div class="a n"><div class="t">No</div>Fill the 401(k) and IRA to the limits below.</div></div></div>
+<div class="pay"><div class="pay-l">2027 limits, and the target: 15% to 20% of gross pay</div>
+<div class="lim"><div><div class="big">$25,500</div><div class="lt">401(k); $34,000 at 50+, $37,250 at 60 to 63</div></div>
+<div><div class="big">$7,500</div><div class="lt">IRA, Roth or traditional; $8,600 at 50+</div></div>
+<div><div class="big">$4,500</div><div class="lt">HSA self-only; $9,000 family; +$1,000 at 55+</div></div></div></div>
+<p class="fn">Roth IRA phase-out for 2027: $158,000 to $173,000 single, $250,000 to $260,000 married filing jointly. Brackets are my rule of thumb, not a rule. Sources: IRS <span style="white-space:nowrap">Notice 2026-66;</span> <span style="white-space:nowrap">Rev. Proc. 2026-24.</span> Checked Dec. 20, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

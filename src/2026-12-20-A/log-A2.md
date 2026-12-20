@@ -1,0 +1,6 @@
+# Rerun log, restart part A, worker A2 (T33, T34), Dec 20, 2026
+
+T33 BUILT TW-20261216-RPK-T33, "Your January to March 2027 Money Checklist, and the 4 Dates That Matter" (RETITLE), earliest 2027-01-11, IG YES. Original 6b10684f read (12-month grid). Sources read today: IRS Pub. 509 (2027) PDF; IRS IR-2026-140 (no filing season start date announced); CMS Product 11219 (March 2026); Medicare.gov GEP page; IRS Pub. 590-A and Pub. 969 contribution deadline rule. Renders: T33.jpg, T33-360.png, T33-200.png checked; no clipping; body 23 to 25px; month tabs read at 200px.
+T34 BUILT TW-20261216-RPK-T34, "When You Must File a 2026 Return at 65+, and 5 Reasons to File Anyway" (RETITLE), earliest 2027-01-01, IG NO. Originals 6aff504b and 6b06d533 read. Sources read today: IRS Pub. 554 (2026 early-release draft) Table 1-1; 2026 Form 1040 instructions (early-release draft) Chart C, filing TIP, refund 3-year rule. Renders checked; no clipping.
+Flags for the 11:03 fact-check: both rest on IRS early-release drafts (Pub. 554 2026, 1040 instructions 2026); if the final versions post before the run, re-read Table 1-1 and Chart C. T33's Jan. 15 line is past if the card slips past Jan 15; it still reads as a fixed date.
+COMPLIANCE: both PASS.

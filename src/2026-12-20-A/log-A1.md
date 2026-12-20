@@ -1,0 +1,9 @@
+# Rerun log, restart Dec 20 part A, worker A1 (T32, T37)
+
+T32 TW-20261216-RPK-T32 BUILT, READY FOR 1:30. "14 Home Insurance Add-Ons, and Which Ones Your Kind of Home Needs" (RETITLE). Earliest 2026-12-20. IG YES. Files: tw-rer-home-insurance-addons-by-home-2026-12-20.html, T32.jpg. Original image read (raw.githubusercontent). Sources read today: NAIC A Consumer's Guide to Home Insurance (2022 ed., PDF; a second fetch later returned 403, the first returned the full text), FEMA FloodSmart agents guide and agent article (30-day wait and exceptions), Insurance Information Institute valuables page ($1,500). fema.gov and naic.org article pages returned 403 to this run. Title monitoring row dropped (R.J. Weiss page owns protect-title-lock-service-vs-county-alert); mold endorsement added. "25% to 50%" extended replacement range removed (no primary source). SECONDARY ONLY: $1,500 jewelry figure, service line and equipment breakdown descriptions, owner's title insurance (CFPB not re-read), home warranty (FTC not re-read).
+COMPLIANCE: PASS. Render: FACE CHECK PASS, no overflow; looked at full size, 360, 200.
+
+T37 TW-20261216-RPK-T37 BUILT, READY FOR 1:30. "12 Things Your Homeowners Policy May Not Cover, and What Does" (RETITLE). Earliest 2026-12-27 (7 days after T32). IG YES. Files: tw-rer-homeowners-policy-not-covered-by-cause-2026-12-20.html, T37.jpg. Original image read (Buffer S3). Tree row replaced by coastal wind (NAIC names it); Travelers credit removed. SECONDARY ONLY: slow leaks, termites and rodents, mechanical breakdown exclusions (ISO HO-3 text not reachable; III and Sep 23 card), $1,500 jewelry.
+COMPLIANCE: PASS. Render: FACE CHECK PASS, no overflow; looked at full size, 360, 200.
+
+Note for the parent: the repost-pool-status row for 6aafd15d said "last ran 12-20"; no post on this lineage was found in Buffer's sent or scheduled posts from Nov 15 on, so earliest is set by T32 spacing.

@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:66px;font-weight:700;color:var(--navy);line-height:1.03;letter-spacing:-1.6px;margin:0 0 10px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.deck{font-size:24px;color:var(--ink-soft);line-height:1.3;margin:0 0 12px}
+.deck b{color:var(--navy)}
+.q{align-self:center;margin-top:2px;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:29px;border-radius:40px;padding:10px 32px}
+.fork{height:26px;margin:0 128px;border:3px solid var(--navy);border-bottom:0;position:relative;top:0}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lane{background:#fff;border:1px solid var(--hairline);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 10px 26px rgba(41,51,82,0.06)}
+.lh{background:#e9ecf3;padding:9px 20px;display:flex;justify-content:space-between;align-items:baseline}
+.lh b{font-family:var(--font-display);font-size:28px;color:var(--navy)}
+.lh span{font-size:15px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--slate)}
+.lane.f .lh{background:var(--blue-tint)}
+.lb{padding:10px 20px 12px}
+.rate{font-family:var(--font-display);font-size:50px;font-weight:700;color:var(--navy);line-height:1}
+.rate small{font-size:28px}
+.rt{font-size:22px;color:var(--ink-soft);line-height:1.25;margin:4px 0 8px}
+.ex{border-top:1px solid var(--hairline);padding-top:8px}
+.exl{font-size:15px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--slate);margin-bottom:4px}
+.yr{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;margin:3px 0}
+.yt{font-size:22px;color:var(--ink-soft);line-height:1.2}
+.bar{height:22px;background:var(--navy);border-radius:3px}
+.yv{font-family:var(--font-display);font-weight:700;font-size:26px;color:var(--navy);text-align:right}
+.lane.f .yv.dn{color:var(--red)}
+.cat{border-top:1px solid var(--hairline);margin-top:8px;padding-top:8px;font-size:22px;font-weight:600;color:var(--red);line-height:1.25}
+.cat .k{display:block;font-size:15px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--slate)}
+.odds{font-size:22px;color:var(--ink-soft);line-height:1.25;margin-top:8px}
+.odds b{color:var(--navy)}
+.both{background:var(--navy);border-radius:16px;padding:10px 24px 11px;margin:12px 0 6px;display:flex;gap:18px;align-items:center}
+.both .t{font-size:23px;color:var(--cream);line-height:1.28}
+.both .t b{color:#fff}
+.both .l{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream);white-space:nowrap}
+.pp{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--navy);margin:2px 0 4px}
+.fn{font-size:15px;color:var(--slate);line-height:1.3;margin:0 4px 8px}
+</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">RETIREMENT</span></div>
+<main class="content" style="padding-top:26px"><h1 class="headline"><span class="hl">How Much You Can Safely</span><span class="hl">Spend in Retirement, on a</span><span class="hl">Fixed or Flexible Path</span></h1>
+<p class="deck">A 2026 study ran <b>100,000 simulated 30-year retirements</b> from age 65 on <b>$1&nbsp;million</b>. Two ways of drawing it down held up.</p>
+<div class="q">Can your spending drop after a bad year?</div>
+<div style="height:14px"></div>
+<div class="lanes">
+<div class="lane"><div class="lh"><b>No: fixed path</b><span>Must-pay bills</span></div><div class="lb">
+<div class="rate">4.0% <small>to</small> 4.5%</div>
+<div class="rt">of the starting balance in year one, then raised 2.25% a year for inflation</div>
+<div class="ex"><div class="exl">Example at 4%, $1 million</div>
+<div class="yr"><span class="yt">Year 1</span><span class="yv">$40,000</span></div>
+<div class="yr"><span class="yt">Year 10</span><span class="yv">$48,900</span></div>
+<div class="yr"><span class="yt">Year 30</span><span class="yv">$76,300</span></div>
+</div>
+<div class="cat"><span class="k">The catch</span>Risk of running low climbs in your mid-80s and early 90s</div></div></div>
+<div class="lane f"><div class="lh"><b>Yes: flexible path</b><span>Flexible budget</span></div><div class="lb">
+<div class="rate">5.0% <small>to</small> 5.5%</div>
+<div class="rt">of last year's ending balance, recalculated every year</div>
+<div class="ex"><div class="exl">Example at 5%, $1 million</div>
+<div class="yr"><span class="yt">Year 1</span><span class="yv">$50,000</span></div><div class="exl" style="margin-top:6px">Year 2 check, if year 1</div><div style="display:none"></div>
+<div class="yr"><span class="yt">If it ends at $800,000</span><span class="yv dn">$40,000</span></div>
+<div class="yr"><span class="yt">If it ends at $1.1 million</span><span class="yv">$55,000</span></div>
+</div>
+<div class="cat"><span class="k">The catch</span>No income floor. The check shrinks after a bad year</div></div></div>
+</div>
+<div class="both"><span class="l">Or both</span><span class="t">Cover the must-pay bills with Social Security, a pension, or a fixed draw, and <b>let the rest float</b>.</span></div>
+<div class="lanes" style="gap:16px"><p class="odds">At 95, the study gave the fixed path a <b>65% to 81%</b> chance of keeping at least a fifth of the starting balance.</p><p class="odds">In the typical flexible case at 5%, about <b>74%</b> of the starting balance was still there at 95, after required withdrawals.</p></div>
+<p class="pp">A projection, not a promise.</p>
+<p class="fn">Examples are our math: fixed raised 2.25% a year; flexible = 5% of the prior year-end balance. Before income tax. Source: Capital Group, From Target Date Savings to Retirement Income: Frameworks for Withdrawals (2026), Monte Carlo on the firm's market assumptions. Checked Dec. 20, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

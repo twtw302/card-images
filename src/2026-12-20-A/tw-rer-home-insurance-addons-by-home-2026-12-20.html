@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:30px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:62px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.4px;margin:0 0 8px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.dek{font-size:24px;color:var(--ink-soft);margin:0 0 14px 2px}
+.legend{display:flex;gap:12px;margin:0 0 12px 2px;align-items:center;font-size:17px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--slate)}
+.grp{flex-shrink:0;background:#fff;border:1px solid var(--hairline);border-radius:14px;margin-bottom:9px;overflow:hidden;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 8px 20px rgba(41,51,82,0.05)}
+.gh{background:#e9ecf3;padding:5px 18px;font-size:17px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--navy)}
+.row{display:grid;grid-template-columns:118px 318px 1fr;align-items:center;gap:0 14px;padding:5px 18px;border-top:1px solid #f0eee9}
+.row:first-of-type{border-top:none}
+.chip{font-size:15px;font-weight:700;letter-spacing:1px;text-transform:uppercase;text-align:center;border-radius:99px;padding:4px 0;color:#fff}
+.w{background:var(--blue)}.m{background:#8a93a8}.s{background:var(--red)}
+.nm{font-size:22px;font-weight:700;color:var(--navy);line-height:1.15}
+.why{font-size:22px;color:var(--ink-soft);line-height:1.2}
+.fn{font-size:14px;color:var(--slate);line-height:1.3;margin:2px 4px 6px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">INSURANCE</span></div>
+<main class="content"><h1 class="headline"><span class="hl">14 Home Insurance Add-Ons,</span><span class="hl">and Which Ones Your</span><span class="hl">Kind of Home Needs</span></h1><div class="dek">The test: would the loss sink you, or could savings cover it?</div><div class="grp"><div class="gh">Every home</div><div class="row"><span class="chip w">Worth it</span><span class="nm">Extended replacement cost</span><span class="why">Pays above your limit on a rebuild</span></div><div class="row"><span class="chip w">Worth it</span><span class="nm">Contents replacement</span><span class="why">Pays what new costs, not worn-out value</span></div><div class="row"><span class="chip w">Worth it</span><span class="nm">Liability and umbrella</span><span class="why">Umbrella over both home and car</span></div><div class="row"><span class="chip s">Skip</span><span class="nm">A very low deductible</span><span class="why">If you can easily cover it, raise it</span></div><div class="row"><span class="chip s">Skip</span><span class="nm">Home warranty</span><span class="why">A service contract with fees and caps</span></div></div><div class="grp"><div class="gh">Older home</div><div class="row"><span class="chip w">Worth it</span><span class="nm">Ordinance or law</span><span class="why">Rebuilding to today's building codes</span></div><div class="row"><span class="chip m">Maybe</span><span class="nm">Service line</span><span class="why">Buried pipes you own up to the street</span></div><div class="row"><span class="chip m">Maybe</span><span class="nm">Equipment breakdown</span><span class="why">Furnace or water heater breaking down</span></div></div><div class="grp"><div class="gh">Finished basement or sump pump</div><div class="row"><span class="chip w">Worth it</span><span class="nm">Water backup</span><span class="why">Sewer, drain, and sump pump overflow</span></div><div class="row"><span class="chip m">Maybe</span><span class="nm">Mold</span><span class="why">Limited or none in most policies</span></div></div><div class="grp"><div class="gh">Flood or quake area</div><div class="row"><span class="chip w">Worth it</span><span class="nm">Flood policy</span><span class="why">Separate policy; usually a 30-day wait</span></div><div class="row"><span class="chip m">Maybe</span><span class="nm">Earthquake</span><span class="why">Separate policy or add-on</span></div></div><div class="grp"><div class="gh">Valuables, or a home you just bought</div><div class="row"><span class="chip m">Maybe</span><span class="nm">Scheduled valuables</span><span class="why">Jewelry theft is capped; list big pieces</span></div><div class="row"><span class="chip w">Worth it</span><span class="nm">Owner's title insurance</span><span class="why">One premium, paid at closing</span></div></div><p class="fn">Terms, limits, and add-ons vary by insurer and state. Sources: NAIC Consumer&#8217;s Guide to Home Insurance; FEMA National Flood Insurance Program; CFPB. Checked Dec. 20, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
