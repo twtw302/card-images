@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>FINRA's 7-Question Money Quiz, and the Answers Most People Miss</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 48px 0 48px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--ink-wash);border-radius:99px;padding:5px 16px;margin:12px 0 8px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.05;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:23px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.framing b{color:var(--navy);}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;margin:8px 0 4px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+.relief{position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin:10px 0 4px;}
+.relief::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy);}
+.relief .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);margin-bottom:2px;text-transform:uppercase;}
+.relief .x{font-size:23px;font-weight:500;color:var(--navy);line-height:1.3;}
+
+.card{flex-shrink:0}
+.headline{font-size:56px;margin-bottom:10px}
+.hero{flex-shrink:0;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--navy);border-radius:16px;padding:14px 28px;margin-bottom:12px}
+.big{font-family:var(--font-display);font-weight:700;color:var(--cream);font-size:72px;line-height:1}
+.ht{font-size:24px;color:var(--cream);line-height:1.3;font-weight:500}
+.th,.row{display:grid;grid-template-columns:36px 1fr 170px;gap:0 14px;padding:0 20px;align-items:center}
+.th{background:var(--ink-wash);color:var(--navy);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:8px;padding-bottom:8px}
+.th .r{text-align:right}
+.row{border-top:1px solid var(--hairline);padding-top:9px;padding-bottom:9px}
+.th + .row{border-top:none}
+.n{width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}
+.q{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.22}
+.a{font-size:22px;font-weight:600;color:var(--navy);margin-top:2px}
+.a b{font-weight:700}
+.pc{text-align:right}
+.v{font-family:var(--font-display);font-weight:700;font-size:36px;color:var(--navy);line-height:1}
+.v.low{color:var(--red)}
+.bar{height:10px;background:var(--ink-wash);border-radius:99px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy);border-radius:99px}
+
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<div class="pill">Everyday money</div>
+<h1 class="headline"><span class="hl">FINRA&#39;s 7-Question Money Quiz,</span><span class="hl">and the Answers Most People Miss</span></h1>
+<div class="hero"><div class="big">4 in 100</div><div class="ht">adults got <b>all seven</b> right. Fewer than half got four or more.</div></div>
+<div class="card"><div class="th"><span>#</span><span>Question, shortened, and the answer</span><span class="r">Got it right</span></div><div class="row"><span class="n">1</span><div><div class="q">$100 in savings earns 2% a year. After 5 years, is it more than, exactly, or less than $102?</div><div class="a">Answer: <b>More than $102</b></div></div><div class="pc"><div class="v">69%</div><div class="bar"><i style="width:69%"></i></div></div></div><div class="row"><span class="n">2</span><div><div class="q">A 15-year mortgage has higher monthly payments but less total interest than a 30-year. True or false?</div><div class="a">Answer: <b>True</b></div></div><div class="pc"><div class="v">69%</div><div class="bar"><i style="width:69%"></i></div></div></div><div class="row"><span class="n">3</span><div><div class="q">Savings earn 1% while prices rise 2%. After a year, can you buy more, the same, or less?</div><div class="a">Answer: <b>Less</b></div></div><div class="pc"><div class="v">58%</div><div class="bar"><i style="width:58%"></i></div></div></div><div class="row"><span class="n">4</span><div><div class="q">One company&#39;s stock is usually safer than a stock mutual fund. True or false?</div><div class="a">Answer: <b>False</b></div></div><div class="pc"><div class="v">41%</div><div class="bar"><i style="width:41%"></i></div></div></div><div class="row"><span class="n">5</span><div><div class="q">Which is the highest chance of getting a disease: 1 in 20, 2.5%, or 2%?</div><div class="a">Answer: <b>1 in 20, which is 5%</b></div></div><div class="pc"><div class="v">35%</div><div class="bar"><i style="width:35%"></i></div></div></div><div class="row"><span class="n">6</span><div><div class="q">You owe $1,000 at 20% a year, compounded. How soon does the debt double?</div><div class="a">Answer: <b>2 to 4 years</b></div></div><div class="pc"><div class="v low">29%</div><div class="bar"><i style="width:29%"></i></div></div></div><div class="row"><span class="n">7</span><div><div class="q">If interest rates rise, what usually happens to bond prices?</div><div class="a">Answer: <b>They fall</b></div></div><div class="pc"><div class="v low">25%</div><div class="bar"><i style="width:25%"></i></div></div></div></div>
+<p class="src">FINRA Investor Education Foundation, 2024 National Financial Capability Study: 25,539 U.S. adults surveyed June to October 2024. Questions from FINRA&#39;s online quiz. Checked Dec. 20, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt="R.J. Weiss"><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
