@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>3 Cards to Use at Costco</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 40px 0 40px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:10px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:10px 16px 6px;}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:2px;}
+.ch b{font-family:var(--font-display);font-size:30px;color:var(--navy);}
+.ch span{font-size:14px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;}
+.card.new .ch{border-color:var(--red);}
+.card.new .ch b{color:var(--red);}
+.card.used .ch{border-color:var(--blue);}
+.card.used .ch b{color:var(--blue);}
+.r{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--hairline);}
+.r:first-of-type{border-top:none;}
+.r .n{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--slate);width:24px;flex-shrink:0;text-align:right;line-height:1.25;}
+.r .t{font-size:22px;color:var(--ink-soft);line-height:1.18;}
+.r .t b{display:block;}
+.r .t b{color:var(--navy);font-weight:700;}
+.test{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:9px 18px;margin-bottom:6px;}
+.test .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.test .x{font-size:22px;color:var(--navy);line-height:1.28;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:2px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+.tb{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;margin-bottom:12px;}
+.row{display:grid;grid-template-columns:1.05fr 1fr 1fr 1fr;align-items:stretch;}
+.row+.row{border-top:1px solid var(--hairline);}
+.row>div{padding:9px 10px;font-size:22px;line-height:1.18;color:var(--ink-soft);display:flex;flex-direction:column;justify-content:center;text-align:center;}
+.row>div:first-child{text-align:left;font-weight:600;color:var(--navy);font-size:22px;}
+.hd>div{background:var(--wash);font-family:var(--font-display);font-weight:700;color:var(--navy);font-size:22px;padding:11px 8px;}
+.hd>div small{display:block;font-family:var(--font-body);font-size:15px;font-weight:600;color:var(--slate);margin-top:2px;}
+.big{font-family:var(--font-display);font-weight:700;font-size:32px!important;color:var(--navy)!important;font-variant-numeric:tabular-nums;}
+.big small{display:block;font-family:var(--font-body);font-weight:500;font-size:16px;color:var(--slate);}
+.hi{background:var(--bluet);}
+.hi.big{color:var(--blue)!important;}
+.fee>div{background:#fbf3f4;}
+.fee .big{color:var(--red)!important;}
+.sm{font-size:21.5px!important;}
+.cat{background:var(--warm);border-left:5px solid var(--red);border-radius:12px;padding:10px 18px;margin-bottom:6px;}
+.cat .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--red);}
+.cat .x{font-size:22px;color:var(--navy);line-height:1.28;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">Everyday money &middot; Cards at Costco</span>
+<h1 class="headline"><span class="hl">3 Cards to Use at Costco,</span><span class="hl">and What Each One Pays You</span></h1>
+<p class="framing">The Costco card pays cash you can spend only at Costco. The other two pay points or miles. Each issuer's own terms.</p>
+<div class="tb">
+<div class="row hd"><div></div><div>Costco Anywhere Visa<small>Citi</small></div><div>World of Hyatt<small>Chase</small></div><div>Venture X<small>Capital One</small></div></div>
+<div class="row"><div>Costco purchases</div><div class="big hi">2%<small>cash back</small></div><div class="big">1x<small>point per $1</small></div><div class="big hi">2x<small>miles per $1</small></div></div>
+<div class="row"><div>Gas</div><div class="big hi">5%<small>at Costco; 4% elsewhere</small></div><div class="big">1x</div><div class="big">2x</div></div>
+<div class="row"><div>Restaurants</div><div class="big">3%</div><div class="big">2x</div><div class="big">2x</div></div>
+<div class="row"><div>Everything else</div><div class="big">1%</div><div class="big">1x</div><div class="big hi">2x</div></div>
+<div class="row"><div>Yearly extra</div><div class="sm">None</div><div class="sm">1 free night, Category 1 to 4, and a 2nd after $15,000 a year</div><div class="sm">10,000 miles, plus a $300 credit through Capital One Travel</div></div>
+<div class="row"><div>How you get it</div><div class="sm">One certificate a year, after the February bill, used at Costco</div><div class="sm">Hyatt points</div><div class="sm">Miles, transferable to 15+ programs</div></div>
+<div class="row fee"><div>Annual fee</div><div class="big">$0<small>with a paid Costco membership</small></div><div class="big">$95</div><div class="big">$395</div></div>
+</div>
+<div class="cat"><div class="l">THE CATCH</div><div class="x">The 5% and 4% gas rates stop after $7,000 a year combined, then pay 1%. Points and miles are worth only what you redeem them for.</div></div>
+<p class="src">Citi, Chase, and Capital One card pages, read Dec. 21, 2026. Sign-up offers left out on purpose. Terms change; check the issuer before you apply.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>8 Things Your Employer Must Pay You For</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 40px 0 40px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:10px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:10px 16px 6px;}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:2px;}
+.ch b{font-family:var(--font-display);font-size:30px;color:var(--navy);}
+.ch span{font-size:14px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;}
+.card.new .ch{border-color:var(--red);}
+.card.new .ch b{color:var(--red);}
+.card.used .ch{border-color:var(--blue);}
+.card.used .ch b{color:var(--blue);}
+.r{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--hairline);}
+.r:first-of-type{border-top:none;}
+.r .n{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--slate);width:24px;flex-shrink:0;text-align:right;line-height:1.25;}
+.r .t{font-size:22px;color:var(--ink-soft);line-height:1.18;}
+.r .t b{display:block;}
+.r .t b{color:var(--navy);font-weight:700;}
+.test{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:9px 18px;margin-bottom:6px;}
+.test .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.test .x{font-size:22px;color:var(--navy);line-height:1.28;}
+.src{font-size:15px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:2px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+.list{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:4px 22px;margin-bottom:12px;}
+.it{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:15px 0;border-top:1px solid var(--hairline);align-items:start;}
+.it:first-child{border-top:none;}
+.it .k{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--red);line-height:1.1;text-align:right;}
+.it .t{font-size:22px;color:var(--ink-soft);line-height:1.25;}
+.it .t b{color:var(--navy);}
+.it .t i{font-style:normal;font-size:16px;font-weight:600;letter-spacing:.5px;color:var(--slate);white-space:nowrap;}
+.pay{display:flex;align-items:center;gap:22px;background:var(--navy);border-radius:16px;padding:20px 24px;margin-bottom:8px;}
+.pay .v{font-family:var(--font-display);font-size:58px;font-weight:700;color:var(--cream);line-height:1;white-space:nowrap;}
+.pay .x{font-size:22px;color:#e3e7ef;line-height:1.3;}
+.pay .x b{color:#fff;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">Work &amp; pay &middot; Federal law</span>
+<h1 class="headline"><span class="hl">8 Things Your Employer Must</span><span class="hl">Pay You For, and How Far Back</span><span class="hl">You Can Collect</span></h1>
+<p class="framing">The federal floor under the Fair Labor Standards Act for most hourly workers. Your state can add more.</p>
+<div class="list">
+<div class="it"><span class="k">1</span><span class="t"><b>Overtime at 1.5 times your rate</b> for every hour over 40 in a workweek. <i>29 USC 207</i></span></div>
+<div class="it"><span class="k">2</span><span class="t"><b>Overtime on salary, too,</b> if you earn under $684 a week ($35,568 a year). <i>29 CFR 541.600</i></span></div>
+<div class="it"><span class="k">3</span><span class="t"><b>Off-the-clock work</b> your boss knows about. A rule against it isn't enough. <i>29 CFR 785.11</i></span></div>
+<div class="it"><span class="k">4</span><span class="t"><b>Short breaks of 5 to about 20 minutes.</b> A meal break is unpaid only if you're fully off duty. <i>785.18</i></span></div>
+<div class="it"><span class="k">5</span><span class="t"><b>At least $7.25 an hour,</b> or your state's minimum when it's higher. <i>29 USC 206, 218</i></span></div>
+<div class="it"><span class="k">6</span><span class="t"><b>The tip gap.</b> A $2.13 cash wage is legal only if it plus tips reaches $7.25. <i>29 CFR 531.50</i></span></div>
+<div class="it"><span class="k">7</span><span class="t"><b>Pay that's free and clear.</b> Required uniforms or tools can't cut you below the minimum. <i>531.35</i></span></div>
+<div class="it"><span class="k">8</span><span class="t"><b>Your job, if you complain.</b> Firing you for a wage complaint is illegal. <i>29 USC 215</i></span></div>
+</div>
+<div class="pay"><span class="v">2 years</span><span class="x">of unpaid wages you can recover, <b>3 if the violation was willful</b>, plus an equal amount in damages. <span style="font-size:16px;color:#c9cfdc">29 USC 255, 216</span></span></div>
+<p class="src">Some jobs follow different rules, including exempt salaried roles over the threshold and certain farm, transportation, and public jobs. Federal law, read Dec. 21, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
