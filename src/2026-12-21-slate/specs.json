@@ -1,0 +1,252 @@
+{
+ "TW-20261221-SLT-TRUMP": {
+  "page": "TW",
+  "topic": "FAMILY",
+  "title": "Who Can Add Money to Your Child's Trump Account in 2027, and How Much",
+  "hl": [
+   "Who Can Add Money to",
+   "Your Child's Trump Account",
+   "in 2027, and How Much"
+  ],
+  "hs": 64,
+  "rw": 170,
+  "vs": 32,
+  "rp": 18,
+  "ns": 23,
+  "framing": "Rows 1 and 2 share <b>one $5,000 limit per child for 2027.</b> The limit starts rising with inflation after 2027.",
+  "h1": "Who can put money in",
+  "h2": "2027 limit",
+  "rows": [
+   [
+    "Parents, grandparents, anyone",
+    "Any person can add money, the child included. There's no tax deduction for it.",
+    "$5,000",
+    ""
+   ],
+   [
+    "A parent's employer",
+    "Up to $2,500 a year per worker, not per child. It counts toward the $5,000 and isn't subject to income tax.",
+    "$2,500",
+    ""
+   ],
+   [
+    "The Treasury pilot deposit",
+    "A one-time $1,000 for a U.S. citizen born 2025 through 2028, if a parent elects it. Doesn't count toward the $5,000.",
+    "$1,000 once",
+    "yes"
+   ],
+   [
+    "A state, city, or charity",
+    "Can fund a whole group of children at once. Doesn't count toward the $5,000.",
+    "No cap",
+    "yes"
+   ],
+   [
+    "A rollover from another Trump account",
+    "Moving money between Trump accounts doesn't count toward the $5,000.",
+    "No cap",
+    "yes"
+   ]
+  ],
+  "fn": "Source: IRS Notice 2025-68 and IRS news release on Trump accounts, checked Dec. 21, 2026.",
+  "tl": "WHEN ADDING MONEY STOPS",
+  "tt": "Dec. 31 of the year before your child turns 18. Nothing could go in before July 4, 2026.",
+  "xcss": ".item{font-size:28px}.framing{font-size:25px}.takeaway-text{font-size:25px}"
+ },
+ "TW-20261221-SLT-WIDOW": {
+  "page": "TW",
+  "topic": "FAMILY",
+  "title": "Your Odds of Being Widowed After 65, by Age, for Women and Men",
+  "hl": [
+   "Your Odds of Being Widowed",
+   "After 65, by Age, for",
+   "Women and Men"
+  ],
+  "hs": 64,
+  "rw": 300,
+  "vs": 46,
+  "rp": 30,
+  "ns": 23,
+  "xcss": ".th .r{display:grid;grid-template-columns:1fr 1fr;text-align:center}.lim{display:grid;grid-template-columns:1fr 1fr;text-align:center}.lim .w{color:var(--red)}.lim .m{color:var(--navy)}.item{font-size:30px}.framing{font-size:25px}.takeaway-text{font-size:26px}",
+  "framing": "The share of people who are <b>widowed now</b>, by age. A widow or widower who remarried counts as married.",
+  "h1": "Age",
+  "h2": "<span>Women</span><span>Men</span>",
+  "rows": [
+   [
+    "65 to 74",
+    "Women are about 3 times as likely as men to be widowed.",
+    "<span class=\"w\">17.1%</span><span class=\"m\">6.0%</span>",
+    ""
+   ],
+   [
+    "75 to 84",
+    "More than 1 woman in 3.",
+    "<span class=\"w\">36.7%</span><span class=\"m\">13.0%</span>",
+    ""
+   ],
+   [
+    "85 and over",
+    "About 2 women in 3, and 1 man in 3.",
+    "<span class=\"w\">67.6%</span><span class=\"m\">32.0%</span>",
+    ""
+   ],
+   [
+    "All 65 and over",
+    "",
+    "<span class=\"w\">29.5%</span><span class=\"m\">10.3%</span>",
+    ""
+   ]
+  ],
+  "fn": "Source: U.S. Census Bureau, American Community Survey 2022, in Older Americans 2024 (Federal Interagency Forum on Aging-Related Statistics), Indicator 3. Married includes separated.",
+  "tl": "THE FIRST CALL",
+  "tt": "Social Security. Survivor benefits usually need an application. A widow or widower can get 71.5% of the late spouse's benefit at 60 and up to 100% at full retirement age."
+ },
+ "TW-20261221-SLT-FEBPAY": {
+  "page": "TW",
+  "topic": "SOCIAL SECURITY",
+  "title": "Your February 2027 Social Security Payment Dates, by Birthday",
+  "hl": [
+   "Your February 2027",
+   "Social Security Payment",
+   "Dates, by Birthday"
+  ],
+  "hs": 68,
+  "rw": 290,
+  "vs": 40,
+  "rp": 22,
+  "ns": 23,
+  "framing": "Most people are paid on a <b>Wednesday set by the day of the month they were born.</b>",
+  "h1": "Who",
+  "h2": "Paid on",
+  "rows": [
+   [
+    "SSI",
+    "Supplemental Security Income is paid on the 1st.",
+    "Mon. Feb. 1",
+    "yes"
+   ],
+   [
+    "Benefits since before May 1997, or SSI plus Social Security",
+    "Paid on the 3rd of the month.",
+    "Wed. Feb. 3",
+    ""
+   ],
+   [
+    "Birthday on the 1st to the 10th",
+    "The second Wednesday.",
+    "Wed. Feb. 10",
+    ""
+   ],
+   [
+    "Birthday on the 11th to the 20th",
+    "The third Wednesday.",
+    "Wed. Feb. 17",
+    ""
+   ],
+   [
+    "Birthday on the 21st to the 31st",
+    "The fourth Wednesday.",
+    "Wed. Feb. 24",
+    ""
+   ]
+  ],
+  "fn": "Source: Social Security Administration, Schedule of Social Security Benefit Payments 2027 (Publication No. 05-10031).",
+  "tl": "PAID ON A SPOUSE'S RECORD?",
+  "tt": "Your date follows the birthday of the worker whose record you're paid on, not your own.",
+  "xcss": ".item{font-size:28px}.framing{font-size:25px}.takeaway-text{font-size:25px}"
+ },
+ "RJ-20261221-SLT-CARCOLD": {
+  "page": "RJ",
+  "pill": "First steps",
+  "title": "Your Car Won't Start in the Cold, and 5 Things to Try Before a Tow",
+  "hl": [
+   "Your Car Won't Start in the",
+   "Cold, and 5 Things to Try",
+   "Before a Tow"
+  ],
+  "hs": 56,
+  "sp": 15,
+  "ts": 27,
+  "ds": 22,
+  "herotop": true,
+  "hero": [
+   "Cold",
+   "WHY IT HAPPENS",
+   "When the temperature drops, so does battery power, and a cold engine takes more of it to start."
+  ],
+  "steps": [
+   [
+    "Turn everything off before you try again",
+    "Headlights, heater, radio, chargers. Every bit of power goes to the starter."
+   ],
+   [
+    "Listen to what the car does",
+    "Fast clicking or dim dash lights usually points to a weak battery. Bright lights and one click can mean the starter."
+   ],
+   [
+    "Try in short bursts",
+    "Crank for a few seconds, then rest. Your owner's manual gives the limit for your car."
+   ],
+   [
+    "Jump it in the order the manual shows",
+    "Most say red to the dead battery's positive, red to the good battery's positive, black to its negative, black to bare metal on the dead car."
+   ],
+   [
+    "Check the roadside help you already have",
+    "Your auto policy, a new-car warranty, or a credit card may cover the tow."
+   ]
+  ],
+  "relief": [
+   "AFTER IT STARTS",
+   "Have a mechanic check the battery and charging system before the next cold night. Driving an EV? Keep it plugged in overnight."
+  ],
+  "src": "Sources: NHTSA, Winter Driving Tips; your vehicle's owner's manual."
+ },
+ "RJ-20261221-SLT-FURNACE": {
+  "page": "RJ",
+  "pill": "First steps",
+  "title": "Your Furnace Quit in a Cold Snap, and 5 Steps Before the Repair Call",
+  "hl": [
+   "Your Furnace Quit in a Cold",
+   "Snap, and 5 Steps Before",
+   "the Repair Call"
+  ],
+  "hs": 56,
+  "sp": 15,
+  "ts": 27,
+  "ds": 22,
+  "herotop": true,
+  "hero": [
+   "CO",
+   "FIRST, BEFORE ANYTHING ELSE",
+   "If a carbon monoxide alarm is sounding, get everyone outside to fresh air, then call 911."
+  ],
+  "steps": [
+   [
+    "Check the thermostat",
+    "Set to Heat, and a few degrees above the room. Replace its batteries if it uses them."
+   ],
+   [
+    "Check the power",
+    "Look for a tripped breaker, and the furnace's on-off switch, which looks like a light switch."
+   ],
+   [
+    "Check the filter",
+    "A dirty filter slows the airflow. ENERGY STAR says to inspect it once a month."
+   ],
+   [
+    "Never heat with the oven or a generator",
+    "Gas ranges, ovens, and dryers aren't heaters, and a generator never runs indoors or in a garage."
+   ],
+   [
+    "Ask the diagnostic fee when you call",
+    "Get the trip charge in writing before the technician comes out."
+   ]
+  ],
+  "relief": [
+   "ONCE IT'S RUNNING",
+   "Have the system professionally inspected and serviced every year, and keep a CO alarm on every level of the home."
+  ],
+  "src": "Sources: CPSC, Carbon Monoxide Questions and Answers; ENERGY STAR, Maintenance Checklist; DOE, Furnaces and Boilers."
+ }
+}

@@ -102,8 +102,14 @@ The Ways To Wealth:
 - Selling vs Gifting Your Home. A house bought for $150,000 and worth $650,000: sell it and the t
 - Trump Accounts vs. 529 Plans for College Savings. One pays for school, the other is an IRA for 
 - TOD Deed vs. Lady Bird Deed vs. Revocable Trust, compared row by row: availability (30+ states 
+- Who Can Add Money to Your Child's Trump Account in 2027, and How Much
+- Your Odds of Being Widowed After 65, by Age, for Women and Men
+- Your February 2027 Social Security Payment Dates, by Birthday
+- Your Backdoor Roth IRA in 2027, Step by Step
 
 R.J. Weiss page:
+- Your Car Won't Start in the Cold, and 5 Things to Try Before a Tow
+- Your Furnace Quit in a Cold Snap, and 5 Steps Before the Repair Call
 - 7 Things to Do When You Inherit Money, in this order; the first 30 days are for deciding, not s
 - How long your bank can hold your deposit under federal rules: cash, direct deposits, government
 - 10 Rights You Have When Debt Collectors Call. Federal rules for third-party collectors: a writt
