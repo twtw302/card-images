@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>See Your Mail Before It Arrives, and 6 Steps That Stop Mail Theft</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;
+--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);
+background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 44px 0 44px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:14px 0 8px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:62px;font-weight:700;color:var(--navy);line-height:1.03;letter-spacing:-1.3px;text-align:center;margin-bottom:8px;}
+.headline .hl2{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.framing b{color:var(--navy);}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:12px;}
+.tbl{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:var(--shadow-card);overflow:hidden;}
+.tr{display:grid;grid-template-columns:1.25fr 1fr 1fr;align-items:center;}
+.tr>div{padding:9px 12px;font-size:23px;line-height:1.2;}
+.tr+.tr{border-top:1px solid var(--hairline);}
+.th{background:var(--red);}
+.th>div{font-size:15px;font-weight:700;letter-spacing:1.2px;color:#fff;text-transform:uppercase;padding:9px 12px;}
+.r{text-align:right;}
+.s{font-weight:700;color:var(--navy);}
+.v{text-align:right;font-family:var(--font-display);font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;}
+.v.b{color:var(--blue);}
+.tr.hl{background:var(--warm);}
+.med{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:12px 20px;margin-bottom:12px;}
+.med .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.med .x{font-size:21px;color:var(--navy);line-height:1.3;}
+.bl{background:var(--navy);border-radius:14px;padding:12px 24px;margin-bottom:8px;}
+.bl .x{font-size:24px;color:var(--cream);line-height:1.28;font-weight:500;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:4px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;}
+.fc{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:var(--shadow-card);padding:12px 18px;border-top:3px solid var(--navy);}
+.fc .t{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--navy);line-height:1.15;}
+.fc .d{font-size:22px;color:var(--ink-soft);line-height:1.25;margin-top:3px;}
+.lab{font-size:16px;font-weight:700;letter-spacing:1.8px;color:var(--navy);text-transform:uppercase;margin:2px 0 8px;}
+.steps{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:var(--shadow-card);margin-bottom:12px;}
+.st{display:grid;grid-template-columns:62px 1fr;align-items:center;padding:12px 18px 12px 10px;}
+.st+.st{border-top:1px solid var(--hairline);}
+.st .n{font-family:var(--font-display);font-size:44px;font-weight:700;color:var(--red);text-align:center;line-height:1;}
+.st .t{font-size:23px;font-weight:700;color:var(--navy);line-height:1.22;}
+.st .d{font-size:22px;color:var(--ink-soft);line-height:1.25;}
+.st.key{background:#fcf2f3;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">Don't get taken</span>
+<h1 class="headline"><span class="hl2">See Your Mail Before It Arrives,</span><span class="hl2">and 6 Steps That Stop Mail Theft</span></h1>
+<p class="framing">USPS <b>Informed Delivery</b> emails you grayscale scans of your incoming letter-size mail each mail day, at no cost. The Postal Inspection Service lists it as a defense against check theft.</p>
+<div class="feat">
+<div class="fc"><div class="t">The Daily Digest</div><div class="d">Address-side scans of letters run through automated sorting</div></div>
+<div class="fc"><div class="t">Package tracking</div><div class="d">Delivery instructions and redelivery in one dashboard</div></div>
+</div>
+<div class="lab">6 steps that stop mail theft</div>
+<div class="steps">
+<div class="st"><div class="n">1</div><div><div class="t">Sign up for Informed Delivery on the USPS site</div><div class="d">Verify your identity online or at a Post Office. Emails typically start within 3 business days.</div></div></div>
+<div class="st key"><div class="n">2</div><div><div class="t">A check in the email never shows up? Call the sender now</div><div class="d">Ask them to stop payment and reissue it before a thief can wash it.</div></div></div>
+<div class="st"><div class="n">3</div><div><div class="t">Get mail promptly, never overnight in the box</div><div class="d">Ask USPS to hold your mail while you travel.</div></div></div>
+<div class="st"><div class="n">4</div><div><div class="t">Mail checks from the slots inside the Post Office</div><div class="d">Use security envelopes that hide what is inside.</div></div></div>
+<div class="st"><div class="n">5</div><div><div class="t">Write checks in indelible black ink</div><div class="d">Leave no blank space on the payee or amount line, and review bank activity online.</div></div></div>
+<div class="st"><div class="n">6</div><div><div class="t">Report theft to the U.S. Postal Inspection Service</div><div class="d">Use the Report page on its website, and tell your bank.</div></div></div>
+</div>
+<div class="bl"><div class="x">The limit: scans cover letter-size mail only, address side only. Packages show tracking status, not pictures.</div></div>
+<p class="src">Sources: USPS, Informed Delivery page (features, eligibility, no cost, 3 business days); U.S. Postal Inspection Service, Mail Theft tips and Check Fraud handout (steps 2 to 6). Needs a uniquely coded mailbox. Checked Dec. 19, 2026.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
