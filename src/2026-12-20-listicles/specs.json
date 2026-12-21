@@ -1,0 +1,451 @@
+{
+ "TW-20261220-LST-ABROAD": {
+  "page": "TW",
+  "topic": "MEDICARE",
+  "title": "7 Medical Bills on a Trip Abroad, and Whether Medicare Pays Each One",
+  "hl": [
+   "7 Medical Bills on a Trip",
+   "Abroad, and Whether",
+   "Medicare Pays Each One"
+  ],
+  "hs": 56,
+  "rw": 130,
+  "vs": 30,
+  "rp": 6,
+  "framing": "Original Medicare almost never pays outside the U.S. <b>These are the bills it does pay, and what fills the gap.</b>",
+  "h1": "The bill, and what fills the gap",
+  "h2": "Medicare",
+  "rows": [
+   [
+    "Emergency care in another country",
+    "Medigap Plans C, D, F, G, M, N pay <b>80%</b> after a <b>$250</b> deductible, first 60 days of a trip, <b>$50,000</b> lifetime.",
+    "No",
+    "no"
+   ],
+   [
+    "A doctor visit that isn't an emergency",
+    "Medigap's travel benefit is for emergencies. A travel medical policy fills this one.",
+    "No",
+    "no"
+   ],
+   [
+    "Prescriptions you buy abroad",
+    "Medicare drug plans don't cover them. Pack enough for the whole trip.",
+    "No",
+    "no"
+   ],
+   [
+    "Travel shots before you go",
+    "Part D covers ACIP-recommended vaccines, including some you need before a trip, with no deductible or copay.",
+    "Yes",
+    "yes"
+   ],
+   [
+    "Care on a cruise ship",
+    "Part B may pay in a U.S. port or within 6 hours of one, from a doctor allowed to practice on board.",
+    "Only if",
+    ""
+   ],
+   [
+    "A Canadian hospital on the drive to or from Alaska",
+    "An emergency on the most direct route, with no unreasonable delay, and closer than a U.S. hospital that can treat you.",
+    "Only if",
+    ""
+   ],
+   [
+    "A foreign hospital closer than any U.S. one",
+    "In a U.S. emergency, or when it's closer to your U.S. home than the nearest U.S. hospital that can treat you.",
+    "Only if",
+    ""
+   ]
+  ],
+  "fn": "Even in the &ldquo;only if&rdquo; cases, Medicare pays only for services it covers at home. Medicare Advantage plans set their own rules abroad; check the plan's Evidence of Coverage. Sources: Medicare.gov, Travel outside the U.S. and Compare Medigap plan benefits; Florida Office of Insurance Regulation, Medigap FAQs. Checked Dec. 20, 2026.",
+  "tl": "Before you book",
+  "tt": "Check your Medigap plan letter or your Advantage plan's Evidence of Coverage, then cover what neither pays with travel medical insurance.",
+  "ns": 20
+ },
+ "TW-20261220-LST-SNOWBIRD": {
+  "page": "TW",
+  "topic": "RETIREMENT",
+  "title": "5 Things to Settle Before You Spend Winters in Another State, and the Rule Behind Each",
+  "hl": [
+   "5 Things to Settle Before",
+   "You Spend Winters in Another",
+   "State, and the Rule Behind Each"
+  ],
+  "hs": 56,
+  "rw": 160,
+  "vs": 32,
+  "rp": 15,
+  "framing": "Two homes means two states that may want a say. <b>These rules decide which one taxes you and what you keep.</b>",
+  "h1": "What to settle, and the rule behind it",
+  "h2": "Example",
+  "rows": [
+   [
+    "Pick one home state",
+    "Your domicile, your true home, can tax all of your income, wherever it was earned. You can have only one.",
+    "1 state",
+    ""
+   ],
+   [
+    "Count your days",
+    "New York taxes you as a resident if you keep a year-round home there and spend <b>184 days or more</b> in the state. Any part of a day counts.",
+    "184 days",
+    ""
+   ],
+   [
+    "Put your new home on record",
+    "Florida lets you file a Declaration of Domicile with the county clerk, a sworn statement of where you live.",
+    "Florida",
+    ""
+   ],
+   [
+    "Claim the homestead exemption",
+    "Florida: up to <b>$50,000</b> off the assessed value. Make it your permanent home by Jan. 1 and apply by March 1.",
+    "$50,000",
+    ""
+   ],
+   [
+    "Check your Medicare Advantage plan",
+    "Away from its service area more than 6 months and you're disenrolled, unless it has a visitor program, up to 12 months. Original Medicare works with any provider that takes Medicare.",
+    "6 months",
+    ""
+   ]
+  ],
+  "fn": "Rules differ by state; New York and Florida are examples. Florida's second $25,000 applies to value over $50,000 and skips school taxes. Sources: New York Dept. of Taxation, Nonresident FAQs; Fla. Stat. 222.17; Florida Dept. of Revenue, PT-113; CMS, 2027 Parts C and D Enrollment Guidance, sec. 20.3. Checked Dec. 20, 2026.",
+  "tl": "Keep it in one state",
+  "tt": "Your driver's license, car registration, tax return, and homestead all point to your home state. Keep them together, and keep a log of your days."
+ },
+ "TW-20261220-LST-SEVERANCE": {
+  "page": "TW",
+  "topic": "RETIREMENT",
+  "title": "8 Things to Check in a Severance Deal After 55, and What Each One Can Cost You",
+  "hl": [
+   "8 Things to Check in a",
+   "Severance Deal After 55, and",
+   "What Each One Can Cost You"
+  ],
+  "hs": 54,
+  "rw": 150,
+  "vs": 30,
+  "rp": 4,
+  "framing": "Federal law gives workers 40 and older time before a release is final. <b>Use it on these eight.</b>",
+  "h1": "What to check, and the rule",
+  "h2": "The number",
+  "rows": [
+   [
+    "Time to review",
+    "At least 21 days to consider a release of age claims, 45 in a group layoff.",
+    "21 days",
+    ""
+   ],
+   [
+    "Time to change your mind",
+    "At least 7 days after signing to revoke. It isn't final until then.",
+    "7 days",
+    ""
+   ],
+   [
+    "Advice to see a lawyer",
+    "The agreement must say so in writing, in plain language.",
+    "Required",
+    ""
+   ],
+   [
+    "Tax withholding",
+    "Severance is wages. Employers can withhold a flat 22% federal rate, which may not match your bracket.",
+    "22%",
+    ""
+   ],
+   [
+    "The age-55 401(k) rule",
+    "Leave in or after the year you turn 55 and that job's plan skips the 10% penalty. Roll it to an IRA first and you lose it.",
+    "Age 55",
+    ""
+   ],
+   [
+    "COBRA",
+    "Usually up to 18 months, at up to 102% of the full premium.",
+    "18 months",
+    ""
+   ],
+   [
+    "Medicare at 65",
+    "COBRA isn't job coverage. Part B's 8-month window starts the month after the job or its coverage ends, whichever is first.",
+    "8 months",
+    ""
+   ],
+   [
+    "Social Security",
+    "Severance for work done before you claimed is a special payment and usually doesn't cut your checks.",
+    "Usually no",
+    ""
+   ]
+  ],
+  "fn": "The 21, 45, and 7 day rules apply to waivers of age discrimination claims by workers 40 and older. Sources: 29 C.F.R. 1625.22; IRS Pub. 15; 26 U.S.C. 72(t)(2)(A)(v); U.S. Dept. of Labor, COBRA; Medicare.gov; SSA, special payments after retirement. Checked Dec. 20, 2026.",
+  "tl": "Before you sign",
+  "tt": "Count the days. You have at least 21 to read it and 7 to change your mind, and a lawyer's review fits inside that window.",
+  "ns": 20
+ },
+ "TW-20261220-LST-FINALRETURN": {
+  "page": "TW",
+  "topic": "ESTATE",
+  "title": "7 Mistakes Families Make on a Final Tax Return, and Who Signs It",
+  "hl": [
+   "7 Mistakes Families Make",
+   "on a Final Tax Return,",
+   "and Who Signs It"
+  ],
+  "hs": 56,
+  "rw": 150,
+  "vs": 28,
+  "rp": 4,
+  "framing": "After a death, someone still files the person's last federal return. <b>These are the rules people miss.</b>",
+  "h1": "The mistake, and the rule",
+  "h2": "The fix",
+  "rows": [
+   [
+    "Thinking no return is due",
+    "It's due the same day it would have been, usually April 15 of the next year.",
+    "April 15",
+    ""
+   ],
+   [
+    "Skipping the joint return",
+    "A surviving spouse can file jointly for the year of death, unless remarried by Dec. 31.",
+    "Joint",
+    ""
+   ],
+   [
+    "Cutting the standard deduction",
+    "The full deduction is allowed, whatever the date of death. It isn't prorated.",
+    "Full",
+    ""
+   ],
+   [
+    "Adding income from after the death",
+    "Interest and dividends after death go on the estate's or the heir's return.",
+    "Estate",
+    ""
+   ],
+   [
+    "Missing medical bills paid later",
+    "Bills the estate pays within 1 year after death can be treated as paid before it.",
+    "1 year",
+    ""
+   ],
+   [
+    "Claiming a refund without Form 1310",
+    "Needed unless it's a spouse's joint return or a court-appointed representative attaches the court certificate.",
+    "Form 1310",
+    ""
+   ],
+   [
+    "Leaving the top of the return blank",
+    "Write DECEASED, the person's name, and the date of death across the top.",
+    "DECEASED",
+    ""
+   ]
+  ],
+  "fn": "The representative can file Form 56 to tell the IRS who is handling the person's taxes. Source: IRS Publication 559, Survivors, Executors, and Administrators. Checked Dec. 20, 2026.",
+  "tl": "Who signs",
+  "tt": "The court-appointed personal representative. On a joint return the spouse signs too, and with no representative the spouse signs &ldquo;Filing as surviving spouse.&rdquo;",
+  "ns": 20
+ },
+ "TW-20261220-LST-EARNREC": {
+  "page": "TW",
+  "topic": "SOCIAL SECURITY",
+  "title": "4 Errors to Look For on Your Social Security Earnings Record, and How to Fix Each",
+  "hl": [
+   "4 Errors to Look For on Your",
+   "Social Security Earnings",
+   "Record, and How to Fix Each"
+  ],
+  "hs": 62,
+  "rw": 170,
+  "vs": 26,
+  "rp": 30,
+  "framing": "Your check is figured from the pay on this record. <b>A wrong year stays wrong unless you report it.</b>",
+  "h1": "The error, and why it matters",
+  "h2": "What to bring",
+  "rows": [
+   [
+    "A year you worked shows $0",
+    "Your benefit averages your highest 35 years, so a missing year can count as a zero.",
+    "W-2 or pay stubs",
+    ""
+   ],
+   [
+    "Pay lower than your W-2",
+    "Compare each year with Box 3 of your W-2, Social Security wages.",
+    "That year's W-2",
+    ""
+   ],
+   [
+    "A self-employed year is missing",
+    "Self-employment earnings come from Schedule SE on your tax return.",
+    "Tax return with Schedule SE",
+    ""
+   ],
+   [
+    "Pay under another name or number",
+    "A name change or an employer's typo can keep pay from posting to your record.",
+    "W-2 and your Social Security card",
+    ""
+   ]
+  ],
+  "fn": "You may be able to ask for a correction online in your my Social Security account, or by phone or at an office. Sources: SSA, How do I correct my earnings record?; Social Security Handbook sec. 1423. Checked Dec. 20, 2026.",
+  "tl": "The deadline",
+  "tt": "Errors can be fixed up to 3 years, 3 months, and 15 days after the year the pay was earned. After that, fixes are limited, so check your record once a year.",
+  "ns": 22
+ },
+ "RJ-20261220-LST-JOBOFFER": {
+  "page": "RJ",
+  "pill": "Work &amp; pay",
+  "title": "7 Things to Check in a Job Offer Before You Sign, and Why the Benefits Count",
+  "hl": [
+   "7 Things to Check in a Job",
+   "Offer Before You Sign, and",
+   "Why the Benefits Count"
+  ],
+  "hs": 58,
+  "sp": 14,
+  "ts": 27,
+  "ds": 22,
+  "herotop": true,
+  "hero": [
+   "30%",
+   "BENEFITS' SHARE OF PAY, SEPT. 2026",
+   "Private employers paid $47.39 per hour worked: $33.17 in wages and $14.22 in benefits."
+  ],
+  "steps": [
+   [
+    "Base pay, and how often you're paid",
+    "Weekly, every two weeks, or twice a month changes your first month's budget."
+   ],
+   [
+    "The 401(k) match, and when it's yours",
+    "A match can vest all at once after up to 3 years, or in steps over up to 6."
+   ],
+   [
+    "Your share of the health premium",
+    "Ask the cost per paycheck and the deductible for your family size."
+   ],
+   [
+    "When benefits start",
+    "A waiting period for health coverage can't run past 90 days."
+   ],
+   [
+    "Paid time off, and what happens to it when you leave",
+    "Some states require unused vacation to be paid out. Many don't."
+   ],
+   [
+    "Signing bonus terms",
+    "Ask whether you'd owe it back if you leave within a year."
+   ],
+   [
+    "Title, schedule, and where you'll work, in writing",
+    "Remote or hybrid terms belong in the offer letter, not just the interview."
+   ]
+  ],
+  "src": "Sources: BLS, Employer Costs for Employee Compensation, Sept. 2026 (private industry); IRS, Retirement topics: vesting; U.S. Dept. of Labor, 90-day waiting period rule (29 C.F.R. 2590.715-2708). Checked Dec. 20, 2026."
+ },
+ "RJ-20261220-LST-WARRANTY": {
+  "page": "RJ",
+  "pill": "Don't get taken &middot; Cars",
+  "title": "8 Things to Check Before You Buy an Extended Car Warranty, and the Calls to Ignore",
+  "hl": [
+   "8 Things to Check Before",
+   "You Buy an Extended Car",
+   "Warranty, and the Calls to Ignore"
+  ],
+  "hs": 56,
+  "sp": 11,
+  "ts": 25,
+  "ds": 21,
+  "steps": [
+   [
+    "Compare it to your factory warranty",
+    "Coverage that starts before the factory warranty ends probably won't help."
+   ],
+   [
+    "Who's behind it",
+    "An outside administrator often decides claims. It's only as good as that company."
+   ],
+   [
+    "The full price",
+    "Several hundred to several thousand dollars. Ask what it pays for towing and a rental."
+   ],
+   [
+    "The deductible",
+    "You may owe it every time the car is repaired."
+   ],
+   [
+    "Where you can get repairs",
+    "Only the selling dealer, or any shop? Does each repair need approval first?"
+   ],
+   [
+    "What it leaves out",
+    "Used or rebuilt parts, caps on labor, and the cost to take an engine apart."
+   ],
+   [
+    "Transfer and length",
+    "Can it move to the next owner, is there a fee, and is a shorter term offered?"
+   ],
+   [
+    "Your paperwork",
+    "Dealers can add it to the contract without discussing it. Read every line."
+   ]
+  ],
+  "relief": [
+   "THE CALLS TO IGNORE",
+   "A call, text, or letter about a &ldquo;Final Warranty Notice&rdquo; probably isn't from your dealer or carmaker. Don't give payment details."
+  ],
+  "src": "An extended warranty is a service contract, sold separately from the car. Source: Federal Trade Commission, Auto Warranties and Auto Service Contracts. Checked Dec. 20, 2026."
+ },
+ "RJ-20261220-LST-RX": {
+  "page": "RJ",
+  "pill": "Everyday money &middot; Health costs",
+  "title": "6 Ways to Lower What You Pay for Prescriptions, and the Medicare Cap for 2027",
+  "hl": [
+   "6 Ways to Lower What You",
+   "Pay for Prescriptions, and",
+   "the Medicare Cap for 2027"
+  ],
+  "hs": 58,
+  "sp": 15,
+  "ts": 27,
+  "ds": 22,
+  "steps": [
+   [
+    "Ask whether there's a generic",
+    "Same active ingredient, strength, and dose. One competing generic can cut prices about 30%, five can cut them nearly 85%."
+   ],
+   [
+    "Ask the pharmacist for the cash price",
+    "Federal laws from 2018 let pharmacists tell you when paying cash costs less than your copay."
+   ],
+   [
+    "Compare mail order and 90-day fills",
+    "Mail order is sometimes cheaper. Check before your next refill."
+   ],
+   [
+    "Check the drugmaker's help program",
+    "Many makers, and some states, help pay for their drugs."
+   ],
+   [
+    "On Medicare, apply for Extra Help",
+    "In 2027: $0 premium and deductible, up to $5.80 a generic and $14.40 a brand."
+   ],
+   [
+    "Know the Part D cap",
+    "Out-of-pocket costs for covered drugs top out at <b>$2,400 in 2027</b>, up from $2,100."
+   ]
+  ],
+  "relief": [
+   "ASK BEFORE YOU SWITCH",
+   "A generic or a cheaper brand is a question for your doctor or pharmacist. On Medicare, a cash or discount-card buy may not count toward the cap unless your plan processes it."
+  ],
+  "src": "Extra Help 2026 limits: income $23,940 single, $32,460 married. Sources: FDA, Generic Drug Facts; Medicare.gov, drug costs and yearly deductible pages; Pub. L. 115-262 and 115-263. Checked Dec. 20, 2026."
+ }
+}
