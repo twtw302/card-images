@@ -58,7 +58,7 @@ This does not tell you what people needed to retire in 1940. Budgets, pensions, 
 To try it on your own life, take your yearly spending with taxes included. Subtract Social Security and any other dependable income. What remains is the number to plan around.
 ''','If you are married, a second benefit reduces the gap by whatever that check actually pays, so run it with both of your numbers. What share of your spending does Social Security cover, or will it?',
 'Two large figures and a bar chart: one average Social Security retirement check would cover 10% of a $67,267 budget using the December 1940 check and 37% using the November 2026 check, in 2026 dollars.',
-r2='The checks are Social Security\'s average for retired workers each December, adjusted by the Consumer Price Index. They are snapshots, not the total anyone received in a calendar year.')
+r2='The checks are Social Security\'s average for retired workers each December, and November for 2026, adjusted by the Consumer Price Index. They are snapshots, not the total anyone received in a calendar year.')
 c('twtw-rer-employer-owes-leave-job','''
 💼 Before your work login stops working, save copies of your pay stubs, benefits information, and retirement statements. Then check how much of your 401(k) match you'd keep if you left today.
 

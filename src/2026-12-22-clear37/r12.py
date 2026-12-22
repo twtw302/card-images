@@ -48,7 +48,7 @@ H('7 Things to Check Before','Your Last Day at Work',s=70)+pay('Do this first','
 j(1,'Final paycheck','Federal law: by the regular payday. Some states are faster. California generally requires it at once if you are fired.'),
 j(2,'Unused vacation','California counts it as wages. Elsewhere, check state law and the written policy.'),
 j(3,'401(k) match','What you put in is yours. The match vests on the plan\'s schedule, so a later last day can matter.'),
-j(4,'Moving the 401(k)','Leaving at 55 or later? Withdrawals from this plan can avoid the 10% extra tax. An IRA does not get that rule. Above $7,000 vested, a plan generally needs your consent to cash you out.'),
+j(4,'Moving the 401(k)','Leaving in or after the year you turn 55? Withdrawals from this plan can avoid the 10% extra tax. An IRA does not get that rule. Above $7,000 vested, a plan generally needs your consent to cash you out.'),
 j(5,'Pension','Vested rights generally survive. Get a benefit statement in writing.'),
 j(6,'Health plan','COBRA usually runs up to 18 months at up to 102% of plan cost, at employers with 20 or more workers. You get at least 60 days to choose. Compare Marketplace plans now.'),
 j(7,'Unemployment','The state decides, not your boss. Reasons to quit that qualify vary by state.'))
@@ -100,7 +100,7 @@ C='1fr 1.42fr 168px'
 def sb(a,b,c): return row(C,[f'<div class="lo" style="font-size:26px;line-height:1.1">{a}</div>',b,f'<div style="font-weight:700;font-size:21px;text-align:center;line-height:1.1;color:{"#3e74b4" if c in("FREE","INCLUDED") else "#293352"}">{c}</div>'],74)
 rj('10-subscriptions-what-replaces','10 Subscriptions You Can Replace With Free or One-Time Options','',
 pill('The bill audit')+H('10 Subscriptions You Can Replace','With Free or One-Time Options',s=55)+fr('Check your bank statement before these renew in 2027.')+gt(row(C,['Instead of','Try','<div style="text-align:center">Cost</div>'],38,'hd'),
-sb('Microsoft 365','LibreOffice. Or Office Home 2024, bought once for one computer','FREE'),
+sb('Microsoft 365','LibreOffice. Works on Windows, Mac, and Linux','FREE'),
 sb('An audiobook plan','Libby, with a card from a participating library','FREE'),
 sb('Paid antivirus','Microsoft Defender, built into Windows 11','INCLUDED'),
 sb('A password manager',"Bitwarden's free plan, unlimited passwords and devices",'FREE'),

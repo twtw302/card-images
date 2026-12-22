@@ -7,8 +7,8 @@
  },
  "rj-rer-kirkland-10-name-brands": {
   "page": "RJ",
-  "due": "2026-12-27T18:41:00-06:00",
-  "ig": "2026-12-27T19:11:00-06:00",
+  "due": "2026-12-29T08:05:00-06:00",
+  "ig": "2026-12-29T08:35:00-06:00",
   "hex": "e9fdd58e7d0d4b78"
  },
  "rj-rer-rent-by-salary-debt": {
@@ -73,8 +73,8 @@
  },
  "rj-rer-100-groceries-every-state-2026": {
   "page": "RJ",
-  "due": "2026-12-27T08:58:00-06:00",
-  "ig": "2026-12-27T09:28:00-06:00",
+  "due": "2026-12-27T18:41:00-06:00",
+  "ig": "2026-12-27T19:11:00-06:00",
   "hex": "e14c50e3d5a5f5b1"
  },
  "rj-rer-why-costco-gas-costs-less": {
@@ -92,14 +92,14 @@
  "rj-rer-7-things-ask-company-chatbot": {
   "page": "RJ",
   "due": "2026-12-27T13:23:00-06:00",
-  "ig": "",
+  "ig": null,
   "hex": "954cec48987df36d"
  },
  "rj-rer-10-subscriptions-what-replaces": {
   "page": "RJ",
   "due": "2026-12-28T08:58:00-06:00",
   "ig": "2026-12-28T09:28:00-06:00",
-  "hex": "aa9faccadb5b6fa7"
+  "hex": "93c49de1417a37e8"
  },
  "rj-rer-5-cancel-tricks-5-moves": {
   "page": "RJ",
@@ -133,8 +133,8 @@
  },
  "rj-rer-richest-person-every-state-2026": {
   "page": "RJ",
-  "due": "2026-12-28T13:23:00-06:00",
-  "ig": "2026-12-28T13:53:00-06:00",
+  "due": "2026-12-30T13:23:00-06:00",
+  "ig": "2026-12-30T13:53:00-06:00",
   "hex": "534b0eec62f92234"
  },
  "twtw-rer-20-percent-down-or-invest": {
@@ -152,14 +152,14 @@
  "twtw-rer-house-bill-physical-jobs-60": {
   "page": "TW",
   "due": "2026-12-27T18:15:00-06:00",
-  "ig": "",
+  "ig": null,
   "hex": "11cf86429fe0c66e"
  },
  "twtw-rer-employer-owes-leave-job": {
   "page": "TW",
   "due": "2026-12-26T20:54:00-06:00",
-  "ig": "",
-  "hex": "12f3d2b564cbfe56"
+  "ig": null,
+  "hex": "8e345afeecd84953"
  },
  "twtw-rer-8-money-surprises-60s-2027": {
   "page": "TW",
@@ -176,7 +176,7 @@
  "twtw-rer-senior-discounts-by-age": {
   "page": "TW",
   "due": "2026-12-24T15:36:00-06:00",
-  "ig": "",
+  "ig": null,
   "hex": "96cd8179121e5b2f"
  },
  "twtw-rer-state-fortunes-by-industry": {
@@ -194,7 +194,7 @@
  "twtw-rer-needed-to-retire-every-decade": {
   "page": "TW",
   "due": "2026-12-25T15:36:00-06:00",
-  "ig": "",
+  "ig": null,
   "hex": "be43dc0cb9c2f422"
  },
  "twtw-rer-why-rich-borrow-buy-homes": {
