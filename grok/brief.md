@@ -224,3 +224,44 @@ R.J. Weiss page:
 - Flight Canceled? Your Refund Is Money Back, Not a Voucher. Turn down the new flight, and DOT sa
 - 8 Things Your Employer Must Pay You For, and How Far Back You Can Collect
 - 7 Things to Do Before Your SSN Leaks. FTC: 1.1 million+ identity theft reports in 2024. Freeze 
+
+## Already scheduled, added December 22, 4 PM (35 refreshes of top 2026 posts)
+
+The Ways To Wealth:
+- 12-24 Senior Discounts That Start at 55, 60, 62 and 65
+- 12-24 The 10 Highest- and 10 Lowest-Paid Majors at Midcareer
+- 12-25 How Much of a $67,267 Budget Would Social Security Cover?
+- 12-26 7 Things to Check Before Your Last Day at Work
+- 12-27 Full Social Security at 60 for Physically Demanding Jobs?
+- 12-28 Should You Put 20% Down on a House or Invest the Difference?
+- 12-29 Average Social Security Checks by Age, and What the 2027 Raise Adds
+- 12-31 7 Simple Mistakes That Trigger an IRS Letter
+- 01-01 How a $1.5 Million Estate Turns Into $307,000 for Each Heir
+- 01-04 Why the Very Rich Borrow to Buy Homes, and When It Works for You
+- 01-06 How the Richest Person in Your State Made It, Sorted by Industry
+- 01-13 8 Money Surprises That Hit in Your 60s, With 2027 Numbers
+
+R.J. Weiss page:
+- 12-27 7 Things to Ask Customer Service Before Paying Full Price
+- 12-27 How Grocery Prices Compare Across All 50 States
+- 12-28 10 Subscriptions You Can Replace With Free or One-Time Options
+- 12-28 42 Car Brands Ranked by What They Cost You to Insure in 2026
+- 12-29 10 Name Brands Behind Costco's Kirkland Products
+- 12-29 How Much Rent You Can Afford at Every Salary, and What a Car Payment Does to It
+- 12-29 7 U.S. Airlines Ranked by Legroom in Standard Economy
+- 12-30 8 Things to Do When You Cannot Afford a Vet Bill
+- 12-30 The Richest Person in Each State and Where Their Money Came From
+- 12-30 11 Airports With Lower Average Fares Than the Big Hub Nearby
+- 12-31 10 Stores With a Senior Discount in 2026, and the Day to Go
+- 12-31 5 Tricks That Keep You From Canceling, and the Move That Beats Each One
+- 01-01 12 U.S. Phone Numbers Worth Saving Before You Need Them
+- 01-01 15 Work-From-Home Companies, and What the BBB Says About Each
+- 01-02 11 Money Apps We Tested, and What Each One Really Paid
+- 01-03 6 Things to Never Say to an Insurance Adjuster
+- 01-04 Mark Cuban's Pharmacy vs. Costco Pharmacy
+- 01-05 12 Ways to Lower a Hospital Bill
+- 01-07 Why Costco Gas Costs Less, and How Many Fill-Ups Pay Your Fee
+- 01-08 12 Restaurant Chains With a Senior Discount in Writing
+- 01-11 A Registered Dietitian's 10 Permanent Costco Staples
+- 01-14 5 Reasons to Book With Costco Travel, and 5 Reasons Not To
+- 01-18 5 Things to Know About Kirkland Clothes Before You Buy
