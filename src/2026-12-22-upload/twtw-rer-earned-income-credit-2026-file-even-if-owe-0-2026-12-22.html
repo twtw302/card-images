@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>The 2026 Earned Income Credit, and Why You File Even if You Owe $0</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:26px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 12px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.framing{font-size:24px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin-bottom:14px}
+.framing b{color:var(--navy)}
+.card{flex-shrink:0;background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:9px;padding-bottom:9px}
+.n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 8px}
+.takeaway{flex-shrink:0;position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:24px;font-weight:500;color:var(--navy);line-height:1.28}
+
+.headline{font-size:56px;margin-bottom:14px}.framing{font-size:25px}.tbl{margin-bottom:16px}
+.tr{display:grid;grid-template-columns:1.25fr 1fr 1.15fr 1.15fr;column-gap:14px;align-items:center;padding:12px 22px;border-top:1px solid var(--hairline)}
+.tr:nth-child(odd){background:#f7f8fb}.tr.h{background:var(--navy);border-top:none;padding:10px 22px}
+.tr.h span{color:var(--cream);font-size:16px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase;line-height:1.2}
+.tr span{text-align:right}.tr span:first-child{text-align:left}
+.tr .k{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--navy)}
+.tr .m{font-family:var(--font-display);font-size:34px;font-weight:700;color:var(--blue-text)}
+.tr .l{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:16px}
+.st{background:#fff;border:1px solid var(--hairline);border-top:3px solid var(--navy);border-radius:12px;padding:10px 16px 12px}
+.st b{display:block;font-family:var(--font-display);font-size:40px;color:var(--navy);line-height:1.05}.st.r b{color:var(--red)}
+.st i{display:block;font-style:normal;font-size:22px;color:var(--ink-soft);line-height:1.22;margin-top:3px}
+.rules{margin-bottom:16px}
+.rule{display:flex;gap:14px;align-items:baseline;padding:9px 22px;border-top:1px solid var(--hairline);font-size:22px;color:var(--ink-soft);line-height:1.25}
+.rule:first-child{border-top:none}.rule b{color:var(--navy)}.rule .n{width:30px;height:30px;font-size:16px;flex-shrink:0;align-self:center}
+.navy{flex-shrink:0;background:var(--navy);border-radius:14px;padding:14px 26px;margin-bottom:6px}
+.navy .tl{font-size:16px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#aab2c8;margin-bottom:3px}
+.navy p{font-size:26px;font-weight:500;color:var(--cream);line-height:1.28}.navy p b{color:#fff}</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">TAXES</span></div>
+<main class="content"><h1 class="headline"><span class="hl">The 2026 Earned Income Credit,</span><span class="hl">and Why You File Even if You Owe $0</span></h1><p class="framing">The credit is <b>refundable</b>: what's left after your tax is paid to you as a refund. <b>The IRS can only pay it if you file a return.</b></p><div class="card tbl"><div class="tr h"><span>Qualifying children</span><span>Most you can get</span><span>Income limit, single or head of household</span><span>Income limit, married filing jointly</span></div><div class="tr"><span class="k">None</span><span class="m">$664</span><span class="l">$19,540</span><span class="l">$26,820</span></div><div class="tr"><span class="k">1 child</span><span class="m">$4,427</span><span class="l">$51,593</span><span class="l">$58,863</span></div><div class="tr"><span class="k">2 children</span><span class="m">$7,316</span><span class="l">$58,629</span><span class="l">$65,899</span></div><div class="tr"><span class="k">3 or more</span><span class="m">$8,231</span><span class="l">$62,974</span><span class="l">$70,244</span></div></div><div class="stats"><div class="st"><b>$2,894</b><i>average credit, 2024 returns</i></div><div class="st r"><b>1 in 6</b><i>eligible workers missed it for 2023 (17.8%)</i></div><div class="st"><b>$12,200</b><i>investment income limit, 2026</i></div></div><div class="card rules"><div class="rule"><span class="n">1</span><span><b>You need earned income:</b> wages or self-employment, not only Social Security or a pension.</span></div><div class="rule"><span class="n">2</span><span><b>No qualifying child?</b> You (or your spouse) must be 25 to 64 at the end of 2026.</span></div><div class="rule"><span class="n">3</span><span><b>A valid Social Security number</b> by the return's due date, and U.S. citizen or resident all year.</span></div></div><div class="navy"><div class="tl">Missed a year?</div><p>You have 3 years to file. <b>A 2023 return with the credit can still be filed until April 15, 2027.</b></p></div><p class="fn">Income limits use AGI or earned income, whichever is larger. Sources: IRS Rev. Proc. 2025-32, sec. 3.06; 26 U.S.C. 32; IRS EITC statistics and participation rates; IRS, How to claim the EITC. Checked Dec. 22, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

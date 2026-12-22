@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Your 2027 SALT Deduction Cap at Every Income, and Who Should Itemize</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:26px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 12px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.framing{font-size:24px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin-bottom:10px}
+.framing b{color:var(--navy)}
+.card{flex-shrink:0;background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:9px;padding-bottom:9px}
+.n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 8px}
+.takeaway{flex-shrink:0;position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:24px;font-weight:500;color:var(--navy);line-height:1.28}
+
+
+.headline{font-size:58px;margin-bottom:8px;line-height:1.02}
+.sec{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:1.3px;text-transform:uppercase;margin:0 0 7px 4px}
+.sec em{font-style:normal;color:var(--slate);font-weight:600;letter-spacing:.6px;text-transform:none;font-size:17px}
+.tbl{margin-bottom:12px}
+.tr{display:flex;align-items:center;padding:7px 22px;border-top:1px solid var(--hairline);font-size:23px;color:var(--ink-soft)}
+.tr:nth-child(even){background:#f7f8fb}
+.tr.th{border-top:none;font-size:16px;color:var(--cream)}
+.tr .a{flex:1}
+.tr .b{width:230px;text-align:right;font-family:var(--font-display);font-weight:700;font-size:28px;color:var(--navy)}
+.tr.th .b{font-family:var(--font-body);font-size:16px;color:var(--cream)}
+.tr .bar{width:300px;height:16px;margin:0 18px;background:var(--ink-wash);border-radius:99px;overflow:hidden}
+.tr .bar span{display:block;height:100%;background:var(--blue);border-radius:99px}
+.tr.th .bar{background:none}
+.tr.lo .b{color:var(--red)} .tr.lo .bar span{background:var(--red)}
+.cols{display:flex;gap:18px;margin-bottom:12px}
+.cols>div{flex:1}
+.mini .tr{padding:7px 18px;font-size:22px}
+.mini .tr .b{width:auto;font-size:24px}
+.mini .tr .c{width:112px;text-align:right;font-family:var(--font-display);font-weight:700;font-size:24px;color:var(--navy)}
+.mini .tr.th{font-size:16px;letter-spacing:.8px;padding:8px 18px}
+.mini .tr.th .c{font-family:var(--font-body);font-size:16px;color:var(--cream)}
+.mini .tr .b small{display:block;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--slate);text-align:right}
+.fn{margin:2px 4px 8px;font-size:16px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">TAXES</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Your 2027 SALT Deduction Cap</span><span class="hl">at Every Income, and Who</span><span class="hl">Should Itemize</span></h1>
+<p class="framing">State income or sales tax plus property tax, <b>deductible only if you itemize.</b> Single and joint returns get the same cap.</p>
+<div class="sec">Your 2027 cap by modified AGI</div>
+<div class="card tbl"><div class="tr th"><span class="a">Modified AGI</span><span class="bar"></span><span class="b">Your SALT cap</span></div>
+<div class="tr"><span class="a">Up to $510,050</span><span class="bar"><span style="width:100%"></span></span><span class="b">$40,804</span></div>
+<div class="tr"><span class="a">$530,000</span><span class="bar"><span style="width:85.3%"></span></span><span class="b">$34,819</span></div>
+<div class="tr"><span class="a">$550,000</span><span class="bar"><span style="width:70.6%"></span></span><span class="b">$28,819</span></div>
+<div class="tr"><span class="a">$575,000</span><span class="bar"><span style="width:52.2%"></span></span><span class="b">$21,319</span></div>
+<div class="tr"><span class="a">$600,000</span><span class="bar"><span style="width:33.9%"></span></span><span class="b">$13,819</span></div>
+<div class="tr lo"><span class="a">$612,730 or more</span><span class="bar"><span style="width:24.5%"></span></span><span class="b">$10,000</span></div></div>
+<div class="cols">
+<div style="flex:0 0 420px"><div class="sec">The cap by year</div>
+<div class="card mini"><div class="tr th"><span class="a">Year</span><span class="c">Cap</span><span class="c" style="width:132px">MAGI line</span></div>
+<div class="tr"><span class="a">2025</span><span class="c">$40,000</span><span class="c" style="width:132px">$500,000</span></div>
+<div class="tr"><span class="a">2026</span><span class="c">$40,400</span><span class="c" style="width:132px">$505,000</span></div>
+<div class="tr"><span class="a">2027</span><span class="c">$40,804</span><span class="c" style="width:132px">$510,050</span></div>
+<div class="tr"><span class="a">2028, 2029</span><span class="c">+1%/yr</span><span class="c" style="width:132px">+1%/yr</span></div>
+<div class="tr lo"><span class="a">2030 on</span><span class="c" style="color:var(--red)">$10,000</span><span class="c" style="width:132px">never</span></div></div></div>
+<div><div class="sec">Your 2027 standard deduction</div>
+<div class="card mini"><div class="tr th"><span class="a">Filing status</span><span class="c">Under 65</span><span class="c">At 65+</span></div>
+<div class="tr"><span class="a">Single</span><span class="c">$16,600</span><span class="c">$18,700</span></div>
+<div class="tr"><span class="a">Head of household</span><span class="c">$24,925</span><span class="c">$27,025</span></div>
+<div class="tr"><span class="a">Joint</span><span class="c">$33,200</span><span class="c">$36,600</span></div>
+<div class="tr" style="font-size:22px;line-height:1.22;padding:7px 18px"><span class="a"><b style="color:var(--navy)">The $6,000 senior deduction</b> (each person 65+) applies whether or not you itemize.</span></div></div></div>
+</div>
+<div class="takeaway"><div class="takeaway-text"><b>$23,000 of state and property tax plus $11,000 of mortgage interest is $34,000.</b> A couple under 65 itemizes; a couple both 65+ does not.</div></div>
+<p class="fn">Married filing separately: half of each cap and income line. Senior deduction shrinks over $75,000 MAGI ($150,000 joint). Sources: 26 U.S.C. 164(b)(6) and (7), 63, 151(d)(5)(C); IRS Rev. Proc. 2026-35. Checked Dec. 22, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

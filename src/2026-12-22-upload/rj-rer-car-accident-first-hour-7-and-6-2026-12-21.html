@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>First Hour After a Car Accident</title>
+<style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 40px 0 40px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:10px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:10px 16px 6px;}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:2px;}
+.ch b{font-family:var(--font-display);font-size:30px;color:var(--navy);}
+.ch span{font-size:14px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;}
+.card.new .ch{border-color:var(--red);}
+.card.new .ch b{color:var(--red);}
+.card.used .ch{border-color:var(--blue);}
+.card.used .ch b{color:var(--blue);}
+.r{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--hairline);}
+.r:first-of-type{border-top:none;}
+.r .n{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--slate);width:24px;flex-shrink:0;text-align:right;line-height:1.25;}
+.r .t{font-size:22px;color:var(--ink-soft);line-height:1.18;}
+.r .t b{display:block;}
+.r .t b{color:var(--navy);font-weight:700;}
+.test{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:9px 18px;margin-bottom:6px;}
+.test .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.test .x{font-size:22px;color:var(--navy);line-height:1.28;}
+.src{font-size:14px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:2px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+.headline{font-size:58px!important;}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:12px;}
+.col{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:12px 16px 8px;}
+.col h2{font-size:16px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding-bottom:7px;border-bottom:3px solid var(--blue);color:var(--blue);margin-bottom:2px;}
+.col.no h2{border-color:var(--red);color:var(--red);}
+.it{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--hairline);}
+.it:first-of-type{border-top:none;}
+.it .n{font-family:var(--font-display);font-size:24px;font-weight:700;color:var(--blue);width:22px;flex-shrink:0;line-height:1.1;}
+.no .it .n{color:var(--red);}
+.it .t{font-size:22px;color:var(--ink-soft);line-height:1.2;}
+.it .t b{color:var(--navy);}
+.col.no{display:flex;flex-direction:column;}
+.home{margin-top:auto;background:var(--bluet);border-radius:12px;padding:10px 14px;}
+.home .hl2{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--blue);text-transform:uppercase;}
+.home .t{font-size:22px;color:var(--navy);line-height:1.22;}
+.rel{background:var(--warm);border-left:5px solid var(--blue);border-radius:12px;padding:10px 20px;margin-bottom:8px;}
+.rel .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--blue);}
+.rel .x{font-size:26px;color:var(--navy);line-height:1.26;}
+</style></head><body><div class="container">
+<div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content">
+<span class="pill">First steps &middot; Car accident</span>
+<h1 class="headline"><span class="hl">7 Steps for Your First Hour</span><span class="hl">After a Car Accident,</span><span class="hl">and 6 Things to Avoid</span></h1>
+<p class="framing">From the Texas, California, and Illinois insurance departments' own consumer guides.</p>
+<div class="cols">
+<div class="col"><h2>Do in the first hour</h2><div class="it"><span class="n">1</span><span class="t"><b>Get safe.</b> Move out of the road only if it is safe.</span></div><div class="it"><span class="n">2</span><span class="t"><b>Call the police,</b> and paramedics if anyone is hurt. Get the officer's name and badge number.</span></div><div class="it"><span class="n">3</span><span class="t"><b>Photograph</b> the other driver's insurance card and license. Give them yours.</span></div><div class="it"><span class="n">4</span><span class="t"><b>Photograph the scene:</b> the cars, plates, damage, street signs, and road.</span></div><div class="it"><span class="n">5</span><span class="t"><b>Get witnesses'</b> names and phone numbers.</span></div><div class="it"><span class="n">6</span><span class="t"><b>Write down</b> the time, place, weather, and what happened.</span></div><div class="it"><span class="n">7</span><span class="t"><b>Call your insurer</b> to report it, and note your adjuster's name.</span></div></div>
+<div class="col no"><h2>Don't say or sign</h2><div class="it"><span class="n">1</span><span class="t"><b>Don't admit fault.</b> Be courteous and stick to facts.</span></div><div class="it"><span class="n">2</span><span class="t"><b>Don't argue</b> with the other drivers or passengers.</span></div><div class="it"><span class="n">3</span><span class="t"><b>Don't tell the story</b> at the scene. Save it for the police and your insurer.</span></div><div class="it"><span class="n">4</span><span class="t"><b>Don't sign</b> a statement about fault, or promise to pay for their damage.</span></div><div class="it"><span class="n">5</span><span class="t"><b>Don't sign anything</b> if the other driver offers to pay your deductible.</span></div><div class="it"><span class="n">6</span><span class="t"><b>Don't sign their insurer's release</b> until your doctor weighs in on future care.</span></div><div class="home"><div class="hl2">When you get home</div><div class="t">Tell your insurer if you were hurt, and keep every medical record and bill.</div></div></div>
+</div>
+<div class="rel"><div class="l">IF THE OTHER DRIVER'S INSURER WON'T PAY</div><div class="x">Ask for the reason in writing. If you carry collision coverage, it can pay, and your insurer tries to get your deductible back.</div></div>
+<p class="src">Texas Department of Insurance auto guide and claim tips; California Department of Insurance accident guide; Illinois Department of Insurance. Read Dec. 21, 2026. Rules vary by state and policy.</p>
+</main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
