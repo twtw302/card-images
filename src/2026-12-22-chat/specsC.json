@@ -1,0 +1,837 @@
+{
+ "TW-20261222-RER-PARENTFIN": {
+  "page": "MX",
+  "topic": "FAMILY",
+  "title": "Taking Over a Parent's Finances, and Who Is Allowed to Do What",
+  "hl": [
+   "Taking Over a Parent's",
+   "Finances, and Who Is",
+   "Allowed to Do What"
+  ],
+  "hs": 66,
+  "grid": "300px repeat(4,1fr)",
+  "rp": 14,
+  "ns": 22,
+  "ls": 23,
+  "framing": "Four roles that sound alike. <b>None of them substitutes for the others.</b>",
+  "cols": [
+   "Signer on her account",
+   "Joint owner",
+   "Power of attorney",
+   "Social Security payee"
+  ],
+  "rows": [
+   [
+    "Pay her bills<small>Payee: from her benefits only</small>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot h\"></span>"
+   ],
+   [
+    "The money stays hers<small>A joint owner co-owns it</small>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot\" style=\"border-color:var(--red)\"></span>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot f\"></span>"
+   ],
+   [
+    "It goes to you when she dies<small>An agent's power ends then</small>",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot r\"></span>",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot\"></span>"
+   ],
+   [
+    "Manage her Social Security<small>Only Social Security can appoint you</small>",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot f\"></span>"
+   ],
+   [
+    "Handle property beyond one account",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot\"></span>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot\"></span>"
+   ],
+   [
+    "She has to sign while she still can",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot f\"></span>",
+    "<span class=\"dot\"></span>"
+   ]
+  ],
+  "fn": "Dark: yes. Open: no. Half: partly. Red: joint owners share the money. Sources: CFPB, Managing Someone Else's Money; Social Security, representative payee FAQ. State rules and account terms vary.",
+  "tl": "IF NOTHING WAS SIGNED IN TIME",
+  "tt": "A court can name a guardian or conservator. Social Security can still appoint a payee for her benefits.",
+  "xcss": ".g>div{align-items:flex-start}.g>div:not(.lb):not(:nth-child(5n+1)){align-items:center;text-align:center}.g>.hd{font-size:18px;align-items:center;text-align:center}.g>.lb small{display:block;font-weight:500;font-size:17px;color:var(--ink-soft);margin-top:2px}.dot{display:inline-block;width:32px;height:32px;border-radius:50%;border:3px solid #8a93a8;vertical-align:middle}.dot.f{background:var(--navy);border-color:var(--navy)}.dot.r{background:var(--red);border-color:var(--red)}.dot.h{border-color:var(--navy);background:linear-gradient(90deg,var(--navy) 50%,transparent 50%)}"
+ },
+ "TW-20261222-RER-AFFAIRS": {
+  "page": "TW",
+  "topic": "ESTATE",
+  "title": "The Get-Your-Affairs-in-Order Checklist, and When Each Paper Works",
+  "hl": [
+   "The Get-Your-Affairs-in-Order",
+   "Checklist, and When",
+   "Each Paper Works"
+  ],
+  "hs": 62,
+  "rw": 160,
+  "vs": 27,
+  "rp": 12,
+  "ns": 21,
+  "framing": "Three of these work <b>only while you're alive.</b> A will does nothing until you're gone.",
+  "h1": "The paper, and how to get it done",
+  "h2": "It works",
+  "rows": [
+   [
+    "Financial power of attorney",
+    "Names someone to handle money. Many states publish a form.",
+    "While alive",
+    "yes"
+   ],
+   [
+    "Health care power of attorney",
+    "Names someone to speak for you if you can't. Ask your doctor's office.",
+    "While alive",
+    "yes"
+   ],
+   [
+    "Living will",
+    "Records the care you do or don't want. Some states combine it with the one above.",
+    "While alive",
+    "yes"
+   ],
+   [
+    "Beneficiary forms",
+    "One for each IRA, 401(k), and life policy. Log in and check the names.",
+    "After death",
+    ""
+   ],
+   [
+    "Will",
+    "Covers what has no beneficiary. Names an executor and a guardian for children.",
+    "After death",
+    ""
+   ],
+   [
+    "Letter of instruction",
+    "Not a legal document. Lists accounts, contacts, and where things are.",
+    "Both",
+    ""
+   ],
+   [
+    "Funeral wishes",
+    "Write them down and tell someone. Legal weight varies by state.",
+    "After death",
+    ""
+   ]
+  ],
+  "fn": "Sources: CFPB; National Institute on Aging; IRS. Signing and witness rules vary by state.",
+  "tl": "START WITH THE FIRST THREE",
+  "tt": "They only work if you sign them while you're able to. The rest can follow.",
+  "xcss": ".item{font-size:25px}"
+ },
+ "TW-20261222-RER-30SEC": {
+  "page": "MX",
+  "topic": "RETIREMENT",
+  "title": "The 30-Second Math That Shows If You Can Afford to Retire",
+  "hl": [
+   "The 30-Second Math That",
+   "Shows If You Can",
+   "Afford to Retire"
+  ],
+  "hs": 70,
+  "grid": "1fr 175px 175px 150px",
+  "rp": 21,
+  "ns": 25,
+  "ls": 27,
+  "bs": 37,
+  "framing": "Add up the monthly income you expect. Divide by what your life costs. <b>1.0 or higher means it's covered on paper.</b>",
+  "cols": [
+   "You have",
+   "You need",
+   "Ratio"
+  ],
+  "rows": [
+   [
+    "Couple, $900,000 saved<small>$4,200 Social Security + $3,000</small>",
+    "<span class=\"big \">$7,200</span>",
+    "<span class=\"big \">$6,500</span>",
+    "<span class=\"big yes\">1.11</span>"
+   ],
+   [
+    "Couple, pension, $250,000 saved<small>$3,600 Social Security + $2,000 pension + $833</small>",
+    "<span class=\"big \">$6,433</span>",
+    "<span class=\"big \">$6,000</span>",
+    "<span class=\"big yes\">1.07</span>"
+   ],
+   [
+    "Couple, $500,000, house paid off<small>$3,355 Social Security + $1,667</small>",
+    "<span class=\"big \">$5,022</span>",
+    "<span class=\"big \">$4,600</span>",
+    "<span class=\"big yes\">1.09</span>"
+   ],
+   [
+    "Single, $400,000 saved<small>$2,300 Social Security + $1,333</small>",
+    "<span class=\"big \">$3,633</span>",
+    "<span class=\"big \">$4,500</span>",
+    "<span class=\"big no\">0.81</span>"
+   ],
+   [
+    "Single, $600,000, claims at 70<small>$2,850 Social Security + $2,000</small>",
+    "<span class=\"big \">$4,850</span>",
+    "<span class=\"big \">$4,500</span>",
+    "<span class=\"big yes\">1.08</span>"
+   ]
+  ],
+  "fn": "Hypothetical households, monthly, before tax. Savings income uses 4% of the balance a year, a starting point and not a guarantee. The ratio is adapted from advisor Wes Moss.",
+  "tl": "UNDER 1.0?",
+  "tt": "Delay Social Security, work a little longer, or trim the monthly need. Put taxes and Medicare premiums in the need column.",
+  "xcss": ".g>.lb small{display:block;font-weight:500;font-size:18px;color:var(--ink-soft);margin-top:2px}.g>div:not(.lb){align-items:flex-end}"
+ },
+ "TW-20261222-RER-SOLOFARE": {
+  "page": "MX",
+  "topic": "TRAVEL",
+  "title": "Flying Alone Costs More on 1 in 3 American Airlines Flights",
+  "hl": [
+   "Flying Alone Costs More on",
+   "1 in 3 American Airlines Flights"
+  ],
+  "hs": 60,
+  "grid": "230px 1fr 1fr",
+  "rp": 31,
+  "ns": 26,
+  "ls": 30,
+  "bs": 44,
+  "framing": "A travel site priced 5,000 nonstop one-way U.S. flights, 1,000 per airline. <b>Two airlines sometimes quoted one traveler more than each person in a pair.</b>",
+  "cols": [
+   "Flights where one traveler paid more",
+   "Average extra per ticket"
+  ],
+  "rows": [
+   [
+    "American",
+    "<span class=\"big no\">33.5%</span>",
+    "<span class=\"big no\">$90+</span>"
+   ],
+   [
+    "United",
+    "<span class=\"big no\">10.6%</span>",
+    "<span class=\"big no\">$64</span>"
+   ],
+   [
+    "Delta",
+    "<span class=\"big yes\">0%</span>",
+    "None found"
+   ],
+   [
+    "Alaska",
+    "<span class=\"big yes\">0%</span>",
+    "None found"
+   ],
+   [
+    "Southwest",
+    "<span class=\"big yes\">0%</span>",
+    "None found"
+   ]
+  ],
+  "fn": "Source: Thrifty Traveler, published Oct. 30, 2026. Randomly chosen routes over the next 11 months. Still the newest count as of Dec. 22, 2026. Fares change daily.",
+  "tl": "BEFORE YOU BOOK ALONE",
+  "tt": "Search the same flight for two people. If the price per person drops, compare another airline, another date, or book together with whoever is going. On one Miami to Charlotte flight, one seat was $496 and two were $155 each."
+ },
+ "TW-20261222-RER-ROTHWH": {
+  "page": "MX",
+  "topic": "TAXES",
+  "title": "Convert $100,000 to a Roth With Tax Withheld, and Only $76,000 Arrives",
+  "hl": [
+   "Convert $100,000 to a Roth",
+   "With Tax Withheld, and",
+   "Only $76,000 Arrives"
+  ],
+  "hs": 66,
+  "grid": "230px 1fr 1fr 1fr",
+  "rp": 42,
+  "ns": 26,
+  "ls": 28,
+  "bs": 40,
+  "framing": "The income tax is the same in every row. <b>What changes is how much makes it into the Roth.</b>",
+  "cols": [
+   "Sent to the IRS",
+   "Reaches the Roth",
+   "Extra 10% tax if under 59\u00bd"
+  ],
+  "rows": [
+   [
+    "0% withheld",
+    "<span class=\"big \">$0</span>",
+    "<span class=\"big yes\">$100,000</span>",
+    "<span class=\"big \">$0</span>"
+   ],
+   [
+    "10% withheld<small>The default</small>",
+    "<span class=\"big no\">$10,000</span>",
+    "<span class=\"big yes\">$90,000</span>",
+    "<span class=\"big no\">$1,000</span>"
+   ],
+   [
+    "22% withheld",
+    "<span class=\"big no\">$22,000</span>",
+    "<span class=\"big yes\">$78,000</span>",
+    "<span class=\"big no\">$2,200</span>"
+   ],
+   [
+    "24% withheld",
+    "<span class=\"big no\">$24,000</span>",
+    "<span class=\"big yes\">$76,000</span>",
+    "<span class=\"big no\">$2,400</span>"
+   ]
+  ],
+  "fn": "Sources: 2027 IRS Form W-4R; IRC 408A(d)(3) and 72(t). Example: a $100,000 traditional IRA conversion with no after-tax money in the IRA.",
+  "tl": "BEFORE YOU CONVERT, AND IF YOU ALREADY DID",
+  "tt": "Enter 0% on Form W-4R and pay the tax from savings. Already withheld? You generally have 60 days to add the same amount to the Roth from other money.",
+  "xcss": ".g>.lb small{display:block;font-weight:500;font-size:18px;color:var(--ink-soft)}"
+ },
+ "TW-20261222-RER-PLANAGE": {
+  "page": "MX",
+  "topic": "RETIREMENT",
+  "title": "What Age Should You Plan Your Finances To?",
+  "hl": [
+   "What Age Should You Plan",
+   "Your Finances To?"
+  ],
+  "hs": 72,
+  "grid": "180px 1fr 1fr 1.25fr",
+  "rp": 44,
+  "ns": 26,
+  "ls": 44,
+  "bs": 60,
+  "framing": "Average life expectancy at 65 is about 83 for men and 86 for women. <b>Out of 100 people who reach 65, this many are still alive at each age.</b>",
+  "cols": [
+   "Men",
+   "Women",
+   "Couple, at least one spouse"
+  ],
+  "rows": [
+   [
+    "85",
+    "<span class=\"big \">45</span>",
+    "<span class=\"big \">57</span>",
+    "<span class=\"big yes\">76</span>"
+   ],
+   [
+    "90",
+    "<span class=\"big \">24</span>",
+    "<span class=\"big \">35</span>",
+    "<span class=\"big yes\">51</span>"
+   ],
+   [
+    "95",
+    "<span class=\"big \">8</span>",
+    "<span class=\"big \">14</span>",
+    "<span class=\"big yes\">21</span>"
+   ],
+   [
+    "100",
+    "<span class=\"big \">1</span>",
+    "<span class=\"big \">3</span>",
+    "<span class=\"big yes\">4</span>"
+   ]
+  ],
+  "fn": "Source: Social Security 2023 period life table (2026 Trustees Report). Couple: a man and a woman, both 65, treated as independent. Healthier and higher-income people tend to live longer.",
+  "tl": "A WAY TO PICK",
+  "tt": "Plan to 85 and 3 in 4 couples outlive the plan. Plan to 95 and about 1 in 5 do. Many couples plan to 95, then check that the plan still works at 100."
+ },
+ "TW-20261222-RER-VEHICLE": {
+  "page": "TW",
+  "topic": "ESTATE",
+  "title": "4 Ways to Pass a Vehicle Without Probate, and the Catch in Each",
+  "hl": [
+   "4 Ways to Pass a Vehicle",
+   "Without Probate, and",
+   "the Catch in Each"
+  ],
+  "hs": 66,
+  "rw": 180,
+  "vs": 29,
+  "rp": 29,
+  "ns": 26,
+  "framing": "The answer is usually on the title. <b>Look at yours before anyone needs it.</b>",
+  "h1": "The way, and the catch",
+  "h2": "Set up",
+  "rows": [
+   [
+    "Name a beneficiary on the title",
+    "A transfer on death (TOD) title. You keep full control while alive. <b>Catch:</b> many states don't offer it.",
+    "Now",
+    "yes"
+   ],
+   [
+    "Own it jointly with survivorship",
+    "The other owner keeps it. <b>Catch:</b> they own part of it today, and the title has to use your state's wording.",
+    "Now",
+    "yes"
+   ],
+   [
+    "Put it in a living trust",
+    "Works if the title is in the trust's name. <b>Catch:</b> extra steps with your insurer and lender.",
+    "Now",
+    "yes"
+   ],
+   [
+    "Use a small estate affidavit",
+    "Heirs sign a sworn form after a death. <b>Catch:</b> value limits and waiting periods vary by state.",
+    "After a death",
+    "no"
+   ]
+  ],
+  "fn": "Sources: state motor vehicle agencies and small estate laws. Rules and forms vary by state. Checked Dec. 22, 2026.",
+  "tl": "THE LOAN COMES WITH IT",
+  "tt": "None of these erases a car loan. Whoever gets the car gets it with the lien still attached.",
+  "xcss": ".item{font-size:28px}"
+ },
+ "RJ-20261222-RER-IRSCARD": {
+  "page": "MXR",
+  "pill": "Taxes",
+  "title": "Paying the IRS With a Card in 2027, and What the Fee Costs You",
+  "hl": [
+   "Paying the IRS With a Card",
+   "in 2027, and What the Fee",
+   "Costs You"
+  ],
+  "hs": 60,
+  "grid": "1.25fr 1fr 1fr 1fr",
+  "rp": 42,
+  "ns": 26,
+  "ls": 26,
+  "bs": 37,
+  "framing": "A new rule lets the IRS take cards directly. <b>It also requires the IRS to pass the card fee to you.</b>",
+  "cols": [
+   "$1,000 bill",
+   "$5,000 bill",
+   "$10,000 bill"
+  ],
+  "rows": [
+   [
+    "Credit card fee<small>1.75% to 1.85%</small>",
+    "<span class=\"big no\">$18 to $19</span>",
+    "<span class=\"big no\">$88 to $93</span>",
+    "<span class=\"big no\">$175 to $185</span>"
+   ],
+   [
+    "What 2% back returns",
+    "<span class=\"big \">$20</span>",
+    "<span class=\"big \">$100</span>",
+    "<span class=\"big \">$200</span>"
+   ],
+   [
+    "Debit card fee<small>Flat, per payment</small>",
+    "<span class=\"big \">$2.10 to $2.15</span>",
+    "<span class=\"big \">$2.10 to $2.15</span>",
+    "<span class=\"big \">$2.10 to $2.15</span>"
+   ],
+   [
+    "Bank account<small>IRS Direct Pay</small>",
+    "<span class=\"big yes\">$0</span>",
+    "<span class=\"big yes\">$0</span>",
+    "<span class=\"big yes\">$0</span>"
+   ]
+  ],
+  "fn": "Sources: IRS, Pay Your Taxes by Debit or Credit Card (fees last reviewed Oct. 22, 2026); Treasury Decision 10060; IRS interest rates for January to March 2027. Card limits: 2 payments a year on a Form 1040 balance due. Checked Dec. 22, 2026.",
+  "tl": "IF YOU CAN'T PAY IT OFF",
+  "tt": "Skip the card and ask the IRS for a payment plan. It charges 8% a year from January to March 2027, plus a monthly penalty. Most credit cards charge far more.",
+  "xcss": ".g>.lb small{display:block;font-weight:500;font-size:18px;color:var(--ink-soft)}.big{font-size:29px}"
+ },
+ "RJ-20261222-RER-SMALLFEES": {
+  "page": "MXR",
+  "pill": "The bill audit",
+  "title": "8 \"Too Small to Matter\" Fees, and What Each Costs You a Year",
+  "hl": [
+   "8 \"Too Small to Matter\" Fees,",
+   "and What Each Costs You a Year"
+  ],
+  "hs": 54,
+  "grid": "250px 175px 200px 1fr",
+  "rp": 11,
+  "ns": 22.5,
+  "ls": 23,
+  "bs": 28,
+  "framing": "Each one is easy to ignore on a single statement. <b>Look at the third column.</b>",
+  "cols": [
+   "The fee",
+   "A year",
+   "How to stop it"
+  ],
+  "rows": [
+   [
+    "Modem rental",
+    "<span class=\"big \">Up to $15/mo</span>",
+    "<span class=\"big no\">$180</span>",
+    "Buy one from your provider's approved list"
+   ],
+   [
+    "Checking, with interest",
+    "<span class=\"big \">$15.65/mo</span>",
+    "<span class=\"big no\">$188</span>",
+    "Set up direct deposit, or switch banks"
+   ],
+   [
+    "Phone insurance",
+    "<span class=\"big \">$5 to $19/mo</span>",
+    "<span class=\"big no\">$60 to $228</span>",
+    "See if the card that pays your bill covers it"
+   ],
+   [
+    "Out-of-network ATM",
+    "<span class=\"big \">$4.86 each</span>",
+    "<span class=\"big no\">$117</span>",
+    "Get cash back at a store. Figure is 2 a month"
+   ],
+   [
+    "Overdraft",
+    "<span class=\"big \">$26.77 each</span>",
+    "<span class=\"big no\">$54</span>",
+    "Opt out for debit purchases. Figure is 2 a year"
+   ],
+   [
+    "Paper statements",
+    "<span class=\"big \">$1.99/mo</span>",
+    "<span class=\"big no\">$24</span>",
+    "Go paperless on store cards that charge it"
+   ],
+   [
+    "Roadside on your car policy",
+    "<span class=\"big \">$1 to $3/mo</span>",
+    "<span class=\"big no\">$12 to $36</span>",
+    "Drop it only if AAA or a card covers the same thing"
+   ],
+   [
+    "Foreign purchase fee",
+    "<span class=\"big \">1% to 3%</span>",
+    "<span class=\"big no\">$10 to $30</span>",
+    "Use a card without one. Figure is $1,000 spent"
+   ]
+  ],
+  "fn": "Averages for checking, ATM, and overdraft fees: Bankrate 2025 Checking Account and ATM Fee Study, the newest available. Other prices are typical and vary by company.",
+  "tl": "START HERE",
+  "tt": "The modem. A compatible one often costs about $100, so it can pay for itself in about 7 months."
+ },
+ "RJ-20261222-RER-FLIGHTSAVE": {
+  "page": "MXR",
+  "pill": "Travel",
+  "title": "What Makes a Flight Cheaper, Ranked by How Much It Saves",
+  "hl": [
+   "What Makes a Flight Cheaper,",
+   "Ranked by How Much It Saves"
+  ],
+  "hs": 60,
+  "grid": "330px 1fr 190px",
+  "rp": 14,
+  "ns": 24,
+  "ls": 24,
+  "bs": 35,
+  "framing": "From a year of Expedia bookings. <b>When you fly matters far more than the day you click buy.</b>",
+  "cols": [
+   "Cheapest vs. priciest",
+   "Saves"
+  ],
+  "rows": [
+   [
+    "The month you fly, all trips",
+    "August vs. December",
+    "<span class=\"big yes\">29%</span>"
+   ],
+   [
+    "The month you fly, U.S. trips",
+    "January vs. December",
+    "<span class=\"big yes\">19%</span>"
+   ],
+   [
+    "The month you book",
+    "July vs. December",
+    "<span class=\"big yes\">18%</span>"
+   ],
+   [
+    "The day you fly, U.S. trips",
+    "Tuesday vs. Sunday",
+    "<span class=\"big yes\">14%</span>"
+   ],
+   [
+    "The day you fly, all trips",
+    "Friday vs. Sunday",
+    "<span class=\"big yes\">8%</span>"
+   ],
+   [
+    "The day you book",
+    "Friday vs. Sunday",
+    "<span class=\"big yes\">3%</span>"
+   ],
+   [
+    "How far ahead, abroad",
+    "8 to 15 days out vs. 6 months or more",
+    "<span class=\"big yes\">$225</span>"
+   ],
+   [
+    "How far ahead, U.S. trips",
+    "15 to 30 days out vs. 6 months or more",
+    "<span class=\"big yes\">$130</span>"
+   ]
+  ],
+  "fn": "Source: Expedia 2026 Air Hacks Report, bookings from December 2024 to November 2025. The newest report as of Dec. 22, 2026. Averages. Your route can differ.",
+  "tl": "IF YOUR DATES ARE FIXED",
+  "tt": "The booking window is what you have left. Start watching about two months out and set a fare alert."
+ },
+ "RJ-20261222-RER-USABRANDS": {
+  "page": "BR",
+  "title": "50 Well-Known Brands Still Made in the USA",
+  "hl": [
+   "50 Well-Known Brands",
+   "Still Made in the USA"
+  ],
+  "hs": 60,
+  "framing": "Each one makes its main products in American factories. <b>Some also sell imported items, so check the label.</b>",
+  "L": [
+   [
+    "Kitchen and home",
+    [
+     "AeroPress",
+     "All-Clad",
+     "Cutco",
+     "Fiesta",
+     "Lodge Cast Iron",
+     "Nordic Ware",
+     "Pella Windows",
+     "Rada Cutlery",
+     "Speed Queen",
+     "Sterilite",
+     "USA Pan",
+     "Liberty Tabletop"
+    ]
+   ],
+   [
+    "Tools and everyday carry",
+    [
+     "Channellock",
+     "Estwing",
+     "Fisher Space Pen",
+     "Leatherman",
+     "Maglite",
+     "Pelican",
+     "Starrett",
+     "Vaughan",
+     "Zippo"
+    ]
+   ],
+   [
+    "Footwear",
+    [
+     "Okabashi",
+     "Rancourt &amp; Co.",
+     "Russell Moccasin",
+     "Wesco Boots"
+    ]
+   ],
+   [
+    "Personal care",
+    [
+     "Dr. Bronner's",
+     "Tom's of Maine",
+     "Merle Norman"
+    ]
+   ]
+  ],
+  "R": [
+   [
+    "Clothing and socks",
+    [
+     "American Giant",
+     "Darn Tough",
+     "Dearborn Denim",
+     "Farm to Feet",
+     "Fox River",
+     "Round House",
+     "Texas Jeans",
+     "Thorlo",
+     "Vermont Flannel"
+    ]
+   ],
+   [
+    "Furniture and big purchases",
+    [
+     "Airstream",
+     "Brooklyn Bedding",
+     "Original Mattress",
+     "Stickley",
+     "Winnebago"
+    ]
+   ],
+   [
+    "Sports and recreation",
+    [
+     "Old Town Canoe",
+     "Louisville Slugger",
+     "Nalgene",
+     "Nokona Gloves"
+    ]
+   ],
+   [
+    "Toys and games",
+    [
+     "Stern Pinball",
+     "Wiffle Ball",
+     "White Mountain",
+     "Wikki Stix"
+    ]
+   ]
+  ],
+  "tl": "BEFORE YOU BUY",
+  "tt": "Read the label. \"Made in USA\" has a legal meaning. \"Designed in\" and \"Assembled in\" mean something else.",
+  "fn": "Based on brand statements and news reports about where each one manufactures. Reviewed Dec. 22, 2026.",
+  "xcss": ".pill{display:none}.fr{font-size:22px;text-align:center;color:var(--ink-soft);font-weight:500;line-height:1.3;margin-bottom:10px}.fr b{color:var(--navy)}.bc{justify-content:space-between}.bg{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bc{display:flex;flex-direction:column;gap:9px}.bx{background:#fff;border:1px solid var(--hairline);border-radius:14px;padding:9px 16px;box-shadow:var(--shadow-card)}.bh{font-size:17px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--red);display:flex;justify-content:space-between;border-bottom:1px solid var(--hairline);padding-bottom:6px;margin-bottom:6px}.bl{display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;font-size:21px;font-weight:600;color:var(--navy)}"
+ },
+ "RJ-20261222-RER-PARKCASH": {
+  "page": "MXR",
+  "pill": "",
+  "title": "7 Places to Park Cash, and How Each One Is Taxed",
+  "hl": [
+   "7 Places to Park Cash,",
+   "and How Each One Is Taxed"
+  ],
+  "hs": 60,
+  "grid": "330px 170px 150px 150px 1fr",
+  "rp": 13,
+  "ns": 21,
+  "ls": 23,
+  "bs": 30,
+  "framing": "The average savings account pays 0.43%. <b>Start with how soon you need the money.</b>",
+  "cols": [
+   "Recent rate",
+   "Federal tax?",
+   "State tax?",
+   "Get it back"
+  ],
+  "rows": [
+   [
+    "High-yield savings<small>FDIC insured to $250,000</small>",
+    "<span class=\"big \">4% to 4.6%</span>",
+    "<span class=\"yy\">Yes</span>",
+    "<span class=\"yy\">Yes</span>",
+    "Any day"
+   ],
+   [
+    "Money market fund<small>At a brokerage. Not FDIC insured</small>",
+    "<span class=\"big \">3.7% to 4%</span>",
+    "<span class=\"yy\">Yes</span>",
+    "Partly",
+    "Any day"
+   ],
+   [
+    "Treasury bill fund<small>Holds bills of 3 months or less</small>",
+    "<span class=\"big \">About 4%</span>",
+    "<span class=\"yy\">Yes</span>",
+    "Mostly no",
+    "Any trading day"
+   ],
+   [
+    "Treasury bills<small>4 weeks to 1 year</small>",
+    "<span class=\"big \">4.2% to 4.75%</span>",
+    "<span class=\"yy\">Yes</span>",
+    "<span class=\"nn\">No</span>",
+    "At the end of the term"
+   ],
+   [
+    "Series I bonds<small>$10,000 a year limit</small>",
+    "<span class=\"big \">5.51%</span>",
+    "Later",
+    "<span class=\"nn\">No</span>",
+    "After 1 year"
+   ],
+   [
+    "Municipal money market fund<small>Best in high brackets</small>",
+    "<span class=\"big \">About 2.9%</span>",
+    "<span class=\"nn\">No</span>",
+    "Often",
+    "Any day"
+   ],
+   [
+    "Cash in an HSA<small>With an eligible health plan</small>",
+    "<span class=\"big \">Often low</span>",
+    "No, for medical",
+    "No, in most states",
+    "For medical bills"
+   ]
+  ],
+  "fn": "Rates as of Dec. 21, 2026, and they change. Sources: FDIC; U.S. Treasury; TreasuryDirect; Crane Data (money fund averages). I bonds: 5.51% is for the first 6 months on bonds bought through April 2027. Cash out before 5 years and you lose 3 months of interest.",
+  "tl": "WHAT IT'S WORTH",
+  "tt": "$10,000 earns about $43 a year at the average rate and $420 at 4.2%. In an IRA or 401(k), ignore the tax columns.",
+  "xcss": ".g>.lb small{display:block;font-weight:500;font-size:17px;color:var(--ink-soft)}.yy{color:var(--red);font-weight:700}.nn{color:var(--blue-text);font-weight:700}"
+ },
+ "RJ-20261222-RER-UNDERINS": {
+  "page": "MXR",
+  "pill": "Everyday money",
+  "title": "8 Home Insurance Rules of Thumb That Show If You're Underinsured",
+  "hl": [
+   "8 Home Insurance Rules of Thumb",
+   "That Show If You're Underinsured"
+  ],
+  "hs": 52,
+  "grid": "240px 230px 1fr",
+  "rp": 13,
+  "ns": 21,
+  "ls": 23,
+  "bs": 30,
+  "framing": "Find each number on your <b>declarations page,</b> the summary at the front of the policy.",
+  "cols": [
+   "Rule of thumb",
+   "If yours is lower"
+  ],
+  "rows": [
+   [
+    "The house",
+    "<span class=\"big \">100% of rebuild cost</span>",
+    "You cover the gap after a total loss"
+   ],
+   [
+    "The 80% line",
+    "<span class=\"big no\">80% of rebuild cost</span>",
+    "Partial claims can shrink too. Insured at 60%, a $25,000 fire pays $18,750 before the deductible"
+   ],
+   [
+    "Garage, shed, fence",
+    "<span class=\"big \">10% of house limit</span>",
+    "Raise it for a workshop or a second building"
+   ],
+   [
+    "Belongings",
+    "<span class=\"big \">50% to 70%</span>",
+    "Of the house limit. Make sure it says replacement cost"
+   ],
+   [
+    "Living elsewhere",
+    "<span class=\"big \">About 20%</span>",
+    "Price a rental near you for a year"
+   ],
+   [
+    "Liability",
+    "<span class=\"big \">$100,000 is common</span>",
+    "Aim for enough to cover what you own, or add an umbrella"
+   ],
+   [
+    "Flood and earthquake",
+    "<span class=\"big \">$0 in most policies</span>",
+    "Buy them separately. Flood usually has a 30-day wait"
+   ],
+   [
+    "Your last review",
+    "<span class=\"big \">Within a year</span>",
+    "Recheck after any remodel"
+   ]
+  ],
+  "fn": "Sources: Washington Insurance Commissioner; Minnesota Commerce Department; Maine Bureau of Insurance; FEMA; NAIC. Percentages are typical and vary by insurer and policy.",
+  "tl": "ONE CALL COVERS MOST OF THIS",
+  "tt": "Ask your agent for a new rebuild estimate, then ask what extended replacement cost would add."
+ }
+}

@@ -42,6 +42,38 @@ One-idea text cards for two Facebook pages, plus cards that show another person'
 
 Updated December 21, 2026, 1:30 PM run. Posts scheduled December 22 to 28.
 
+Added December 22, morning chat batch.
+
+The Ways To Wealth, added Dec 22:
+- Convert $100,000 to a Roth With Tax Withheld, and Only $76,000 Arrives (01-01 07:39)
+- Property Tax Freeze vs. Exemption vs. Deferral, and Which You Qualify For (01-02 07:39)
+- What Age Should You Plan Your Finances To? (01-06 07:39)
+- Who Gets the Full 2027 Federal Pension Raise, and Who Gets Less (12-24 18:15)
+- Flying Alone Costs More on 1 in 3 American Airlines Flights (12-26 06:46)
+- Who Pays for Your Dentures on Medicare, and How Much Is Left to You (12-26 12:57)
+- How Is Your Rent Set in HUD Section 202 Senior Housing? (12-26 18:15)
+- Nasdaq-100 vs. S&P 500, and Why a Big IPO Joins One First (12-27 07:39)
+- 7 Money Rules That Aren't Always True, and When Each One Breaks (12-28 07:39)
+- Lender's vs. Owner's Title Insurance, and Which One Protects You (12-28 15:36)
+- Taking Over a Parent's Finances, and Who Is Allowed to Do What (12-28 18:15)
+- You Paid Off Your Mortgage, and 5 Steps to Check the Lien Is Gone (12-29 18:15)
+- 4 Ways to Pass a Vehicle Without Probate, and the Catch in Each (12-29 20:01)
+- Over-the-Counter vs. Prescription Hearing Aids, and What Each Costs You (12-30 07:39)
+- The 30-Second Math That Shows If You Can Afford to Retire (12-30 15:36)
+- 7 Things to Check on Your 2027 Home Insurance Renewal Before You Pay (12-31 12:04)
+- The Get-Your-Affairs-in-Order Checklist, and When Each Paper Works (12-31 17:22)
+
+The R.J. Weiss page, added Dec 22:
+- What Makes a Flight Cheaper, Ranked by How Much It Saves (01-03 12:30)
+- 8 Home Insurance Rules of Thumb That Show If You're Underinsured (01-06 12:30)
+- Uber One in 2027, and What You Gain and Lose (12-26 17:48)
+- Your Card Is Due on a Sunday, and When Each Payment Has to Arrive (12-26 19:34)
+- 50 Well-Known Brands Still Made in the USA (12-27 14:16)
+- 8 "Too Small to Matter" Fees, and What Each Costs You a Year (12-28 14:16)
+- Paying the IRS With a Card in 2027, and What the Fee Costs You (12-28 17:48)
+- 7 Places to Park Cash, and How Each One Is Taxed (12-29 12:30)
+- What Happens to Your Brokerage Fraud Protection When You Link a Money App (12-30 07:12)
+
 The Ways To Wealth:
 - RETIREMENT 6 Early Withdrawals That Now Skip the Penalty, and the Limit on Each Each skips the 
 - Who Pays State Tax on a $40,000 IRA Withdrawal (and How Much in Your State)
