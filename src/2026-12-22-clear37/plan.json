@@ -13,8 +13,8 @@
  },
  "rj-rer-rent-by-salary-debt": {
   "page": "RJ",
-  "due": "2026-12-29T08:05:00-06:00",
-  "ig": "2026-12-29T08:35:00-06:00",
+  "due": "2026-12-29T18:41:00-06:00",
+  "ig": "2026-12-29T19:11:00-06:00",
   "hex": "858af3d781d5833b"
  },
  "rj-rer-hospital-bill-12-ways": {
@@ -27,13 +27,13 @@
   "page": "RJ",
   "due": "2027-01-08T12:30:00-06:00",
   "ig": "",
-  "hex": "8c4cc6e46220d50d"
+  "hex": "d6784c51e0f89ae8"
  },
  "rj-rer-stores-senior-discount-2026": {
   "page": "RJ",
   "due": "2026-12-31T08:58:00-06:00",
   "ig": "",
-  "hex": "167bba9bc1602656"
+  "hex": "30ed848d1e803cfa"
  },
  "rj-rer-dietitian-10-costco-staples": {
   "page": "RJ",
@@ -51,7 +51,7 @@
   "page": "RJ",
   "due": "2026-12-30T14:16:00-06:00",
   "ig": "",
-  "hex": "f3cc0bfe754e6bd1"
+  "hex": "af3e64c539e59d15"
  },
  "rj-rer-cannot-afford-vet-bill-8-steps": {
   "page": "RJ",
@@ -115,7 +115,7 @@
  },
  "rj-rer-mark-cuban-pharmacy-vs-costco-pharmacy": {
   "page": "RJ",
-  "due": "2027-01-01T17:48:00-06:00",
+  "due": "2027-01-04T17:48:00-06:00",
   "ig": "",
   "hex": "3536f249ac02c371"
  },
@@ -141,7 +141,7 @@
   "page": "TW",
   "due": "2026-12-28T19:08:00-06:00",
   "ig": "",
-  "hex": "f6d5812ee9dae12f"
+  "hex": "392b876328b866be"
  },
  "twtw-rer-10-best-worst-majors-midcareer": {
   "page": "TW",
@@ -189,7 +189,7 @@
   "page": "TW",
   "due": "2027-01-01T17:22:00-06:00",
   "ig": "",
-  "hex": "65a28358bc42d835"
+  "hex": "475ad71f0312e88a"
  },
  "twtw-rer-needed-to-retire-every-decade": {
   "page": "TW",
@@ -201,7 +201,7 @@
   "page": "TW",
   "due": "2027-01-04T17:22:00-06:00",
   "ig": "",
-  "hex": "a0460dd00832a91f"
+  "hex": "bc6450ef03761f97"
  },
  "twtw-rer-7-mistakes-irs-letter-2027": {
   "page": "TW",
