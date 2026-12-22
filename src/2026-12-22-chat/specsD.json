@@ -1,0 +1,61 @@
+{
+ "RJ-20261222-CHT-GYMLOCK": {
+  "page": "MXR",
+  "pill": "Don't get taken",
+  "title": "7 Sneaky Ways Gyms Can Lock You Into a Contract",
+  "hl": [
+   "7 Sneaky Ways Gyms Can",
+   "Lock You Into a Contract"
+  ],
+  "hs": 62,
+  "grid": "250px 1fr 1fr",
+  "rp": 13,
+  "ns": 22,
+  "ls": 23,
+  "framing": "Most of these are in the paperwork. <b>Check for them before you sign.</b>",
+  "cols": [
+   "How it works",
+   "What to do"
+  ],
+  "rows": [
+   [
+    "The January deal",
+    "The first month is cheap, but the contract can run a year or more",
+    "Find the length of the term, in months"
+   ],
+   [
+    "It renews on its own",
+    "The fine print says \"continuous\" or \"until I cancel\"",
+    "Ask to have that line taken out"
+   ],
+   [
+    "Only the salesperson said it",
+    "A promise like \"quit anytime\" isn't in the contract",
+    "Get it in writing, or assume it doesn't count"
+   ],
+   [
+    "Fees beyond the monthly price",
+    "Annual maintenance, sign-up, and cancellation fees",
+    "Add up what you'd pay in the first year"
+   ],
+   [
+    "Extras bill separately",
+    "Training or towel service can have its own cancellation rules",
+    "Ask how each one ends"
+   ],
+   [
+    "Quitting takes effort",
+    "You may have to go in person or send certified mail",
+    "Read the cancellation steps first"
+   ],
+   [
+    "Stopping the card isn't quitting",
+    "You can still owe the money, and it can go to collections",
+    "Cancel in writing, and keep proof"
+   ]
+  ],
+  "fn": "Sources: FTC; CFPB; Ohio Attorney General; New York Department of State; South Carolina Department of Consumer Affairs; Healthline. Contracts and state laws vary.",
+  "tl": "ALREADY SIGNED?",
+  "tt": "Many states give you 3 days to back out. Some also let you cancel later if you move 25 miles or more, or a doctor confirms a lasting disability."
+ }
+}
