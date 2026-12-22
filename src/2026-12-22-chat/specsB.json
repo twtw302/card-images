@@ -1,0 +1,372 @@
+{
+ "TW-20261222-CHT-HUD202": {
+  "page": "TW",
+  "topic": "SENIOR HOUSING",
+  "title": "How Is Your Rent Set in HUD Section 202 Senior Housing?",
+  "hl": [
+   "How Is Your Rent Set in HUD",
+   "Section 202 Senior Housing?"
+  ],
+  "hs": 64,
+  "rw": 180,
+  "vs": 34,
+  "rp": 23,
+  "ns": 26,
+  "framing": "Example: one renter, $18,000 a year, $3,000 of medical bills she pays herself. <b>Buildings have until 2028 to switch. Under the old rules, her rent is about $379.</b>",
+  "h1": "The math, if your building uses HUD's new rules",
+  "h2": "Per year",
+  "rows": [
+   [
+    "Start with yearly income",
+    "Social Security, pensions, and other income HUD counts.",
+    "$18,000",
+    ""
+   ],
+   [
+    "Subtract the elderly deduction",
+    "One flat amount per household when the head, spouse, or sole member is 62 or older.",
+    "&minus;$575",
+    "yes"
+   ],
+   [
+    "Subtract high medical costs",
+    "Only the part above 10% of income. Here, $3,000 minus $1,800.",
+    "&minus;$1,200",
+    "yes"
+   ],
+   [
+    "That leaves adjusted income",
+    "Divide by 12 to get $1,352 a month.",
+    "$16,225",
+    ""
+   ],
+   [
+    "Take 30% of the monthly figure",
+    "You pay this, or 10% of income before deductions if that is higher.",
+    "$406 a month",
+    "no"
+   ]
+  ],
+  "fn": "Sources: 24 CFR 5.611 and 5.628; HUD 2027 inflation adjustments; HUD Notice H 2026-07. A utility allowance, if you pay your own utilities, lowers the rent.",
+  "tl": "KEEP THE RECEIPTS",
+  "tt": "Bring premiums, prescriptions, and dental bills to your yearly review. Report a big income drop when it happens.",
+  "xcss": ".item{font-size:26px}"
+ },
+ "TW-20261222-CHT-TITLEINS": {
+  "page": "MX",
+  "topic": "HOME",
+  "title": "Lender's vs. Owner's Title Insurance, and Which One Protects You",
+  "hl": [
+   "Lender's vs. Owner's",
+   "Title Insurance, and Which",
+   "One Protects You"
+  ],
+  "hs": 68,
+  "grid": "190px 1fr 1fr",
+  "rp": 16,
+  "ns": 26,
+  "ls": 24,
+  "bs": 35,
+  "framing": "Both cover problems from before you bought, such as an unpaid contractor or a missed heir.",
+  "cols": [
+   "Lender's policy",
+   "Owner's policy"
+  ],
+  "rows": [
+   [
+    "Who it protects",
+    "<span class=\"big no\">The lender</span>",
+    "<span class=\"big yes\">You</span>"
+   ],
+   [
+    "Required?",
+    "Usually, to get a mortgage",
+    "No. It's your choice"
+   ],
+   [
+    "Covers up to",
+    "The loan amount. It shrinks as you pay the loan down",
+    "Often the price you paid, plus legal costs on a covered claim"
+   ],
+   [
+    "How long",
+    "Until the mortgage is paid off",
+    "As long as you have an interest in the home"
+   ],
+   [
+    "What you pay",
+    "Once, at closing",
+    "Once, at closing. In some areas the seller pays"
+   ],
+   [
+    "If you refinance",
+    "You buy a new one for the new loan",
+    "You generally keep the one you have"
+   ]
+  ],
+  "fn": "Sources: Consumer Financial Protection Bureau; National Association of Insurance Commissioners. Who pays, and the price, vary by state.",
+  "tl": "BEFORE CLOSING",
+  "tt": "Look for the owner's title policy, marked optional, on your Loan Estimate. If you want it, ask for the price of both policies together."
+ },
+ "TW-20261222-CHT-LIENOUT": {
+  "page": "TW",
+  "topic": "HOME",
+  "title": "You Paid Off Your Mortgage, and 5 Steps to Check the Lien Is Gone",
+  "hl": [
+   "You Paid Off Your Mortgage,",
+   "and 5 Steps to Check",
+   "the Lien Is Gone"
+  ],
+  "hs": 64,
+  "rw": 170,
+  "vs": 30,
+  "rp": 15,
+  "ns": 26,
+  "framing": "The last payment ends the debt. <b>A recorded release is what clears the title.</b>",
+  "h1": "What to do",
+  "h2": "When",
+  "rows": [
+   [
+    "Ask when the release will be recorded",
+    "Call the company that took your payments. Get the date and the document number.",
+    "Week 1",
+    ""
+   ],
+   [
+    "Give it your state's window",
+    "New York gives lenders 30 days, Texas generally 60, and Ohio 90.",
+    "30 to 90 days",
+    ""
+   ],
+   [
+    "Search the county land records",
+    "Look under your name for a satisfaction, release, or reconveyance.",
+    "After that",
+    ""
+   ],
+   [
+    "Match it to the right loan",
+    "The recording number on the release should match your mortgage.",
+    "Same day",
+    ""
+   ],
+   [
+    "Not there? Put it in writing",
+    "Send proof of payoff and ask for a recorded release. If your bank failed, the FDIC may be able to issue one.",
+    "Right away",
+    "no"
+   ]
+  ],
+  "fn": "Sources: CFPB; FDIC; New York Real Property Law 275; Texas Finance Code 343.108; Ohio Revised Code 5301.36.",
+  "tl": "CHECK FOR A SECOND LIEN",
+  "tt": "A home equity line has its own lien. Paying it to $0 may not close it, so ask for the line to be closed and released too.",
+  "xcss": ".item{font-size:26px}"
+ },
+ "TW-20261222-CHT-NDXSPX": {
+  "page": "MX",
+  "topic": "INVESTING",
+  "title": "Nasdaq-100 vs. S&P 500, and Why a Big IPO Joins One First",
+  "hl": [
+   "Nasdaq-100 vs. S&amp;P 500,",
+   "and Why a Big IPO",
+   "Joins One First"
+  ],
+  "hs": 70,
+  "grid": "178px 1fr 1fr",
+  "rp": 18,
+  "ns": 24,
+  "ls": 23,
+  "bs": 33,
+  "framing": "An index fund buys what its index holds. <b>The two indexes have different rules for letting a new company in.</b>",
+  "cols": [
+   "Nasdaq-100",
+   "S&amp;P 500"
+  ],
+  "rows": [
+   [
+    "Wait after an IPO",
+    "<span class=\"big yes\">15 trading days</span><br>if it ranks in the top 40 by size",
+    "<span class=\"big no\">12 months</span><br>with no exception for size"
+   ],
+   [
+    "Has to be profitable?",
+    "No profit test",
+    "Yes, in the latest quarter and over the last four combined"
+   ],
+   [
+    "Who can be in it",
+    "100 of the largest companies listed on Nasdaq, no financial companies",
+    "500 large U.S. companies, banks included, on several exchanges"
+   ],
+   [
+    "Who decides",
+    "Nasdaq, using published rules",
+    "A committee, using published criteria"
+   ],
+   [
+    "Example: SpaceX, public June 12, 2026",
+    "Joined July 7, 2026",
+    "Not eligible before June 2027 under current rules"
+   ]
+  ],
+  "fn": "Sources: Nasdaq-100 methodology, effective May 1, 2026; Nasdaq release, June 26, 2026; S&amp;P Dow Jones Indices announcement, June 4, 2026. Explains index rules only. Not a recommendation to buy or sell anything.",
+  "tl": "WHAT IT MEANS FOR YOUR 401(K)",
+  "tt": "Two funds can both say \"index\" and still hold different companies. Look up which index yours follows before you compare them."
+ },
+ "RJ-20261222-CHT-BROKERAPP": {
+  "page": "MXR",
+  "pill": "Don't get taken",
+  "title": "What Happens to Your Brokerage Fraud Protection When You Link a Money App",
+  "hl": [
+   "What Happens to Your Brokerage",
+   "Fraud Protection When You",
+   "Link a Money App"
+  ],
+  "hs": 54,
+  "grid": "170px 1fr 1fr",
+  "rp": 11,
+  "ns": 23,
+  "ls": 23,
+  "framing": "The guarantee doesn't vanish. <b>Losses that come through access you gave away may not be covered.</b>",
+  "cols": [
+   "The promise",
+   "When you share access"
+  ],
+  "rows": [
+   [
+    "Fidelity",
+    "Pays back losses from unauthorized activity that isn't your fault",
+    "Activity from people, apps, or tools you gave access to counts as <b>authorized by you. Not covered.</b>"
+   ],
+   [
+    "Schwab",
+    "Covers losses from unauthorized activity",
+    "Same for shared logins and outside apps, <b>unless Schwab has partnered</b> with that company"
+   ],
+   [
+    "Vanguard",
+    "Pays back money taken through unauthorized activity, if you meet its conditions",
+    "Activity using logins or access you shared <b>may be considered authorized</b>"
+   ],
+   [
+    "E*TRADE",
+    "Covers unauthorized activity that isn't your fault",
+    "Activity through an outside app you allow counts as authorized and <b>may not be covered</b>"
+   ]
+  ],
+  "fn": "Sources: each firm's own guarantee or security page, checked Dec. 22, 2026. Terms change, and each firm decides claims on the facts.",
+  "tl": "IF YOU STILL WANT THE APP",
+  "tt": "Connect through your brokerage's own login page, not by typing your password into the app. It's safer, but losses still may not be covered. Remove apps you don't use."
+ },
+ "RJ-20261222-CHT-CARDSUNDAY": {
+  "page": "MXR",
+  "pill": "Everyday money",
+  "title": "Your Card Is Due on a Sunday, and When Each Payment Has to Arrive",
+  "hl": [
+   "Your Card Is Due on a Sunday,",
+   "and When Each Payment",
+   "Has to Arrive"
+  ],
+  "hs": 58,
+  "grid": "210px 250px 1fr",
+  "rp": 19,
+  "ns": 25,
+  "ls": 26,
+  "bs": 33,
+  "framing": "Only one way of paying gets extra time. <b>The rest are still due Sunday.</b>",
+  "cols": [
+   "Deadline",
+   "The rule"
+  ],
+  "rows": [
+   [
+    "Online or in the app",
+    "<span class=\"big no\">Sunday</span>",
+    "By the cutoff your bank lists. It can't be earlier than 5 p.m. on the due date"
+   ],
+   [
+    "By phone",
+    "<span class=\"big no\">Sunday</span>",
+    "Same as online if the bank takes phone payments that day"
+   ],
+   [
+    "By mail",
+    "<span class=\"big yes\">Monday,<br>5 p.m.</span>",
+    "On time if it arrives by then, as long as the bank takes no mail on Sunday"
+   ],
+   [
+    "Mail, and Monday is a holiday",
+    "<span class=\"big yes\">Next mail day</span>",
+    "The next day the bank accepts mail is your deadline"
+   ],
+   [
+    "At a branch",
+    "<span class=\"big \">Before it closes</span>",
+    "Counts the day you pay, with an employee, at a bank that issued the card"
+   ]
+  ],
+  "fn": "Sources: Consumer Financial Protection Bureau; Regulation Z, 12 CFR 1026.10. Cutoffs use the time zone on your statement, which may not be yours.",
+  "tl": "THE EASY FIX",
+  "tt": "Ask your card company to move the due date to a few days after payday, or set autopay for at least the minimum."
+ },
+ "TW-20261222-CHT-RULESBREAK": {
+  "page": "MX",
+  "topic": "MONEY RULES",
+  "title": "7 Money Rules That Aren't Always True, and When Each One Breaks",
+  "hl": [
+   "7 Money Rules That Aren't",
+   "Always True, and When",
+   "Each One Breaks"
+  ],
+  "hs": 66,
+  "grid": "240px 1fr 1fr",
+  "rp": 14,
+  "ns": 21.5,
+  "ls": 22,
+  "framing": "Each rule is a good starting point. <b>The right column is where it stops fitting.</b>",
+  "cols": [
+   "It works when",
+   "It breaks when"
+  ],
+  "rows": [
+   [
+    "\"Always wait until 70 for Social Security\"",
+    "You're healthy, or your spouse will rely on your check",
+    "You need the income, or your health is poor"
+   ],
+   [
+    "\"Always withdraw 4% a year\"",
+    "You're planning for about 30 years",
+    "You retire at 50, or markets drop early on"
+   ],
+   [
+    "\"Always choose the Roth\"",
+    "Your tax bracket will be higher later",
+    "You're in a peak earning year now"
+   ],
+   [
+    "\"Always pay off the house before you retire\"",
+    "You have cash left over after",
+    "It drains your savings or takes a big taxable IRA withdrawal"
+   ],
+   [
+    "\"Never buy with less than 20% down\"",
+    "You can get there without emptying your savings",
+    "Saving 20% leaves you with no cushion. PMI can come off later"
+   ],
+   [
+    "\"Always keep 3 to 6 months of cash\"",
+    "Two steady paychecks",
+    "One income, or pay that goes up and down. Keep more"
+   ],
+   [
+    "\"Never use a credit card\"",
+    "You tend to carry a balance",
+    "You pay in full each month and want the fraud protection"
+   ]
+  ],
+  "fn": "General education, not a plan for your situation. Sources: SSA; IRS; Consumer Financial Protection Bureau; Bengen (1994) for the 4% rule.",
+  "tl": "ASK THIS FIRST",
+  "tt": "What would have to be true for this rule to be wrong for me?"
+ }
+}
