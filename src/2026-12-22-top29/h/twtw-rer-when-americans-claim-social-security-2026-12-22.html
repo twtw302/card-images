@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>When Americans Actually Claim Social Security</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:26px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 12px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.framing{font-size:24px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin-bottom:10px}
+.framing b{color:var(--navy)}
+.card{flex-shrink:0;background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:9px;padding-bottom:9px}
+.n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 8px}
+.takeaway{flex-shrink:0;position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:24px;font-weight:500;color:var(--navy);line-height:1.28}
+
+.b{color:var(--navy);font-weight:700}.red{color:#A51C30!important}.blu{color:#3e74b4!important}
+.gt{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:0 1px 2px rgba(41,51,82,.05),0 10px 26px rgba(41,51,82,.07);overflow:hidden;flex-shrink:0;margin-bottom:12px}
+.gr{display:grid;align-items:center;border-top:1px solid #ebe8e2;padding:0 16px;column-gap:12px;font-size:22px;color:var(--ink-soft);line-height:1.2}
+.gr:first-child{border-top:none}.gr:nth-child(even){background:#f7f8fb}
+.gr.hd{background:#293352!important;color:#FAF9F7;font-size:15px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.gr.hd .num,.gr.hd div{font-size:15px!important;font-weight:700}
+.gr.sec{background:#e9ecf3!important;color:#293352;font-size:15px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.nm{color:#293352;font-weight:600}
+.lo{font-family:var(--font-display);font-weight:700;color:#293352}
+.pay{background:#293352;border-radius:14px;padding:14px 24px;color:#fff;font-size:26px;line-height:1.28;margin-bottom:10px;flex-shrink:0}.pay .l{font-size:15px;font-weight:700;letter-spacing:2px;color:#aab2c8;text-transform:uppercase;margin-bottom:2px}
+.tk{background:#efece7;border-left:5px solid #293352;border-radius:12px;padding:11px 20px;margin-bottom:10px;font-size:24px;line-height:1.28;color:#293352;font-weight:500;flex-shrink:0}.tk .l{font-size:15px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.sr{font-size:15px;color:#5b6478;line-height:1.35;margin-bottom:4px;flex-shrink:0}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
+.ba{display:grid;grid-template-columns:440px 1fr 104px;gap:16px;align-items:center;height:70px;padding:0 20px;border-top:1px solid #ebe8e2}.ba:first-child{border:none}.tr{height:34px;background:#f3f5f9;border-radius:5px}.tr i{display:block;height:100%;border-radius:5px}</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">SOCIAL SECURITY</span></div>
+<main class="content"><h1 class="headline" style="font-size:64px"><span class="hl">When Americans Actually Claim</span><span class="hl">Social Security, From 62 to 70</span></h1><p class="framing">Retirement benefits that started in 2025. <b class="b">About 1 in 12</b> waited to 70.</p><div class="gt"><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">62</div><div style="font-size:18px;color:#5b6478">Earliest age, smallest check</div></div><div class="tr"><i style="width:100%;background:#A51C30"></i></div><div class="lo" style="font-size:32px;text-align:right">22.1%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">63</div></div><div class="tr"><i style="width:29%;background:#8a94ad"></i></div><div class="lo" style="font-size:32px;text-align:right">6.5%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">64</div></div><div class="tr"><i style="width:31%;background:#8a94ad"></i></div><div class="lo" style="font-size:32px;text-align:right">6.8%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">65 up to full retirement age</div><div style="font-size:18px;color:#5b6478">Medicare starts at 65</div></div><div class="tr"><i style="width:77%;background:#8a94ad"></i></div><div class="lo" style="font-size:32px;text-align:right">17.0%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">At full retirement age, by choice</div></div><div class="tr"><i style="width:58%;background:#3e74b4"></i></div><div class="lo" style="font-size:32px;text-align:right">12.9%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">Moved over from disability</div><div style="font-size:18px;color:#5b6478">Automatic at full retirement age</div></div><div class="tr"><i style="width:53%;background:#8a94ad"></i></div><div class="lo" style="font-size:32px;text-align:right">11.7%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">After full retirement age, before 70</div></div><div class="tr"><i style="width:66%;background:#3e74b4"></i></div><div class="lo" style="font-size:32px;text-align:right">14.5%</div></div><div class="ba"><div><div class="nm" style="font-size:24.5px;line-height:1.16">70 or later</div><div style="font-size:18px;color:#5b6478">Largest check</div></div><div class="tr"><i style="width:38%;background:#3e74b4"></i></div><div class="lo" style="font-size:32px;text-align:right">8.4%</div></div></div><div class="pay"><div class="l">What waiting is worth</div>For anyone born in 1960 or later, a claim at 70 pays <b>77% more a month</b> than a claim at 62.</div><div class="tk"><div class="l">Waiting is not always the better choice</div>Poor health, no other income, or a spouse who needs a check now can all favor claiming earlier. If you are the higher earner, a later claim also raises what a survivor can receive.</div><p class="sr">SSA Annual Statistical Supplement 2026, Table 6.B5, 3.92 million awards in 2025. Full retirement age was between 66 and 67 for people reaching it in 2025.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

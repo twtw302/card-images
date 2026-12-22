@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Renting vs. Buying a $400,000 Home</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:26px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 12px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.framing{font-size:24px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin-bottom:10px}
+.framing b{color:var(--navy)}
+.card{flex-shrink:0;background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:9px;padding-bottom:9px}
+.n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 8px}
+.takeaway{flex-shrink:0;position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:24px;font-weight:500;color:var(--navy);line-height:1.28}
+
+.b{color:var(--navy);font-weight:700}.red{color:#A51C30!important}.blu{color:#3e74b4!important}
+.gt{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:0 1px 2px rgba(41,51,82,.05),0 10px 26px rgba(41,51,82,.07);overflow:hidden;flex-shrink:0;margin-bottom:12px}
+.gr{display:grid;align-items:center;border-top:1px solid #ebe8e2;padding:0 16px;column-gap:12px;font-size:22px;color:var(--ink-soft);line-height:1.2}
+.gr:first-child{border-top:none}.gr:nth-child(even){background:#f7f8fb}
+.gr.hd{background:#293352!important;color:#FAF9F7;font-size:15px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.gr.hd .num,.gr.hd div{font-size:15px!important;font-weight:700}
+.gr.sec{background:#e9ecf3!important;color:#293352;font-size:15px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.nm{color:#293352;font-weight:600}
+.lo{font-family:var(--font-display);font-weight:700;color:#293352}
+.pay{background:#293352;border-radius:14px;padding:14px 24px;color:#fff;font-size:26px;line-height:1.28;margin-bottom:10px;flex-shrink:0}.pay .l{font-size:15px;font-weight:700;letter-spacing:2px;color:#aab2c8;text-transform:uppercase;margin-bottom:2px}
+.tk{background:#efece7;border-left:5px solid #293352;border-radius:12px;padding:11px 20px;margin-bottom:10px;font-size:24px;line-height:1.28;color:#293352;font-weight:500;flex-shrink:0}.tk .l{font-size:15px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.sr{font-size:15px;color:#5b6478;line-height:1.35;margin-bottom:4px;flex-shrink:0}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
+.num{font-size:29px;font-weight:600}.num.blu{font-weight:700}.gr.hd .num,.gr.x .num{font-size:16px!important}.as{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}.as div{background:#fff;border:1px solid var(--hairline);border-radius:14px;padding:14px 20px;font-size:21.5px;line-height:1.3;color:#3f4a64}.as .lo{font-size:46px;padding:0;border:none;line-height:1.1}</style></head><body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">HOUSING</span></div>
+<main class="content"><h1 class="headline" style="font-size:64px"><span class="hl">Renting vs. Buying a $400,000</span><span class="hl">Home, and Who Ends Up Ahead</span></h1><p class="framing">What each household would have after selling the home or cashing in the investments. <b class="blu">Blue</b> is ahead.</p><div class="as"><div><b class="b">Buying, first month</b><div class="lo">$2,995</div>20% down at 7.15%, plus tax, insurance, and upkeep</div><div><b class="b">Renting, first month</b><div class="lo">$2,300</div>Invests the down payment, closing costs, and the difference</div></div><div class="gt"><div class="gr hd" style="grid-template-columns:1fr 2.3fr 2.3fr;height:40px;"><div></div><div class="num ">Home gains 3% a year</div><div class="num ">Home gains 4% a year</div></div><div class="gr sec x" style="grid-template-columns:1fr 1.1fr 1.1fr 1.1fr 1.1fr;height:36px;"><div>Stay for</div><div class="num ">Buy</div><div class="num ">Rent</div><div class="num ">Buy</div><div class="num ">Rent</div></div><div class="gr " style="grid-template-columns:1fr 1.1fr 1.1fr 1.1fr 1.1fr;height:76px;"><div class="lo" style="font-size:31px">5 years</div><div class="num ">$134,000</div><div class="num blu">$172,000</div><div class="num ">$156,000</div><div class="num blu">$174,000</div></div><div class="gr " style="grid-template-columns:1fr 1.1fr 1.1fr 1.1fr 1.1fr;height:76px;"><div class="lo" style="font-size:31px">10 years</div><div class="num ">$230,000</div><div class="num blu">$268,000</div><div class="num blu">$281,000</div><div class="num ">$274,000</div></div><div class="gr " style="grid-template-columns:1fr 1.1fr 1.1fr 1.1fr 1.1fr;height:76px;"><div class="lo" style="font-size:31px">20 years</div><div class="num ">$513,000</div><div class="num blu">$535,000</div><div class="num blu">$642,000</div><div class="num ">$564,000</div></div><div class="gr " style="grid-template-columns:1fr 1.1fr 1.1fr 1.1fr 1.1fr;height:76px;"><div class="lo" style="font-size:31px">30 years</div><div class="num blu">$1,092,000</div><div class="num ">$1,053,000</div><div class="num blu">$1,289,000</div><div class="num ">$1,109,000</div></div></div><div class="pay"><div class="l">What one point changes</div>Buying pulls ahead in <b>year 9</b> if the home gains 4% a year. At 3%, it takes until <b>year 25</b>.</div><div class="tk"><div class="l">The part most people skip</div>Renting only wins here if the difference is really invested, month after month.</div><p class="sr">Illustrative, not a forecast. Rate: Freddie Mac, Dec. 17, 2026. 30-year loan, 3% closing costs, 2.5% of home value a year for tax, insurance and upkeep, rent up 3% a year, investments 7% a year before tax, 6% cost to sell. No income taxes counted.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>
