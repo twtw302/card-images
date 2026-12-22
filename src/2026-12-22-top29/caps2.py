@@ -23,7 +23,7 @@ Is your job on this list, or is there one I should add?
 'The World Health Organization describes burnout as something that comes from work, not as a medical condition. If you feel this way all the time, not only on the job, please talk with a doctor.',
 'The 29% figure for all full-time workers is from Gallup in the third quarter of 2026. It counts people who said they feel burned out very often or always.')
 c('16-store-brands-name-brand-makers',S,'''
-🛒 Two loaves of bread sit on the same shelf. One says Dave's Killer Bread. The other says Great Value. This month both were on the same recall notice, from the same company, made in the same bakery in Maine.
+🛒 Two loaves of bread sit on the same shelf. One says Dave's Killer Bread. The other says Great Value. In December both were on the same recall notice, from the same company, made in the same bakery in Maine.
 
 Stores rarely tell you who makes their brands. Recall notices name the company responsible. So I went through FDA and USDA notices and pulled 16 store-brand foods where the company behind them also makes, packs, or imports a brand you would recognize.
 
@@ -39,7 +39,7 @@ You also do not need to know the maker to save money. Turn both packages over. I
 
 Swap one item a week. Start with the boring things, like shredded cheese, canned tuna, and croutons. Keep the name brand for the two or three your family would really miss.
 
-And if you have bread or cereal from this month at home, check the recall lists on FDA.gov.
+And if you have bread or cereal from December at home, check the recall lists on FDA.gov.
 
 Which store brand have you switched to for good?
 ''','The recalls are only how I found the makers. Most of them are finished, and a recall says nothing about whether a store brand is worse than a name brand. In several of these the name brand was recalled too. Which one will you never switch?',

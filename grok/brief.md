@@ -265,3 +265,36 @@ R.J. Weiss page:
 - 01-11 A Registered Dietitian's 10 Permanent Costco Staples
 - 01-14 5 Reasons to Book With Costco Travel, and 5 Reasons Not To
 - 01-18 5 Things to Know About Kirkland Clothes Before You Buy
+
+### Added December 22, The Ways To Wealth
+- 12-25 If You Lost Your Home Tomorrow, What You'd Wish You Had on Video
+- 12-26 The 20 Worst States to Retire In, and What Pulls Each One Down
+- 12-27 The Best Day of the Year to Retire, December 31 vs. Early January
+- 12-28 The VA Benefit That Helps Pay for Assisted Living, and Who Qualifies
+- 12-29 4 Retirement Rules to Update for 2027, and What to Use Instead
+- 12-30 The Medicare Counselor Who Sells You Nothing, and Your State's Number
+- 12-30 The Tax on $85,000 of Retirement Income, 2015 vs. 2027
+- 12-31 Debit Card vs. Credit Card Fraud, and Whose Money Is Gone First
+- 01-01 What You Pay on Day 1, Day 21, and Day 101 of a Nursing Home Stay
+- 01-01 How a $10,000 IRA Withdrawal Can Cost a Low-Bracket Couple $2,700
+- 01-02 Renting vs. Buying a $400,000 Home, and Who Ends Up Ahead
+- 01-08 What Happens to the Mortgage When the Homeowner Dies
+- 01-10 5 Things a Will Does Not Protect Your Family From
+- 01-13 The Average Mortgage Rate the Year You Bought Your Home
+- 01-15 When Americans Actually Claim Social Security, From 62 to 70
+- 01-16 If Medicaid Is Your Long-Term Care Plan, Do These 6 Things Now
+
+### Added December 22, R.J. Weiss page
+- 12-28 12 Jobs Where Burnout Runs High, and What Workers Reported
+- 12-29 The 61 Vehicles With IIHS's Top Safety Award for 2026
+- 12-29 How Long Your Password Would Last, and What to Use Instead
+- 12-30 10 Employee Rights Most Workers Don't Know They Have
+- 12-30 29 Car Brands Ranked by Their 10-Year Upkeep Cost
+- 12-31 30 Car Brands Ranked by Consumer Reports for 2027
+- 12-31 8 Ways a Federal Student Loan Can Be Forgiven or Discharged
+- 01-01 6 Ways to Pay Less for a Rental Car
+- 01-02 What You Really Pay in Sales Tax, Ranked for All 50 States
+- 01-03 18 Things to Check Before You Sign a Contractor Quote
+- 12-30 The Average Dealer Doc Fee in All 50 States, and Who Caps It
+- 01-06 16 Store-Brand Foods, and the Name-Brand Company Behind Each
+- 01-21 Costco Price Tags, and What Every Code Means
