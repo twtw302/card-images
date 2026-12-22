@@ -1,0 +1,364 @@
+{
+ "TW-20261222-SLT-FEDRAISE": {
+  "page": "TW",
+  "topic": "RETIREMENT",
+  "title": "Who Gets the Full 2027 Federal Pension Raise, and Who Gets Less",
+  "hl": [
+   "Who Gets the Full 2027",
+   "Federal Pension Raise,",
+   "and Who Gets Less"
+  ],
+  "hs": 66,
+  "rw": 170,
+  "vs": 38,
+  "rp": 14,
+  "ns": 22,
+  "framing": "The first check with the raise is payable <b>January 4, 2027.</b> Dollar examples use a $3,000 monthly pension.",
+  "h1": "Your situation",
+  "h2": "2027 raise",
+  "rows": [
+   [
+    "CSRS, retired a full year",
+    "The full raise, at any age. On $3,000, that's $108 a month.",
+    "3.6%",
+    "yes"
+   ],
+   [
+    "FERS, 62 or older, retired a full year",
+    "One point less, by law. On $3,000, that is $78 more a month.",
+    "2.6%",
+    ""
+   ],
+   [
+    "FERS with some CSRS service",
+    "The part earned under CSRS gets the CSRS raise. The FERS part gets 2.6%.",
+    "Split",
+    ""
+   ],
+   [
+    "A survivor",
+    "No wait for 62. The rate follows the retiree's plan.",
+    "3.6% or 2.6%",
+    ""
+   ],
+   [
+    "Pension started during 2026",
+    "One-twelfth per month. A July 1 start gets 5 of 12.",
+    "Prorated",
+    ""
+   ],
+   [
+    "FERS, under 62",
+    "No raise until 62. Disability, law enforcement, firefighter, and some other retirements are exceptions.",
+    "0%",
+    "no"
+   ]
+  ],
+  "fn": "Source: Office of Personnel Management, 2027 cost-of-living adjustment; 5 U.S.C. 8340 and 8462. Before taxes and insurance.",
+  "tl": "WHY FERS GETS LESS",
+  "tt": "When inflation runs above 3%, the law sets the FERS raise one point below it. From 2% to 3%, FERS gets 2%.",
+  "xcss": ".item{font-size:26px}.row:nth-of-type(5) .lim{font-size:28px}.row .lim{line-height:1.02}.takeaway-text{font-size:25px}"
+ },
+ "TW-20261222-SLT-DENTURES": {
+  "page": "TW",
+  "topic": "MEDICARE",
+  "title": "Who Pays for Your Dentures on Medicare, and How Much Is Left to You",
+  "hl": [
+   "Who Pays for Your Dentures",
+   "on Medicare, and How Much",
+   "Is Left to You"
+  ],
+  "hs": 62,
+  "rw": 170,
+  "vs": 34,
+  "rp": 13,
+  "ns": 21,
+  "framing": "The dollar figures use one example: <b>a full upper and lower set that costs $4,000.</b>",
+  "h1": "Who might pay",
+  "h2": "Left to you",
+  "rows": [
+   [
+    "Original Medicare",
+    "Dentures aren't covered, so you pay all of it.",
+    "$4,000",
+    "no"
+   ],
+   [
+    "A Medigap plan",
+    "It helps with costs Medicare covers. Dentures aren't one of them.",
+    "$4,000",
+    "no"
+   ],
+   [
+    "Medicare Advantage with dental",
+    "Example: the plan pays half, up to $1,300 for the year.",
+    "$2,700",
+    ""
+   ],
+   [
+    "A separate dental plan",
+    "Many pay part of major work, up to a yearly limit. Ask about a waiting period.",
+    "Varies",
+    ""
+   ],
+   [
+    "Medicaid, if you have both",
+    "Each state decides what adult dental work it covers.",
+    "By state",
+    ""
+   ],
+   [
+    "VA dental care",
+    "Covered for veterans in certain eligibility classes.",
+    "By class",
+    ""
+   ],
+   [
+    "Dental school or health center",
+    "Schools charge less. Federally funded centers charge by income.",
+    "Reduced",
+    "yes"
+   ]
+  ],
+  "fn": "Sources: Medicare.gov; NIDCR; Medicaid.gov; VA. $1,300 was the average yearly limit KFF found in Medicare Advantage plans in 2021. $4,000 is an example, not a quote.",
+  "tl": "ASK THE PLAN BEFORE THE DENTIST STARTS",
+  "tt": "What share do I pay for dentures, what is the yearly limit, and is my dentist in the network?",
+  "xcss": ".item{font-size:25px}"
+ },
+ "TW-20261222-SLT-HOMEINS": {
+  "page": "TW",
+  "topic": "HOME",
+  "title": "7 Things to Check on Your 2027 Home Insurance Renewal Before You Pay",
+  "hl": [
+   "7 Things to Check on Your",
+   "2027 Home Insurance Renewal",
+   "Before You Pay"
+  ],
+  "hs": 62,
+  "rw": 178,
+  "vs": 30,
+  "rp": 7,
+  "ns": 21,
+  "framing": "Put this year's renewal next to last year's. <b>These are the lines that decide what a claim pays.</b>",
+  "h1": "What to check",
+  "h2": "Look for",
+  "rows": [
+   [
+    "The dwelling limit",
+    "It should cover the cost to rebuild, which isn't the same as the market price.",
+    "Rebuild cost",
+    ""
+   ],
+   [
+    "The deductible, in dollars",
+    "A 2% deductible on a home insured for $400,000 is this much per claim.",
+    "$8,000",
+    "no"
+   ],
+   [
+    "The roof",
+    "On a $10,000 roof that has lost $3,000 in value, actual cash value pays less than replacement cost.",
+    "$3,000 less",
+    "no"
+   ],
+   [
+    "The facts about your house",
+    "Wrong square footage, roof age, or siding can raise your price.",
+    "Errors",
+    ""
+   ],
+   [
+    "The last pages",
+    "Look there for new endorsements and exclusions.",
+    "New limits",
+    ""
+   ],
+   [
+    "Flood and sewer backup",
+    "Most home policies leave out flood. Sewer backup is often an add-on.",
+    "Gaps",
+    ""
+   ],
+   [
+    "Discounts, and another quote",
+    "Ask about a newer roof, an alarm, and bundling. Compare the same limits.",
+    "What you missed",
+    ""
+   ]
+  ],
+  "fn": "Sources: Texas Department of Insurance, home policy renewal tips and home insurance guide; Nebraska Department of Insurance. Rules vary by state and policy.",
+  "tl": "FIRST CALL",
+  "tt": "Ask your agent, \"What changed from last year?\" Get the answer in writing before the due date.",
+  "xcss": ".item{font-size:25px}"
+ },
+ "TW-20261222-SLT-HEARING": {
+  "page": "MX",
+  "topic": "MEDICARE",
+  "title": "Over-the-Counter vs. Prescription Hearing Aids, and What Each Costs You",
+  "hl": [
+   "Over-the-Counter vs.",
+   "Prescription Hearing Aids,",
+   "and What Each Costs You"
+  ],
+  "hs": 66,
+  "grid": "190px 1fr 1fr",
+  "rp": 16,
+  "ns": 22,
+  "ls": 21,
+  "bs": 36,
+  "framing": "Original Medicare pays for neither one, <b>so the whole price is yours unless another plan helps.</b>",
+  "cols": [
+   "Over-the-counter",
+   "Prescription"
+  ],
+  "rows": [
+   [
+    "Price",
+    "<span class=\"big yes\">$200 to over $1,000</span>",
+    "<span class=\"big no\">$1,000 to $6,000</span>"
+   ],
+   [
+    "Made for",
+    "Adults 18 and older who notice <b>mild to moderate</b> hearing loss",
+    "<b>Any age and any degree</b> of hearing loss"
+   ],
+   [
+    "Prescription needed",
+    "No. Buy in a store or online",
+    "Yes, from a licensed hearing professional"
+   ],
+   [
+    "Who sets it up",
+    "You do, often with a phone app",
+    "The professional programs it to your hearing loss"
+   ],
+   [
+    "Returns",
+    "The label must state the policy, <b>even if it's no returns</b>",
+    "Ask for the return period in writing"
+   ],
+   [
+    "Medicare Advantage",
+    "Some plans help. Ask if this type counts",
+    "Some plans help. Ask about the network"
+   ],
+   [
+    "VA health care",
+    "VA fits prescription aids",
+    "<b>No charge</b> for the aids for eligible veterans"
+   ]
+  ],
+  "fn": "Sources: U.S. GAO (price ranges, 2024 report); FDA; Medicare.gov; VA. Prices vary by technology and by what services are included.",
+  "tl": "SEE A DOCTOR FIRST",
+  "tt": "For sudden hearing loss, loss in one ear, ear pain, drainage, or severe dizziness, the FDA says to be examined before buying."
+ },
+ "TW-20261222-SLT-PTFREEZE": {
+  "page": "MX",
+  "topic": "PROPERTY TAX",
+  "title": "Property Tax Freeze vs. Exemption vs. Deferral, and Which You Qualify For",
+  "hl": [
+   "Property Tax Freeze vs.",
+   "Exemption vs. Deferral, and",
+   "Which You Qualify For"
+  ],
+  "hs": 62,
+  "grid": "138px 1fr 1fr 1fr",
+  "rp": 12,
+  "ns": 21,
+  "ls": 20,
+  "bs": 26,
+  "framing": "Three programs with three different results. <b>Illinois and Texas offer all three at 65,</b> so they make a good comparison.",
+  "cols": [
+   "Freeze",
+   "Exemption",
+   "Deferral"
+  ],
+  "rows": [
+   [
+    "What it does",
+    "<span class=\"big \">Locks a number</span>",
+    "<span class=\"big yes\">Shrinks a number</span>",
+    "<span class=\"big no\">Delays the bill</span>"
+   ],
+   [
+    "Your bill",
+    "Holds steadier. It can still rise in some states",
+    "Lower than without it",
+    "Paid later, with interest, from the home"
+   ],
+   [
+    "Look here first if",
+    "Your income is modest and your bill keeps climbing",
+    "You own and live in the home and have turned 65",
+    "You have equity but the cash is tight"
+   ],
+   [
+    "In Illinois",
+    "Locks assessed value. Household income of <b>$75,000 or less</b> for tax year 2026",
+    "<b>$5,000</b> off assessed value, or $8,000 in and around Cook County",
+    "Up to <b>$7,500 a year</b> at 3% interest. Income of $77,000 or less"
+   ],
+   [
+    "In Texas",
+    "Caps <b>school taxes</b> on your home. No income limit",
+    "<b>$60,000</b> more off the value for school taxes",
+    "Any amount of tax on your home, at <b>5% a year</b>"
+   ],
+   [
+    "The catch",
+    "Illinois makes you <b>reapply every year</b>",
+    "You have to file for it",
+    "A <b>lien</b> stays on the home until it's repaid"
+   ]
+  ],
+  "fn": "Sources: Illinois Department of Revenue (Property Tax Relief; PIO-64); Texas Comptroller; Texas Tax Code 11.13, 11.26, 33.06. Checked Dec. 22, 2026.",
+  "tl": "FIND YOURS",
+  "tt": "Ask your county tax offices about all three. Bring proof of age, last year's income, and your latest tax bill."
+ },
+ "RJ-20261222-SLT-UBERONE": {
+  "page": "RJ2",
+  "pill": "Memberships",
+  "title": "Uber One in 2027, and What You Gain and Lose",
+  "hl": [
+   "Uber One in 2027, and",
+   "What You Gain and Lose"
+  ],
+  "hs": 68,
+  "gain": [
+   "What you gain",
+   "Starting January 1",
+   [
+    "<b>$10 a month</b> toward eligible orders",
+    "<b>Up to $35 a month</b> in total if you ride and order more"
+   ]
+  ],
+  "lose": [
+   "What you lose",
+   "Ending in January",
+   [
+    "<b>Up to 10% off</b> eligible Uber Eats orders",
+    "Savings that grew the more you ordered"
+   ]
+  ],
+  "keep": [
+   "What stays the same",
+   [
+    "<b>$0 delivery fee</b> on eligible orders",
+    "<b>Lower service fees</b> on eligible orders",
+    "<b>5% back in credits</b> on eligible rides",
+    "<b>10% in credits</b> on hotels, car rentals"
+   ]
+  ],
+  "hero": [
+   "$100",
+   "THE BREAK-EVEN, PER MONTH",
+   "At a full 10% off, $100 of Uber Eats orders saved you $10. Order less than that and the new $10 can match or beat it. Order more and you may come out behind."
+  ],
+  "relief": [
+   "BEFORE YOUR NEXT RENEWAL",
+   "The price is $9.99 a month or $96 a year. To skip the next charge, cancel more than a day before it renews."
+  ],
+  "src": "Sources: Uber's December 2026 notice to members, as reported by Frequent Miler and Doctor of Credit; Uber and Uber Eats membership pages. Uber says full details, including how to reach $35, come in January. Checked Dec. 22, 2026.",
+  "xcss": ".it{font-size:26px;padding:24px 20px}.ch{font-size:21px}.ch small{font-size:17px}.keep{background:#fff;border:1px solid var(--hairline);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-card);margin-top:18px}.kg{display:grid;grid-template-columns:1fr 1fr}.kg div{padding:20px 20px;font-size:24px;color:var(--ink-soft);font-weight:500}.kg b{color:var(--navy)}.sub{padding:10px 20px;font-size:18px}.hero{padding:22px 30px}.hero .n{font-size:84px}.hero .t{font-size:25px}.relief{padding:16px 24px 16px 32px}.relief .x{font-size:25px}.src{font-size:15px}"
+ }
+}
