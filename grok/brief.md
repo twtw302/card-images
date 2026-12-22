@@ -45,6 +45,12 @@ Updated December 21, 2026, 1:30 PM run. Posts scheduled December 22 to 28.
 Added December 22, morning chat batch.
 
 The Ways To Wealth, added Dec 22:
+- When Your State Tests Your Eyes to Renew Your License, by Age (12-24 06:46)
+- How Many Homes in Your State Are Paid Off, All 50 States Ranked (12-26 11:11)
+- What an Extra $100, $250, or $500 a Month Does to Your Mortgage (12-28 05:53)
+- 12 Tax Forms Coming Your Way in 2027, and When Each Is Due to You (12-29 12:57)
+- What Retired Teachers, Police, and State Workers Collect in Your State (12-27 05:53)
+- When to File for Your Property Tax Break in All 50 States (12-30 06:46)
 - Convert $100,000 to a Roth With Tax Withheld, and Only $76,000 Arrives (01-01 07:39)
 - Property Tax Freeze vs. Exemption vs. Deferral, and Which You Qualify For (01-02 07:39)
 - What Age Should You Plan Your Finances To? (01-06 07:39)
