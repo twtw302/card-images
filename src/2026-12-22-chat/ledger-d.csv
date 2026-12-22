@@ -1,0 +1,5 @@
+card_id,lineage_id,promise_key,page,task,built_date,family,register,filename,headline,caption_open,buffer_post_id,status,status_date,note
+RJ-20261221-RER-04,6a95d754c75188445a27fb20,cards-sapphire-reserve-credits-worth-it,RJ,chat,2026-12-21,consumer,BOXED,src/2026-12-22-chat/RJ-20261221-RER-04.html,"11 Sapphire Reserve Credits and Perks, and What Each One Asks of You","💳 Chase's page for the personal Sapphire Reserve lists The Edit hotel credit at $500 a year, the App",6b2a8e35b973a8868962bba8,SCHEDULED,2026-12-22,REFRESH FULL; RETITLE; fact-check PASS WITH FIX; 12-31 12:30; image daad596270fa003f; IG 6b2a8e37ecc19727f9a1c9be 13:04
+RJ-20261222-CHT-GYMLOCK,RJ-20261222-CHT-GYMLOCK,consumer-gym-contract-traps,RJ,chat,2026-12-22,consumer,BOXED,src/2026-12-22-chat/specsD.json,7 Sneaky Ways Gyms Can Lock You Into a Contract,"🏋️ Joining a gym in January takes ten minutes. Getting out can take certified mail.
+
+Before you sign",6b2a8e36ecc19727f9a1c904,SCHEDULED,2026-12-22,CHAT; fact-check PASS WITH FIX; 01-01 12:30; image a072021280355e34; IG 6b2a8e37a79ab3da20b63547 13:00; replaces RJ-20261221-SLT-GYMS

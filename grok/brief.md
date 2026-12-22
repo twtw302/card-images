@@ -64,6 +64,8 @@ The Ways To Wealth, added Dec 22:
 - The Get-Your-Affairs-in-Order Checklist, and When Each Paper Works (12-31 17:22)
 
 The R.J. Weiss page, added Dec 22:
+- 11 Sapphire Reserve Credits and Perks, and What Each One Asks of You (12-31 12:30)
+- 7 Sneaky Ways Gyms Can Lock You Into a Contract (01-01 12:30)
 - What Makes a Flight Cheaper, Ranked by How Much It Saves (01-03 12:30)
 - 8 Home Insurance Rules of Thumb That Show If You're Underinsured (01-06 12:30)
 - Uber One in 2027, and What You Gain and Lose (12-26 17:48)
