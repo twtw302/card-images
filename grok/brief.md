@@ -68,6 +68,20 @@ The Ways To Wealth, added Dec 22:
 - The 30-Second Math That Shows If You Can Afford to Retire (12-30 15:36)
 - 7 Things to Check on Your 2027 Home Insurance Renewal Before You Pay (12-31 12:04)
 - The Get-Your-Affairs-in-Order Checklist, and When Each Paper Works (12-31 17:22)
+- Where Retirees Move in All 50 States, and Where They Leave (12-23 16:29)
+- Health Insurance From Your Part-Time Job, and the Hours 9 Employers Require (12-23 20:54)
+- The 2026 Earned Income Credit, and Why You File Even if You Owe $0 (12-24 17:22)
+- When $8,000 of CD Interest Raises Your Taxes on Social Security in 2027 (12-26 17:22)
+- Your 2027 SALT Deduction Cap at Every Income, and Who Should Itemize (12-26 20:01)
+- Your Month-by-Month 2027 Checklist for the Year Before You Retire (12-28 05:00)
+- When Your Spouse Dies, Who Pays Their Debt? (12-28 06:46)
+- 3 Problems Every Early Retiree Has to Solve Before 65 (12-28 17:22)
+- What Your $7,500 IRA and $25,500 401(k) Save You in Each 2027 Tax Bracket (12-28 20:01)
+- Why Your First 8 Years of Retirement Cost the Most (12-30 17:22)
+- 10 Jobs Your House Needs, and How Often to Do Each (01-02 12:04)
+- What a $6,000 Raise Adds to Your Paycheck in 2027, Single vs. Married (01-02 20:01)
+- 10 Government Benefits for Retirees Worth Checking in 2027 (01-14 12:04)
+- A 12-Month Checklist to Get Your Financial Life in Order (01-19 12:04)
 
 The R.J. Weiss page, added Dec 22:
 - 11 Sapphire Reserve Credits and Perks, and What Each One Asks of You (12-31 12:30)
@@ -81,6 +95,10 @@ The R.J. Weiss page, added Dec 22:
 - Paying the IRS With a Card in 2027, and What the Fee Costs You (12-28 17:48)
 - 7 Places to Park Cash, and How Each One Is Taxed (12-29 12:30)
 - What Happens to Your Brokerage Fraud Protection When You Link a Money App (12-30 07:12)
+- 8 Things to Change Before Your First 2027 Paycheck (12-26 21:20)
+- 7 Steps for Your First Hour After a Car Accident, and 6 Things to Avoid (12-27 07:12)
+- 10 Phone Settings to Lock Down in 10 Minutes (01-02 17:48)
+- The Costco Executive Break-Even Math, and Where Your Spend Lands (01-04 12:30)
 
 The Ways To Wealth:
 - RETIREMENT 6 Early Withdrawals That Now Skip the Penalty, and the Limit on Each Each skips the 
