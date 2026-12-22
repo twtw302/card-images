@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>How Much Rent You Can Afford at Every Salary, and What a Car Payment Does to It</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 40px 0 40px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:10px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:10px 16px 6px;}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:2px;}
+.ch b{font-family:var(--font-display);font-size:30px;color:var(--navy);}
+.ch span{font-size:14px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;}
+.card.new .ch{border-color:var(--red);}
+.card.new .ch b{color:var(--red);}
+.card.used .ch{border-color:var(--blue);}
+.card.used .ch b{color:var(--blue);}
+.r{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--hairline);}
+.r:first-of-type{border-top:none;}
+.r .n{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--slate);width:24px;flex-shrink:0;text-align:right;line-height:1.25;}
+.r .t{font-size:22px;color:var(--ink-soft);line-height:1.18;}
+.r .t b{display:block;}
+.r .t b{color:var(--navy);font-weight:700;}
+.test{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:9px 18px;margin-bottom:6px;}
+.test .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.test .x{font-size:22px;color:var(--navy);line-height:1.28;}
+.src{font-size:15px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:2px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+
+
+.b{color:var(--navy);font-weight:700}.red{color:#A51C30!important}.blu{color:#3e74b4!important}
+.gt{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:0 1px 2px rgba(41,51,82,.05),0 10px 26px rgba(41,51,82,.07);overflow:hidden;flex-shrink:0;margin-bottom:12px}
+.gr{display:grid;align-items:center;border-top:1px solid #ebe8e2;padding:0 16px;column-gap:12px;font-size:22px;color:var(--ink-soft);line-height:1.2}
+.gr:first-child{border-top:none}.gr:nth-child(even){background:#f7f8fb}
+.gr.hd{background:#293352!important;color:#FAF9F7;font-size:15px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.gr.hd .num,.gr.hd div{font-size:15px!important;font-weight:700}
+.gr.sec{background:#e9ecf3!important;color:#293352;font-size:15px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.nm{color:#293352;font-weight:600}
+.lo{font-family:var(--font-display);font-weight:700;color:#293352}
+.pay{background:#293352;border-radius:14px;padding:14px 24px;color:#fff;font-size:26px;line-height:1.28;margin-bottom:10px;flex-shrink:0}.pay .l{font-size:15px;font-weight:700;letter-spacing:2px;color:#aab2c8;text-transform:uppercase;margin-bottom:2px}
+.tk{background:#efece7;border-left:5px solid #293352;border-radius:12px;padding:11px 20px;margin-bottom:10px;font-size:24px;line-height:1.28;color:#293352;font-weight:500;flex-shrink:0}.tk .l{font-size:15px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.sr{font-size:15px;color:#5b6478;line-height:1.35;margin-bottom:4px;flex-shrink:0}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
+.sr{text-align:center}.headline{font-size:54px}.num{font-size:25px}</style></head><body><div class="container"><div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content"><span class="pill">Everyday money</span><h1 class="headline"><span class="hl">How Much Rent You Can Afford</span><span class="hl">at Every Salary, and What a</span><span class="hl">Car Payment Does to It</span></h1><p class="framing">Monthly, from gross pay, by the 28/36 rule many lenders use.</p><div class="c2"><div class="gt"><div class="gr hd" style="grid-template-columns:1.1fr 1fr 1.15fr;height:40px;"><div>Salary</div><div class="num ">Max rent</div><div class="num ">With $400 debt</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$25,000</div><div class="num ">$583</div><div class="num red">$350</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$30,000</div><div class="num ">$700</div><div class="num red">$500</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$35,000</div><div class="num ">$817</div><div class="num red">$650</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$40,000</div><div class="num ">$933</div><div class="num red">$800</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$45,000</div><div class="num ">$1,050</div><div class="num red">$950</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$50,000</div><div class="num ">$1,167</div><div class="num red">$1,100</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$55,000</div><div class="num ">$1,283</div><div class="num red">$1,250</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$60,000</div><div class="num ">$1,400</div><div class="num ">$1,400</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$65,000</div><div class="num ">$1,517</div><div class="num ">$1,517</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$70,000</div><div class="num ">$1,633</div><div class="num ">$1,633</div></div></div><div class="gt"><div class="gr hd" style="grid-template-columns:1.1fr 1fr 1.15fr;height:40px;"><div>Salary</div><div class="num ">Max rent</div><div class="num ">With $400 debt</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$75,000</div><div class="num ">$1,750</div><div class="num ">$1,750</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$80,000</div><div class="num ">$1,867</div><div class="num ">$1,867</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$85,000</div><div class="num ">$1,983</div><div class="num ">$1,983</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$90,000</div><div class="num ">$2,100</div><div class="num ">$2,100</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$95,000</div><div class="num ">$2,217</div><div class="num ">$2,217</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$100,000</div><div class="num ">$2,333</div><div class="num ">$2,333</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$110,000</div><div class="num ">$2,567</div><div class="num ">$2,567</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$120,000</div><div class="num ">$2,800</div><div class="num ">$2,800</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$130,000</div><div class="num ">$3,033</div><div class="num ">$3,033</div></div><div class="gr " style="grid-template-columns:1.1fr 1fr 1.15fr;height:52px;"><div class="lo" style="font-size:26px">$150,000</div><div class="num ">$3,500</div><div class="num ">$3,500</div></div></div></div><div class="pay"><div class="l">Where debt starts to bite</div>Below $60,000, a $400 payment pushes your rent limit down. At $40,000 it drops from $933 to $800. At $60,000 and up, both fit.</div><div class="tk"><div class="l">How the rule works</div>Housing stays at or under 28% of gross pay, and housing plus debt payments at or under 36%. It is a ceiling, not a goal. Utilities, child care, and savings come out of what is left.</div><p class="sr">Math: salary x 28% / 12, or salary x 36% / 12 minus $400, whichever is lower. Red = lowered by the debt.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>

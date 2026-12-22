@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>7 Things to Ask a Company's Chatbot Before You Pay Full Price</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 40px 0 40px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:10px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:10px 16px 6px;}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:2px;}
+.ch b{font-family:var(--font-display);font-size:30px;color:var(--navy);}
+.ch span{font-size:14px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;}
+.card.new .ch{border-color:var(--red);}
+.card.new .ch b{color:var(--red);}
+.card.used .ch{border-color:var(--blue);}
+.card.used .ch b{color:var(--blue);}
+.r{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--hairline);}
+.r:first-of-type{border-top:none;}
+.r .n{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--slate);width:24px;flex-shrink:0;text-align:right;line-height:1.25;}
+.r .t{font-size:22px;color:var(--ink-soft);line-height:1.18;}
+.r .t b{display:block;}
+.r .t b{color:var(--navy);font-weight:700;}
+.test{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:9px 18px;margin-bottom:6px;}
+.test .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.test .x{font-size:22px;color:var(--navy);line-height:1.28;}
+.src{font-size:15px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:2px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+
+
+.b{color:var(--navy);font-weight:700}.red{color:#A51C30!important}.blu{color:#3e74b4!important}
+.gt{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:0 1px 2px rgba(41,51,82,.05),0 10px 26px rgba(41,51,82,.07);overflow:hidden;flex-shrink:0;margin-bottom:12px}
+.gr{display:grid;align-items:center;border-top:1px solid #ebe8e2;padding:0 16px;column-gap:12px;font-size:22px;color:var(--ink-soft);line-height:1.2}
+.gr:first-child{border-top:none}.gr:nth-child(even){background:#f7f8fb}
+.gr.hd{background:#293352!important;color:#FAF9F7;font-size:15px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.gr.hd .num,.gr.hd div{font-size:15px!important;font-weight:700}
+.gr.sec{background:#e9ecf3!important;color:#293352;font-size:15px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.nm{color:#293352;font-weight:600}
+.lo{font-family:var(--font-display);font-weight:700;color:#293352}
+.pay{background:#293352;border-radius:14px;padding:14px 24px;color:#fff;font-size:26px;line-height:1.28;margin-bottom:10px;flex-shrink:0}.pay .l{font-size:15px;font-weight:700;letter-spacing:2px;color:#aab2c8;text-transform:uppercase;margin-bottom:2px}
+.tk{background:#efece7;border-left:5px solid #293352;border-radius:12px;padding:11px 20px;margin-bottom:10px;font-size:24px;line-height:1.28;color:#293352;font-weight:500;flex-shrink:0}.tk .l{font-size:15px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+.sr{font-size:15px;color:#5b6478;line-height:1.35;margin-bottom:4px;flex-shrink:0}
+.c2{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
+.sr{text-align:center}.headline{font-size:58px}</style></head><body><div class="container"><div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content"><span class="pill">Everyday money</span><h1 class="headline" style="font-size:56px"><span class="hl">7 Things to Ask a Company's</span><span class="hl">Chatbot Before You Pay Full Price</span></h1><p class="framing">It takes a minute, and a no costs you nothing.</p><div class="gt"><div class="gr sec" style="grid-template-columns:1fr;height:32px;"><div>Before you buy</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">1</div><div><div class="lo" style="font-size:28px;line-height:1.14">"What promo codes work right now?"</div>Ask even if you already searched for one.</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">2</div><div><div class="lo" style="font-size:28px;line-height:1.14">"Is there a first-order discount?"</div>Often tied to an email sign-up.</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">3</div><div><div class="lo" style="font-size:28px;line-height:1.14">"Can you waive shipping?"</div>Ask what cart total makes it free, too.</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">4</div><div><div class="lo" style="font-size:28px;line-height:1.14">"Will you match this price?"</div>Paste the link to the lower one.</div></div><div class="gr sec" style="grid-template-columns:1fr;height:32px;"><div>On a bill or subscription</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">5</div><div><div class="lo" style="font-size:28px;line-height:1.14">"I am thinking of canceling. What can you offer?"</div>Say cost is the reason. Only say it if you would leave.</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">6</div><div><div class="lo" style="font-size:28px;line-height:1.14">"Can you refund the last charge?"</div>Works best right after a renewal you did not use.</div></div><div class="gr " style="grid-template-columns:54px 1fr;height:86px;"><div class="lo red" style="font-size:38px">7</div><div><div class="lo" style="font-size:28px;line-height:1.14">"My order arrived late. What can you do?"</div>State what went wrong and what would fix it.</div></div></div><div class="pay"><div class="l">Get it in writing</div>Screenshot the offer before you close the chat. If the bill does not match, that is your proof.</div><div class="tk"><div class="l">What not to type</div>A full card number, a password, or a Social Security number. A real company chat does not need them for a discount.</div><p class="sr">General shopping advice. Policies vary by company, and none has to say yes.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>
