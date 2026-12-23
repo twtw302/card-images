@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Your Car Insurance vs. a Lawsuit, and 8 Rules That Protect Your Savings</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--soft-fill:#efece7;--ink-wash:#e9ecf3;--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:26px 48px 0 48px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.headline{font-family:var(--font-display);font-size:64px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.6px;margin:0 0 12px -3px}
+.headline .hl{display:block;white-space:nowrap}
+.framing{font-size:24px;font-weight:500;color:var(--ink-soft);line-height:1.3;margin-bottom:10px}
+.framing b{color:var(--navy)}
+.card{flex-shrink:0;background:#fff;border:1px solid var(--hairline);border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);overflow:hidden}
+.th{background:var(--navy);color:var(--cream);font-size:15px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding-top:9px;padding-bottom:9px}
+.n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:21px;display:flex;align-items:center;justify-content:center}
+.fn{font-size:15px;color:var(--slate);line-height:1.32;margin:9px 4px 8px}
+.takeaway{flex-shrink:0;position:relative;background:var(--soft-fill);border-radius:12px;padding:12px 24px 12px 32px;margin-bottom:6px}
+.takeaway::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:5px;border-radius:99px;background:var(--navy)}
+.takeaway-label{font-size:16px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.4px;margin-bottom:3px}
+.takeaway-text{font-size:24px;font-weight:500;color:var(--navy);line-height:1.28}
+
+
+.headline{font-size:53px;margin-bottom:10px;line-height:1.04;letter-spacing:-1.4px}
+.sec{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:1.3px;text-transform:uppercase;margin:0 0 7px 4px}
+.sec em{font-style:normal;color:var(--slate);font-weight:600;letter-spacing:1.3px;font-size:17px}
+.tbl{margin-bottom:12px}
+.tr{display:flex;align-items:center;padding:3px 24px;border-top:1px solid var(--hairline);font-size:23px;color:var(--ink-soft)}
+.tr:nth-child(even){background:#f7f8fb}
+.tr.th{border-top:none;font-size:16px;color:var(--cream);letter-spacing:1.2px}
+.tr .a{flex:1;font-weight:600;color:var(--navy)}
+.tr .c{width:250px;text-align:right;font-family:var(--font-display);font-weight:700;font-size:28px;color:var(--navy)}
+.tr.th .c{font-family:var(--font-body);font-size:16px;color:var(--cream)}
+.tr.lo .c{color:var(--red)}
+.tr .c small{font-family:var(--font-body);font-size:22px;font-weight:600;color:var(--slate)}
+.rules{padding:4px 0}
+.ru{display:flex;gap:16px;align-items:flex-start;padding:5px 22px;border-top:1px solid var(--hairline)}
+.ru:first-child{border-top:none}
+.ru .n{flex-shrink:0;width:36px;height:36px;font-size:19px;margin-top:1px}
+.ru p{font-size:22px;line-height:1.24;color:var(--ink-soft)}
+.ru p b{color:var(--navy)}
+.ru.red .n{background:var(--red)}
+.ru.red p b{color:var(--red)}
+.takeaway{margin-top:12px;padding-top:10px;padding-bottom:10px}
+.fn{margin:4px 4px 6px;font-size:15px}
+</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">The Ways To Wealth</span><span class="top-bar-hashtag">PROTECTING SAVINGS</span></div>
+<main class="content"><h1 class="headline"><span class="hl">Your Car Insurance vs. a Lawsuit,</span><span class="hl">and 8 Rules That Protect Your Savings</span></h1>
+<div class="sec">The least your state makes you carry <em>(bodily injury liability, four examples)</em></div>
+<div class="card tbl"><div class="tr th"><span class="a" style="color:var(--cream)">State</span><span class="c">One person hurt</span><span class="c">Whole accident</span></div>
+<div class="tr"><span class="a">California</span><span class="c">$30,000</span><span class="c">$60,000</span></div>
+<div class="tr"><span class="a">Texas</span><span class="c">$30,000</span><span class="c">$60,000</span></div>
+<div class="tr"><span class="a">New York</span><span class="c">$25,000</span><span class="c">$50,000</span></div>
+<div class="tr lo"><span class="a">Florida</span><span class="c">$0</span><span class="c"><small>none required</small></span></div></div>
+<div class="sec">What a judgment can reach, and what shields it</div>
+<div class="card rules">
+<div class="ru red"><span class="n">1</span><p><b>Your limit is all your insurer pays.</b> A judgment above it is yours, and your state's law decides how much of your savings, home, or wages it can reach.</p></div>
+<div class="ru"><span class="n">2</span><p><b>401(k)s and other employer plans</b> are shielded by federal law, except for divorce orders and federal claims such as an IRS levy.</p></div>
+<div class="ru"><span class="n">3</span><p><b>IRAs outside bankruptcy</b> are protected by your state's law, and the protection differs from state to state.</p></div>
+<div class="ru"><span class="n">4</span><p><b>IRAs in bankruptcy</b> are protected up to $1,711,975. Money rolled in from a 401(k) doesn't count toward the cap.</p></div>
+<div class="ru"><span class="n">5</span><p><b>Inherited IRAs</b> are not retirement funds under federal bankruptcy law, so they lose that protection.</p></div>
+<div class="ru"><span class="n">6</span><p><b>An umbrella policy</b> adds liability coverage above your auto and home limits. The insurer usually sets the limits you must carry under it.</p></div>
+<div class="ru"><span class="n">7</span><p><b>Uninsured motorist coverage</b> pays for your injuries when the driver who hit you has no insurance or too little.</p></div>
+<div class="ru"><span class="n">8</span><p><b>Collision pays at most the car's value</b>, minus your deductible. On an old car, compare that with what the coverage costs each year.</p></div>
+</div>
+<div class="takeaway"><div class="takeaway-label">The step</div><div class="takeaway-text">Set your liability limits high enough to cover what a lawsuit could reach, and price an umbrella once savings sit outside a 401(k).</div></div>
+<p class="fn">Florida requires $10,000 of personal injury protection and $10,000 of property damage liability. Sources: Cal. DOI; Texas OPIC; NY DMV; FLHSMV; 29 U.S.C. 1056(d); 11 U.S.C. 522(n), 90 FR 8941; Clark v. Rameker (2014). Checked Dec. 23, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span><span class="footer-div">|</span><span class="footer-text">R.J. Weiss, CFP<sup>&reg;</sup></span></div>
+<div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

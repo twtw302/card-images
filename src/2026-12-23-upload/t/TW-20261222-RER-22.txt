@@ -1,0 +1,27 @@
+⚖️ A revocable trust only skips probate for the assets you actually put into it, so the trust document alone does nothing for anything you leave out. This version covers 10 common assets instead of 8, with the catch for each, including the mortgage rule on your house and your spouse's signature on a 401(k).
+
+Real estate, taxable brokerage accounts, and business interests are the usual ones to retitle. Left in your name alone, with no TOD form where the law allows one, they go through probate.
+
+Your home goes in with a new deed naming you as trustee. That is not a sale, so there is no capital gains tax on the move, and the home still gets the step-up in basis at death. For a home with 1 to 4 units, federal law bars the lender from calling the mortgage because you moved it into a trust where you stay a beneficiary.
+
+Bank accounts and cars can go either way. A payable-on-death form on a bank account works, but if it names people instead of the trust, the money goes straight to them and skips whatever the trust says.
+
+Retirement accounts, life insurance, and HSAs usually stay out, because they already pass by beneficiary designation to the people you name. An IRA can't be owned by a trust while you're alive. In a 401(k), naming anyone other than your spouse generally needs your spouse's written consent.
+
+An HSA left to your spouse simply becomes your spouse's HSA. Left to anyone else, it stops being an HSA on the date of death and the full value is taxable income to that person that year.
+
+Naming a trust as the beneficiary of an IRA can make sense for minor, special-needs, or spendthrift heirs, but it needs careful drafting, since income left inside the trust hits the top 37% federal bracket above $16,500 in 2027.
+
+That same revocable trust does not shield the home from Medicaid. Federal law counts what's in a revocable trust as yours, and protection usually takes a properly drafted irrevocable trust and the five-year lookback.
+
+A pour-over will only works as a backup, since it sweeps leftover assets into the trust after probate rather than keeping them out of it.
+
+The simplest mistake to avoid is setting up the trust and then never retitling anything into it.
+
+#thewaystowealthestate
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.

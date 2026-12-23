@@ -1,0 +1,106 @@
+{
+ "TW-20261223-RER-08": {
+  "d": "2026-12-24",
+  "t": "20:01",
+  "ig": "",
+  "hex": "0b5903ca87c31cfd",
+  "txt": "sha256:f54153a7eaf9b60525137a996dde2d1a3436400e0c5ffc03c45cd7eb6d7b747c:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261223-RER-08.txt",
+  "igtxt": ""
+ },
+ "TW-20261222-RER-20": {
+  "d": "2026-12-24",
+  "t": "21:47",
+  "ig": "22:17",
+  "hex": "a3bcd8540b162430",
+  "txt": "sha256:3036bcb48f8c80bf336b3c825677cc0efb60d9398d2a088e97cad6beb84804db:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261222-RER-20.txt",
+  "igtxt": "sha256:e16fbe17d111e2d35d98fc242dc322a72c75d49ecc7eeea8d38ef91628426f22:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261222-RER-20.ig.txt"
+ },
+ "TW-20261223-RER-01": {
+  "d": "2026-12-25",
+  "t": "12:04",
+  "ig": "",
+  "hex": "7f17e492469045cc",
+  "txt": "sha256:fe7496aed3d34347bb4f9282412afc9a47f6da5fdd51c03e323f794980aa8ec8:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261223-RER-01.txt",
+  "igtxt": ""
+ },
+ "TW-20261223-RER-05": {
+  "d": "2026-12-28",
+  "t": "11:11",
+  "ig": "11:41",
+  "hex": "0a2575048e72d787",
+  "txt": "sha256:1bb702a8378ad4d4053eb17a7385dd0951b65417d00275cae41c94b99646265e:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261223-RER-05.txt",
+  "igtxt": "sha256:be3d433934eeee845c8a1c9a20a35c80e95b346b88fd393fbbd2b86de6be1610:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261223-RER-05.ig.txt"
+ },
+ "RJ-20261222-CHT-POINTS12": {
+  "d": "2026-12-28",
+  "t": "16:55",
+  "ig": "",
+  "hex": "85e69348eebe667b",
+  "txt": "sha256:788188bdfd9abbd7a50ef0ca5bce35a84d6d87560365bb6a45bf9af2bbe364cb:/home/claude/card-images/src/2026-12-23-upload/t/RJ-20261222-CHT-POINTS12.txt",
+  "igtxt": ""
+ },
+ "RJ-20261223-RER-02": {
+  "d": "2026-12-28",
+  "t": "21:20",
+  "ig": "21:50",
+  "hex": "623697d529a58ba0",
+  "txt": "sha256:224dd6dc7db8b576bd00d188f5654cf84a02f09bf85a2d8e79c5786bed01b477:/home/claude/card-images/src/2026-12-23-upload/t/RJ-20261223-RER-02.txt",
+  "igtxt": "sha256:be352967805e8c94c0229b5ecd53cdc43bc9309deef4d4f7696852a5af631cbd:/home/claude/card-images/src/2026-12-23-upload/t/RJ-20261223-RER-02.ig.txt"
+ },
+ "RJ-20261222-RER-04": {
+  "d": "2026-12-29",
+  "t": "14:16",
+  "ig": "15:16",
+  "hex": "69579b9e8a85f6e8",
+  "txt": "sha256:d3b019bfcd15b775128db255a8b1e94e8d40e763fe76502553395f2162055ae1:/home/claude/card-images/src/2026-12-23-upload/t/RJ-20261222-RER-04.txt",
+  "igtxt": "sha256:c7b972b4bb08bb23d3c1782908d1fc3e96eb5d4ebadc278e283be215afd59828:/home/claude/card-images/src/2026-12-23-upload/t/RJ-20261222-RER-04.ig.txt"
+ },
+ "TW-20261222-RER-21": {
+  "d": "2026-12-30",
+  "t": "13:50",
+  "ig": "",
+  "hex": "ac624314631e3d8f",
+  "txt": "sha256:2f7f4c8852ccb90ecd1b5f467cbc721b66f4d7042bbc1017cbd9f1374852a611:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261222-RER-21.txt",
+  "igtxt": ""
+ },
+ "TW-20261223-RER-04": {
+  "d": "2026-12-31",
+  "t": "12:57",
+  "ig": "",
+  "hex": "ffc9ac5127ca05ab",
+  "txt": "sha256:64dca096e0deabc893016de827b9f22117527377f1efb1dbc97dbbafd2ca7c33:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261223-RER-04.txt",
+  "igtxt": ""
+ },
+ "RJ-20261223-CHT-INVOP13": {
+  "d": "2027-01-02",
+  "t": "16:55",
+  "ig": "",
+  "hex": "774811249e896031",
+  "txt": "sha256:c2b7df5c27452f683a62167d98aa65408df7a55ae34621ddd1096c289c66bfa7:/home/claude/card-images/src/2026-12-23-upload/t/RJ-20261223-CHT-INVOP13.txt",
+  "igtxt": ""
+ },
+ "TW-20261222-RER-23": {
+  "d": "2027-01-04",
+  "t": "19:08",
+  "ig": "",
+  "hex": "9ef4023de9170a26",
+  "txt": "sha256:dc59ba81f172ff15f7198b1d442a96e147bd2eae989554eb682cc2bf3c7d7541:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261222-RER-23.txt",
+  "igtxt": ""
+ },
+ "TW-20261223-RER-02": {
+  "d": "2027-01-05",
+  "t": "09:25",
+  "ig": "",
+  "hex": "e6da83d04ca71812",
+  "txt": "sha256:6cc97d4fdc86a459d55745c75915eba836f4196e369d7a3f11edf0bc2d1f0277:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261223-RER-02.txt",
+  "igtxt": ""
+ },
+ "TW-20261222-RER-22": {
+  "d": "2027-01-08",
+  "t": "15:36",
+  "ig": "",
+  "hex": "add249f4d953d94e",
+  "txt": "sha256:f561e2dabf31f4e3f0cd46ee9d5d2937a83f858fa48a9e4e38131deae4e3670a:/home/claude/card-images/src/2026-12-23-upload/t/TW-20261222-RER-22.txt",
+  "igtxt": ""
+ }
+}
