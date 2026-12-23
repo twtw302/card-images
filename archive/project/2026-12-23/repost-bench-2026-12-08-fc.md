@@ -1,0 +1,23 @@
+# Bench update, Dec 8 11:03 AM fact-check. Read with claude/repost-bench-2026-12-08.md and -runb.md.
+READY (passed today; earliest date):
+TW-20261207-RER-12 S&P 500 $100 a month birth year (PASS WITH FIX; Dec 8, must run by Dec 10)
+TW-20261207-RER-14 Least down payment by loan type (PASS WITH FIX; Dec 9)
+TW-20261207-RER-16 Does Social Security pay back (PASS WITH FIX; Dec 9)
+TW-20261207-RER-17 Medicare 10 surgeries (PASS; Dec 14)
+TW-20261207-RER-18 $1 million IRA after tax (PASS; Dec 14)
+TW-20261208-RER-01 Withdrawal rate heat table (PASS WITH FIX; Dec 16)
+TW-20261207-RER-13 Stocks lost money by years held (PASS; Dec 17)
+TW-20261208-RER-06 Year of work vs year retired (PASS; Dec 18)
+TW-20261208-RER-03 Best day to retire (PASS; Dec 19)
+TW-20261208-RER-05 Medicare vs Medicaid (PASS; Dec 19)
+TW-20261208-RER-07 Four birthdays (PASS; Dec 19)
+TW-20261208-RER-02 12 rules too late (PASS WITH FIX; Dec 20)
+TW-20261208-RER-04 Kids inherit tax-free (PASS; Dec 20)
+TW-20261208-RER-08 14 documents first 21 days (PASS; Dec 20)
+RJ-20261207-RER-09 Cash at home (PASS; Dec 8)
+RJ-20261206-RER-08 Convenience stores ACSI (PASS WITH FIX; prior HOLD cleared)
+RJ-20261208-RER-04 Password length (PASS WITH FIX; Dec 19)
+RJ-20261208-RER-06 28 home projects (PASS; Dec 19)
+RJ-20261208-RER-05 10 employee rights (PASS WITH FIX; Dec 25, moved from Dec 18)
+RJ-20261208-RER-03 13 luxuries (PASS; Dec 25)
+HOLD: RJ-20261208-RER-02 hotel senior rates; RJ-20261208-RER-07 lap child; RJ-20261207-RER-01, -03, -07; TW-20261206-RER-07.
