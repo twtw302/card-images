@@ -1,5 +1,5 @@
 # Chat captions, Dec 23, 2026: trusted contact
-Card ID: TW-20261223-CHT-TRUSTC | Promise key: family-brokerage-trusted-contact-who-and-how | Page: TWTW | HTML: twtw-cht-who-your-brokerage-calls-2026-12-23.html | IG: YES (account security with the step on the card) | CHAT; WHO-AND; RESTRICTED CATEGORY | Status: BUILT, waiting for R.J.'s choice | Earliest date: next open slot (the Nov 12 trusted contact card is 41 days back)
+Card ID: TW-20261223-CHT-TRUSTC | Promise key: family-brokerage-trusted-contact-who-and-how | Page: TWTW | HTML: twtw-cht-who-your-brokerage-calls-2026-12-23.html | IG: YES (account security with the step on the card) | CHAT; WHO-AND; RESTRICTED CATEGORY | Status: SCHEDULED Dec 25, 2026 (Facebook 8:01 PM Chicago, Buffer 6b2c37e43bd26f9f13fad048; Instagram 8:53 PM, Buffer 6b2c3805a67e7d5caa4e1a68) | Earliest date: next open slot (the Nov 12 trusted contact card is 41 days back)
 Differs from the Nov 12 card (8,161 impressions): new headline, survey number as the hero, and a firm-by-firm lookup in place of the hold rules.
 
 CAPTION
@@ -41,14 +41,12 @@ Not on their own. Being named doesn't let them log in, and it doesn't give them 
 AUTHOR REPLY 2 (Can I use my spouse?)
 You can. If your spouse is already a joint owner, though, the firm can call them anyway. Naming an adult child, a sibling, or a close friend gives it one more person to try. Fidelity and Schwab both let you name two.
 
-IG CAPTION (2176 characters)
+IG CAPTION (2075 characters)
 📞 Your brokerage account has a spot for one more name, and it isn't your beneficiary. It's the person the firm can call when something looks wrong and you don't pick up.
 
 It's called a trusted contact. In a 2024 FINRA Foundation survey of people who invest outside their retirement accounts, 53% said they hadn't named one.
 
 Say you're in the hospital, and someone tries to move $40,000 out of your IRA. The firm calls you and gets voicemail. With a trusted contact on file, it can call your daughter, learn you've been in surgery since morning, and take a harder look at that transfer. The firm isn't required to call anyone, but this gives it someone to try.
-
-It can also call that person if your phone number is out of date or it's worried about your health.
 
 Pick someone who knows what's normal for you and answers the phone. Schwab suggests not using someone who already has authority on the account, such as your advisor. If that person turns out to be the problem, you'd want somebody else getting the call.
 
