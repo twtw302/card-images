@@ -1,5 +1,5 @@
 # Chat captions, Dec 23, 2026: 13 money lessons for parents
-Card ID: TW-20261223-CHT-PARENTS13 | Promise key: voice-parent-money-lessons-13 | Page: TWTW | HTML: claude/twtw-cht-13-money-lessons-parents-2026-12-23.html | IG: YES (family money, dollar figures, any-age parents) | CHAT; headline picked by R.J.: 13 Money Lessons for Parents From a CFP® Professional and Dad of Three | Status: BUILT, waiting for R.J.'s choice (1:30 route by default) | Earliest date: 2027-01-04 (7 days after the Dec 28 Trump Accounts vs. 529 card; the Dec 30 Trump Account list is the nearest list card)
+Card ID: TW-20261223-CHT-PARENTS13 | Promise key: voice-parent-money-lessons-13 | Page: TWTW | HTML: claude/twtw-cht-13-money-lessons-parents-2026-12-23.html | IG: YES (family money, dollar figures, any-age parents) | CHAT; headline picked by R.J.: 13 Money Lessons for Parents From a CFP® Professional and Dad of Three | Status: SCHEDULED, Facebook 6b2c33612880381f191184b4 (Jan 4, 12:57 PM CT), Instagram 6b2c33613503cc1080c79b67 (Jan 4, 6:31 PM CT); waiting for the Dec 24 11:03 AM fact-check | Earliest date: 2027-01-04 (7 days after the Dec 28 Trump Accounts vs. 529 card; the Dec 30 Trump Account list is the nearest list card)
 Source: R.J.'s table of 13 takes, pasted in chat Dec 23, 2026. Take 4 reworded so it fits his own use of 529s.
 
 CAPTION
