@@ -298,3 +298,20 @@ R.J. Weiss page:
 - 12-30 The Average Dealer Doc Fee in All 50 States, and Who Caps It
 - 01-06 16 Store-Brand Foods, and the Name-Brand Company Behind Each
 - 01-21 Costco Price Tags, and What Every Code Means
+
+### Added December 23, The Ways To Wealth
+- 12-24 Your Car Insurance vs. a Lawsuit, and 8 Rules That Protect Your Savings
+- 12-24 15-Year vs. 30-Year Mortgage, and When Your Payment Turns to Principal
+- 12-25 Your Roth 401(k) No Longer Has RMDs, and 3 More Rules for 2027
+- 12-28 The $2,200 Child Tax Credit on Your 2026 Taxes, and the 8 Tests to Qualify
+- 12-30 12 Things You Can Do in my Social Security, Before and After You Claim
+- 12-31 What Original Medicare Leaves You Paying in 2027, and 2 Ways to Cover It
+- 01-04 When a Spouse Dies, These 13 Money Deadlines Follow
+- 01-05 Spousal vs. Survivor Benefits, and the One That Lets You Switch at 70
+- 01-08 What Goes in Your Revocable Trust, and What Stays Out
+
+### Added December 23, R.J. Weiss page
+- 12-28 12 Travel Rewards Changes Coming in 2027
+- 12-28 Join the Do Not Call Registry Once, and 6 Calls It Still Won't Stop
+- 12-29 Amazon Stopped Mixing Sellers' Stock, and 7 Ways to Check What You Buy
+- 01-02 13 Opinions I Have On Investing
