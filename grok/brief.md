@@ -315,3 +315,27 @@ R.J. Weiss page:
 - 12-28 Join the Do Not Call Registry Once, and 6 Calls It Still Won't Stop
 - 12-29 Amazon Stopped Mixing Sellers' Stock, and 7 Ways to Check What You Buy
 - 01-02 13 Opinions I Have On Investing
+
+### Added December 23, chat batch of 20, The Ways To Wealth
+- 12-27 5 Birthdays That Change Your Health Insurance, and What to Do at Each
+- 12-25 18, 21, or 25, and When Your State Hands a Child the Account
+- 12-28 What Medicare Really Costs a Couple Turning 65 in 2027
+- 12-25 Your Yearly Tax on a $30,000 Car, by State
+- 12-30 How Many Years of Care You May Need After 65, Men vs. Women
+- 12-31 4 Questions to Ask a New Doctor When You're on Medicare
+- 01-01 Trump Accounts for Divorced Parents, 7 Things to Know
+- 12-29 JTWROS vs. TEN COM, and Who Inherits Your Joint Account
+- 01-02 What Is Medigap? 10 Things to Know Before You Turn 65
+- 12-31 Do You Need a Trust, a Will, or Both?
+- 12-29 4 Tests to Be Paid to Stay Home With Your Kids, and Where the Rule Stands
+
+### Added December 23, chat batch of 20, R.J. Weiss page
+- 12-29 Got Jewelry for Christmas? 4 Steps to Insure It Before You Wear It Out
+- 12-29 Does a Spouse's Bad Credit Score Affect Yours?
+- 12-30 Zelle vs. Venmo vs. PayPal vs. Cash App, and Which Protects Your Money
+- 12-30 What Happens if the Appraisal Comes in Below the Sale Price?
+- 12-30 Does the IRS Pay Interest on a Late Refund?
+- 12-31 What Your Wedding Cost, and the Divorce Risk Linked to It
+- 12-31 Is a State Income Tax Refund Taxable on Your Federal Return?
+- 01-01 Can You Deduct a Loss on a Hobby or Collection?
+- 01-02 Can You Still Negotiate Mortgage Terms at Closing?
