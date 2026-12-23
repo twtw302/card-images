@@ -1,0 +1,25 @@
+🧾 Got a state tax refund this year? If you took the standard deduction on your last federal return, you don't owe federal tax on it, even when a 1099-G shows up.
+
+The rule is about undoing a deduction. If you wrote off state income tax and then got some of it back, the IRS wants the part that saved you money.
+
+Say you're single and got a $2,000 refund of your 2025 state tax. You itemized $17,000 that year, and the standard deduction was $15,750. Itemizing beat it by $1,250, so generally $1,250 of the refund is taxable and the other $750 isn't. It can be less if you could have deducted sales tax instead.
+
+Two more cases come out in your favor.
+
+If you itemized but chose to deduct sales tax instead of income tax, your state income tax refund generally isn't taxable.
+
+If your state and local taxes were over the federal cap, part of what you paid never got deducted. That can shrink the taxable amount, sometimes to zero.
+
+The 1099-G only reports what the state sent you. It doesn't know how you filed, and it doesn't mean you owe anything. States have to provide it by about February 1, and some only post it online.
+
+Before you type that number into your tax software, pull last year's return. If there's no Schedule A, you're done. If there is, enter last year's figures and let the software run the worksheet, because the full refund isn't always the right answer.
+
+One more: money you asked your state to apply to next year's tax still counts as a refund you received.
+
+#thewaystowealthsavings
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.

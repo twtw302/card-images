@@ -1,0 +1,182 @@
+{
+ "TW-20261223-CHT-HEALTHAGES": {
+  "d": "2026-12-27",
+  "t": "13:50",
+  "ig": "",
+  "hex": "053ed028cb46c57f",
+  "txt": "sha256:93caa90b515d0233df898fda0117bf98b4d8a005e016687f2e25cdb2105ee63d:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-HEALTHAGES.txt",
+  "igtxt": "",
+  "n": 2170
+ },
+ "TW-20261223-CHT-UTMAAGE": {
+  "d": "2026-12-25",
+  "t": "14:43",
+  "ig": "",
+  "hex": "48347494ec752475",
+  "txt": "sha256:d006dcd5cb34b08eaf6b8ec1f5805338dd1f1fbb8278821fb1dbf9f84bb7769d:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-UTMAAGE.txt",
+  "igtxt": "",
+  "n": 1964
+ },
+ "TW-20261223-CHT-MEDCOUPLE": {
+  "d": "2026-12-28",
+  "t": "13:50",
+  "ig": "",
+  "hex": "d102b66570783068",
+  "txt": "sha256:1ddc7284875b39c3cd9547a8c0bef956ac2e73e3c10f6508d72a47b4ae35fae5:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-MEDCOUPLE.txt",
+  "igtxt": "",
+  "n": 2114
+ },
+ "TW-20261223-CHT-CARTAX": {
+  "d": "2026-12-25",
+  "t": "18:15",
+  "ig": "18:45",
+  "hex": "1543f616ba537e3e",
+  "txt": "sha256:9ea71781d452efbd6fe125bb180fdc4d944f6dce92da802e6691757f12029a6e:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-CARTAX.txt",
+  "igtxt": "sha256:bee9bc3f1e262ef21136a02197ffa7e0360a5c845006b498ed057d276247e524:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-CARTAX.ig.txt",
+  "n": 2074
+ },
+ "TW-20261223-CHT-LTCYEARS": {
+  "d": "2026-12-30",
+  "t": "20:54",
+  "ig": "",
+  "hex": "d1985bd13af38120",
+  "txt": "sha256:7b765e024a11a3dffd864819bf0d3ba5f8be87898d4db3fd57150641b2cef1dd:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-LTCYEARS.txt",
+  "igtxt": "",
+  "n": 2029
+ },
+ "TW-20261223-CHT-DOCQ4": {
+  "d": "2026-12-31",
+  "t": "06:46",
+  "ig": "",
+  "hex": "f9b72268f3d3be04",
+  "txt": "sha256:5992f63873adb0613ecbd203659c260aac105a2cc04af5addb7f91f86f0b66f3:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-DOCQ4.txt",
+  "igtxt": "",
+  "n": 1990
+ },
+ "TW-20261223-CHT-TRUMPDIV": {
+  "d": "2027-01-01",
+  "t": "20:01",
+  "ig": "",
+  "hex": "0bcd7f9cbb5a1909",
+  "txt": "sha256:296f0d7b14c50ee7f44a64e1e47e530bd4690ffc255aaee5175017f073250736:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-CHT-TRUMPDIV.txt",
+  "igtxt": "",
+  "n": 2279
+ },
+ "TW-20261223-RER-JOINT": {
+  "d": "2026-12-29",
+  "t": "14:43",
+  "ig": "",
+  "hex": "94abbc758099a6d7",
+  "txt": "sha256:2365d06aeb853a31e1a92d324c799764dcc6173c05304fc60a7c64df337cadc4:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-RER-JOINT.txt",
+  "igtxt": "",
+  "n": 1895
+ },
+ "TW-20261223-RER-MEDIGAP": {
+  "d": "2027-01-02",
+  "t": "17:22",
+  "ig": "",
+  "hex": "29cba19da6464431",
+  "txt": "sha256:33c35f82fb77ef37c105e74a4d7934b00eb0c09e8d6edc18c4c410ff1be4233d:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-RER-MEDIGAP.txt",
+  "igtxt": "",
+  "n": 1953
+ },
+ "TW-20261223-RER-WILLTRUST": {
+  "d": "2026-12-31",
+  "t": "13:50",
+  "ig": "",
+  "hex": "49ea6eda25401707",
+  "txt": "sha256:472817268bc15ddad6d5c02794ad951321046ec7693389be54a3854d46155f4b:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-RER-WILLTRUST.txt",
+  "igtxt": "",
+  "n": 2009
+ },
+ "TW-20261223-RER-STAYHOME": {
+  "d": "2026-12-29",
+  "t": "05:00",
+  "ig": "",
+  "hex": "7f32e108f32c9476",
+  "txt": "sha256:b322cfee85139d0e1997fe03882a57799458aad77f641b1c59cb1a6d2986e388:/home/claude/card-images/src/2026-12-23-chat20/t/TW-20261223-RER-STAYHOME.txt",
+  "igtxt": "",
+  "n": 2023
+ },
+ "RJ-20261223-CHT-JEWELRY": {
+  "d": "2026-12-29",
+  "t": "07:12",
+  "ig": "07:42",
+  "hex": "267edd2a819b58e0",
+  "txt": "sha256:9eb3d9d15073dff7d4f269c63028b74141e2768452ad6864657353e6de327230:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-JEWELRY.txt",
+  "igtxt": "sha256:82ef8b7d0489f95be71b5e64827a3325565197f6c3ccbe5a23ccf4773dc44200:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-JEWELRY.ig.txt",
+  "n": 1940
+ },
+ "RJ-20261223-CHT-SPOUSECREDIT": {
+  "d": "2026-12-29",
+  "t": "08:58",
+  "ig": "09:28",
+  "hex": "df877b85423c0112",
+  "txt": "sha256:6e224979526a970945a2c197fe57708836f267f50fc49e51fd21ad248ab12503:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-SPOUSECREDIT.txt",
+  "igtxt": "sha256:0b5de8013f93924c77953228a553f790853fd400b81a6778a14209f57611e1c6:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-SPOUSECREDIT.ig.txt",
+  "n": 2100
+ },
+ "RJ-20261223-CHT-PAYAPPS": {
+  "d": "2026-12-30",
+  "t": "16:55",
+  "ig": "18:45",
+  "hex": "7a63227172ea28ee",
+  "txt": "sha256:2aa4783e53316f2d273bb9a5dc0eb5d5ddfaa918993735a9cb5399b71319dc79:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-PAYAPPS.txt",
+  "igtxt": "sha256:e463fa9d2b48f0eafabacd2b96212d557a6e525eac1d7d8c4825d9e2d2030aab:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-PAYAPPS.ig.txt",
+  "n": 2109
+ },
+ "RJ-20261223-CHT-APPRAISAL": {
+  "d": "2026-12-30",
+  "t": "18:41",
+  "ig": "",
+  "hex": "0610ff28d9e036ef",
+  "txt": "sha256:66ef1c39f1a8cf27890cbf9449a09ac8aecd746cbc258929edd6db4136a41b92:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-APPRAISAL.txt",
+  "igtxt": "",
+  "n": 2159
+ },
+ "RJ-20261223-CHT-IRSINTEREST": {
+  "d": "2026-12-30",
+  "t": "21:20",
+  "ig": "",
+  "hex": "3729fcde2f2aa95c",
+  "txt": "sha256:d654ff2961b165cc6c5591bf141eef65002aaa3cb26494cda5c54702bdabef46:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-IRSINTEREST.txt",
+  "igtxt": "",
+  "n": 1902
+ },
+ "RJ-20261223-RER-WEDDING": {
+  "d": "2026-12-31",
+  "t": "08:05",
+  "ig": "",
+  "hex": "dea149467cbd99c0",
+  "txt": "sha256:83b1c3cd704b21b74fb1898369d2680d9921af179929acc6a95a932087407781:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-RER-WEDDING.txt",
+  "igtxt": "",
+  "n": 2006
+ },
+ "RJ-20261223-CHT-STATEREFUND": {
+  "d": "2026-12-31",
+  "t": "16:55",
+  "ig": "",
+  "hex": "757d1431592ca733",
+  "txt": "sha256:581edac366c5fdc8b23b8405a18403ab0740e2af25abef12c2e39eb763e94487:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-STATEREFUND.txt",
+  "igtxt": "",
+  "n": 2081
+ },
+ "RJ-20261223-CHT-HOBBYLOSS": {
+  "d": "2027-01-01",
+  "t": "13:23",
+  "ig": "",
+  "hex": "c33809e15fcdbbb3",
+  "txt": "sha256:0f151bdc2257977cde95ecd6e2fcf9042de99004a34e97ac87289a9821b94873:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-HOBBYLOSS.txt",
+  "igtxt": "",
+  "n": 2118
+ },
+ "RJ-20261223-CHT-CLOSING": {
+  "d": "2027-01-02",
+  "t": "08:05",
+  "ig": "",
+  "hex": "53c40ee055ad8325",
+  "txt": "sha256:e41202134b245b6d24e81963bf42f5e9a42baa6b3cd82e7c751e2b1af9b72fcf:/home/claude/card-images/src/2026-12-23-chat20/t/RJ-20261223-CHT-CLOSING.txt",
+  "igtxt": "",
+  "n": 2115
+ }
+}
