@@ -356,3 +356,18 @@ R.J. Weiss page:
 - 01-03 6 Venmo and Cash App Settings to Change Before You Send Money
 - 01-03 Your Car May Share Your Driving Data, and 4 Settings to Turn It Off
 - 01-04 Who Can See Your Doorbell Camera Video (and 4 Settings That Keep It Yours)
+
+### Added December 24, 1:30 PM run, The Ways To Wealth
+- 01-03 Your State May Pay Your $209.40 Part B Premium in 2027, Through 3 Programs
+- 01-03 Can You Lock Your IRA Against Thieves?
+
+### Added December 24, 1:30 PM run, R.J. Weiss page
+- 01-03 7 Security Questions to Stop Answering Honestly
+- 01-04 6 Excuses Scammers Use to Get You to Click, and What to Do Instead
+- 01-07 Does Face ID Send Your Photo to Your Bank?
+- 01-09 When to Skip the "Unsubscribe" Link
+- 01-10 5 Reasons Your Brokerage Might Refuse to Reimburse You After Fraud
+- 01-11 If You Ask AI to Read One Email, What Else Can It See?
+- 01-12 Which Devices Belong on Guest Wi-Fi?
+- 01-14 If Someone Hacks Your Password Manager, Can They Read Your Passwords?
+- 01-14 13 Money Decisions to Make Before You Book a Wedding

@@ -8,7 +8,7 @@ def add(k,tag,body,ig=None): C[k]=dict(cap=end(body,tag),ig=end(ig,tag,True) if 
 w=open('../2026-12-23-c/rer-captions-2026-12-23-c.md').read()
 b=w[w.index('🏦'):]; b=b[:re.search(r'\n\n(P\.S\.|#thewaystowealth|R\.J\. Weiss)',b).start()]
 o='These limits go up each year, and the card will show the new ones once Medicare posts them.'; assert o in b
-add('TW-20261223-RER-09','medicare',b.replace(o,'These limits go up each year, so check Medicare.gov for the current figures when you apply.'))
+add('TW-20261223-RER-09','medicare',b.replace(o,"These limits go up each year, so check Medicare's website for the current figures when you apply."))
 w=open('../2026-12-23-chat-weddings/chat-captions-2026-12-23-weddings.md').read()
 b=w[w.index('📝'):]; b=b[:b.index('\n\n#thewaystowealthsavings')]
 o='the average rate banks charged on a two-year personal loan this fall'; assert o in b
