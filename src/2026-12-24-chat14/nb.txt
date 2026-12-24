@@ -1,0 +1,371 @@
+('2026-11-27T01:34:00.000Z', False, 'YVRaaFpXUmxNR0kyWWpRM1ptRXlOamd5TVRCaU9HTXpNdz09')
+('2027-01-02T00:15:00.000Z', False, 'YVRaaU1HTTNaakU1WmpObVlqWXlNREkxTmpWbU5HTXpZdz09')
+('2026-12-24T03:20:00.000Z', False, 'YVRaaU1qZ3pNakV4TlRRME5qRTVaVEUyTURNelkySTNNZz09')
+('2026-12-25T10:15:00.000Z', True, 'YVRaaU1qUTJNREExTVRrME5EY3lPV1E0T0RobFpHUmxPQT09')
+('2026-12-29T02:54:00.000Z', False, 'YVRaaU1EZzRZalF5WXpneE5qRTNOemszWkdSaE1EbGtZUT09')
+('2026-12-14T18:04:00.000Z', False, 'YVRaaU1EbGtaREJsWXpBeVkyRXdPVGc0WVdGa09EZGxNdz09')
+('2026-12-21T21:36:00.000Z', False, 'YVRaaU1UQTVZelE0TXpkaFpERXlNakZqWVRBNU9HWmhOZz09')
+('2026-11-29T13:39:00.000Z', False, 'YVRaaFpXTTNNamhrT0dVNE5UaGlNV1l3WldaallqRmpNZz09')
+('2026-12-11T01:34:00.000Z', False, 'YVRaaU1ERmtNV1l3T0dKa09EUmtOVGsyTmpBMk5HVmtOZz09')
+('2026-12-23T20:43:00.000Z', False, 'YVRaaFpqVmlOamszT1dNME5qRTRZamxoWmpObE9UZ3lPUT09')
+('2026-12-02T01:34:00.000Z', False, 'YVRaaFptSTBZVE5rTXpNNU0yVXdNbVptTVRBMlpqVmxZUT09')
+('2026-12-26T12:19:00.000Z', False, 'YVRaaU1XSXdNR1JrTmpJMU5UZzFZamhoTVdOaE1UazNOUT09')
+('2026-12-15T18:30:00.000Z', False, 'YVRaaU1URmpOalJtWW1NeE1UVXlNak16WXpjNU1qbGtaUT09')
+('2026-12-26T21:36:00.000Z', False, 'YVRaaU1XTTFNR1l6TkRrellUWTJNemxrTkRrd016RTJNdz09')
+('2026-12-29T11:53:00.000Z', True, 'YVRaaU1XVm1OV0V3TldZNE1UYzFNV1ZtWlRJM056RmtNdz09')
+('2026-12-29T09:31:00.000Z', False, 'YVRaaU1XTTFNR1kxWWpZMFltUTVZekJtTVdVeFpUTm1Zdz09')
+('2027-01-02T18:30:00.000Z', False, 'YVRaaU1HTTNaalZtTWpsak56Y3haVGN5TUdObU9UUTJZUT09')
+('2026-11-27T04:40:00.000Z', False, 'YVRaaFptUmhNamcwTldZek5UVTNNekppTVdReE1EQXpOUT09')
+('2026-12-03T11:53:00.000Z', False, 'YVRaaU1EWmxPVEl6WWpFMFltVm1ORFkxTWpNek56ZzNOZz09')
+('2027-01-02T00:15:00.000Z', False, 'YVRaaU1HTTNaakU1WmpObVlqWXlNREkxTmpWbU5HTXpZdz09')
+('2026-12-10T18:57:00.000Z', False, 'YVRaaU1EWmxPVFJqWkRCaFlXSXhNbU0xWlRReU5EVXdPUT09')
+('2026-12-06T13:39:00.000Z', False, 'YVRaaFpXTmxaR1V4WTJZNU9XVTFOelZsT1RCaVlXUTJOdz09')
+('2027-01-01T17:11:00.000Z', False, 'YVRaaU1UQTVOemMzT1dFMU9XRTROMkZpWWpKbU5EQXdaZz09')
+TW 2026-12-24 15 open: 03:31 04:15 05:00 05:53 06:46
+TW 2026-12-25 13 open: 06:46 12:04 12:57 13:50 16:29 20:54 21:47
+TW 2026-12-26 20 open:
+TW 2026-12-27 19 open: 12:04 14:43
+TW 2026-12-28 18 open: 05:00 09:25 16:29
+TW 2026-12-29 20 open:
+TW 2026-12-30 18 open: 15:36 21:47
+TW 2026-12-31 20 open:
+TW 2027-01-01 18 open: 05:00 12:04
+TW 2027-01-02 19 open: 16:29
+TW 2027-01-03 4 open: 03:31 04:15 05:00 05:53 06:46 09:25 11:11 12:57 13:50 15:36 16:29 18:15 19:08 20:01 20:54 21:47
+TW 2027-01-04 2 open: 04:15 05:00 05:53 06:46 07:39 09:25 11:11 12:04 13:50 14:43 15:36 16:29 17:22 18:15 19:08 20:01 20:54 21:47
+TW 2027-01-05 2 open: 03:31 04:15 05:00 05:53 06:46 09:25 11:11 12:04 12:57 13:50 14:43 15:36 16:29 18:15 19:08 20:01 20:54 21:47
+TW 2027-01-06 2 open: 03:31 04:15 05:00 05:53 06:46 09:25 11:11 12:04 13:50 14:43 15:36 16:29 17:22 18:15 19:08 20:01 20:54 21:47
+RJ 2026-12-24 11 open: 06:19 07:12
+RJ 2026-12-25 12 open: 07:12 13:23 16:55
+RJ 2026-12-26 12 open:
+RJ 2026-12-27 13 open:
+RJ 2026-12-28 12 open:
+RJ 2026-12-29 12 open:
+RJ 2026-12-30 11 open: 13:23
+RJ 2026-12-31 12 open:
+RJ 2027-01-01 12 open:
+RJ 2027-01-02 12 open:
+RJ 2027-01-03 5 open: 12:30 13:23 14:16 16:55 17:48 18:41 21:20
+RJ 2027-01-04 1 open: 06:19 07:12 08:05 08:58 13:23 14:16 16:55 17:48 18:41 19:34 21:20
+RJ 2027-01-05 1 open: 06:19 07:12 08:05 08:58 12:30 13:23 14:16 17:48 18:41 19:34 21:20
+RJ 2027-01-06 1 open: 06:19 07:12 08:05 08:58 12:30 13:23 14:16 17:48 18:41 19:34 21:20
+TW 24 12:04 When an Estate Goes to Probate. It happens when assets are titled only in t
+TW 24 12:57 7 rules for putting $200,000 in a grandchild's 529 in 2027: $20,000 times 2
+TW 24 14:00 Dark-mode post by R.J. Weiss, CFP, @TheWaysToWealth, on black. Text reads: 
+TW 24 14:43 How Far Your State's Tax Rank Moved Since 2020, and Why: each state's 2020 
+TW 24 15:36 Senior discounts by starting age. 55: Ross, Michaels, Walgreens, Denny's an
+TW 24 16:29 The 25 Richest Towns in America, and What the Average Household Makes. Cens
+TW 24 17:22 The 2026 Earned Income Credit, and Why You File Even if You Owe $0. Most yo
+TW 24 18:15 Who Gets the Full 2027 Federal Pension Raise, and Who Gets Less. CSRS retir
+TW 24 19:08 Screenshot of a December 22, 2026 post by unusual_whales: Americans earning
+TW 24 20:01 Minimum bodily injury coverage in four states: California and Texas $30,000
+TW 24 20:54 Table of the 10 highest- and 10 lowest-paid college majors at midcareer, wi
+TW 24 21:47 A $400,000 mortgage at Freddie Mac's December 17, 2026 average rates. 15-ye
+TW 25 03:31 Major SNAP Changes in 2026, and What's Ahead in 2027. In effect now: the wo
+TW 25 04:15 Roth or Pre-Tax for Your Next 401(k) Dollar, by Your 2027 Bracket
+TW 25 05:00 TAXES Every Change in the Big Beautiful Bill, and What It Means for Your 20
+TW 25 05:53 INCOME Where Your State Ranks on Median Household Income in 2025, All 50 St
+TW 25 07:39 Hey, just tons of gratitude for everyone who is working on Christmas Day. T
+TW 25 09:25 At 5 a.m. on Christmas Day in northern Illinois, sunrise is still more than
+TW 25 11:11 The 5 Christmas movies I make sure to rewatch every year, starting with my 
+TW 25 14:43 Table of the age a custodial account passes to the child in all 50 states a
+TW 25 15:36 Two large figures and a bar chart: one average Social Security retirement c
+TW 25 17:22 Three steps for a home inventory video: open your phone camera, say what ea
+TW 25 18:15 Yearly tax on a $30,000 car in the 26 states that tax a car's value, from V
+TW 25 19:08 Who Can Add Money to Your Child's Trump Account in 2027, and How Much. Pare
+TW 25 20:01 Who Your Brokerage Calls When It Can't Reach You (and How to Name Them). In
+TW 26 03:31 List of 8 money changes in your 60s with 2027 numbers, from the end of the 
+TW 26 04:15 The 5 Worst Things to Put in Your Will
+TW 26 05:00 6 Property Tax Breaks You Have to Apply For, and Who Qualifies for Each
+TW 26 05:53 Where to Put Your Money First in 2027. 1, one month of cash, then your full
+TW 26 06:46 Flying alone costs more on 1 in 3 American Airlines flights. American 33.5%
+TW 26 07:39 Ways To Wealth card titled Back to Work After Claiming Early: 5 Rules for 2
+TW 26 09:25 Card: a raise cannot push all your pay into a higher tax bracket. Single fi
+TW 26 11:11 All 50 states ranked by the share of owner-occupied homes with no mortgage 
+TW 26 12:04 Separating Fact From Fiction on Social Security Running Out in 2032
+TW 26 12:57 Who Pays for Your Dentures on Medicare, and How Much Is Left to You, using 
+TW 26 14:00 Dark-mode post by R.J. Weiss, CFP, @TheWaysToWealth, on black. Text reads: 
+TW 26 14:43 Bar chart of ages when Social Security retirement benefits started in 2025:
+TW 26 15:36 What I Would Do in the First 90 Days of Retirement, in three columns. Days 
+TW 26 16:29 6 Ways to Spend Down Under Medicaid's 5-Year Look-Back, and 5 Transfers It 
+TW 26 17:22 When $8,000 of CD Interest Raises Your Taxes on Social Security in 2027. Ca
+TW 26 18:15 How is your rent set in HUD Section 202 senior housing? Example under HUD's
+TW 26 19:08 WalletHub's 2026 ranking of the 20 lowest-scoring states for retirees, from
+TW 26 20:01 Your 2027 SALT Deduction Cap at Every Income, and Who Should Itemize. The c
+TW 26 20:54 Checklist of 7 things to check before your last day at work: final paycheck
+TW 26 21:47 Rent vs. Buy a $500,000 Home, and the Rent Where Buying Wins. A table by mo
+TW 27 03:31 Card titled 7 Signs You're Not Ready to Retire. Seven rows ordered by conse
+TW 27 04:15 Who Gets a State Child Tax Credit in 2026 (and How Much Your State Pays)
+TW 27 05:00 INSURANCE 12 Things Your Homeowners Policy May Not Cover, and What Does Sor
+TW 27 05:53 Average state and local government pension in all 50 states in 2025. Califo
+TW 27 06:46 Table comparing retiring on December 31 with retiring in the first week of 
+TW 27 07:39 Nasdaq-100 vs. S&P 500 rules for new companies. Nasdaq-100: 15 trading days
+TW 27 09:25 Lists of the richest person in 48 states grouped by how the money was made:
+TW 27 10:00 The best investing habit is often the one that runs without you.  A 401(k) 
+TW 27 11:11 3 States With Two Tax Breaks on Your IRA, and 3 With No Deduction. U.S. map
+TW 27 12:57 After a Parent Dies: 5 Official Searches for Debts and Accounts. Credit rep
+TW 27 13:50 5 birthdays that change your health insurance. 21: adult Marketplace pricin
+TW 27 15:36 8 things to do before you pay a hospital bill: ask for an itemized bill, lo
+TW 27 16:29 Your Full Retirement Age by Birth Year, and Its New Name
+TW 27 17:22 A Roth Conversion at 63 Sets Your Medicare Premium at 65. A $50,000 convers
+TW 27 18:15 Explainer on H.R. 10608, proposed legislation that is not law, which would 
+TW 27 19:08 4 Ways Financial Advisors Charge, and What Each One Costs You
+TW 27 20:01 Selling vs Gifting Your Home. A house bought for $150,000 and worth $650,00
+TW 27 20:54 Five things a will does not protect a family from: probate, a child's divor
+TW 27 21:47 MEDICAID Who Can Get Your Home Without a Medicaid Penalty (and How the Deed
+TW 28 03:31 Trump Accounts vs. 529 Plans for College Savings. One pays for school, the 
+TW 28 04:15 12 Things to Know About Your Estate Plan, No Matter Your Age. Four groups o
+TW 28 05:53 What an extra $100, $250, or $500 a month does to four mortgages. New $350,
+TW 28 06:46 When Your Spouse Dies, Who Pays Their Debt? Debt in their name alone: the e
+TW 28 07:39 7 money rules that aren't always true, and when each one breaks: wait until
+TW 28 10:00 Dark-mode post by R.J. Weiss, CFP, @TheWaysToWealth, on black. Text reads: 
+TW 28 11:11 The 2026 Child Tax Credit: $2,200 per child, up to $1,700 refundable, full 
+TW 28 12:04 TOD Deed vs. Lady Bird Deed vs. Revocable Trust, compared row by row: avail
+TW 28 12:57 Aid and Attendance maximums from December 1, 2026: $2,511 a month for a sin
+TW 28 13:50 What Medicare costs a couple turning 65 in 2027, a year for both: Part B pr
+TW 28 14:43 PROPERTY TAX Your State's Property Tax Rate in 2025, All 50 States Ranked T
+TW 28 15:36 Lender's vs. owner's title insurance. The lender's policy is usually requir
+TW 28 17:22 3 Problems Every Early Retiree Has to Solve Before 65. Health insurance: th
+TW 28 18:15 Taking over a parent's finances, and who is allowed to do what. A table com
+TW 28 19:08 Comparison of putting 20% down or 5% down on a $500,000 home at 7.15%, show
+TW 28 20:01 What Your $7,500 IRA and $25,500 401(k) Save You in Each 2027 Tax Bracket. 
+TW 28 20:54 Card titled When One Spouse Needs a Nursing Home: What the Other Keeps.
+TW 28 21:47 What You'd Owe on an IRA Withdrawal in 2027, From $20,000 to $150,000. Tabl
+TW 29 03:31 How Retirement Income Gets Taxed in 2026, for the return filed in 2027. Car
+TW 29 04:15 Table of Medicare's 2027 income surcharge tiers per person: single 2025 MAG
+TW 29 05:00 A proposed rule, not law. 4 tests to be paid to stay home with your kids: m
+TW 29 05:53 Life Expectancy Is 79 at Birth, Not at the Age You Are Now. Average age rea
+TW 29 06:46 TAXES HSA or Roth IRA, Your Answer Before 65 and After 65 Both grow tax-fre
+TW 29 07:39 Your 2027 Medicare drug costs, and the 4 things that changed: the yearly ou
+TW 29 09:25 Four scaled bars showing what a $120,000 household needs to retire in one i
+TW 29 11:11 5 Ways to Leave Your Kids More of Your IRA, and the 10-Year Rule They Face
+TW 29 12:04 7 Retirement Dates Every 1955 to 1975 Birthday Should Have Circled. A table
+TW 29 12:57 12 tax forms coming in 2027 and when each is due to you. Due February 1: W-
+TW 29 13:50 Can You Collect Two Social Security Checks?
+TW 29 14:43 Two sample statements for Robert and Linda Hale. JTWROS: Linda owns it all 
+TW 29 15:36 Gifting to Children Now vs. Leaving an Inheritance. Shares bought for $50,0
+TW 29 16:29 Table of average monthly Social Security retirement checks by age, with the
+TW 29 17:22 An IRA contribution usually arrives as cash, and at many firms it lands in 
+TW 29 18:15 You paid off your mortgage, and 5 steps to check the lien is gone: ask when
+TW 29 19:08 Four retirement rules of thumb with updates for 2027: 15% savings as a care
+TW 29 20:01 4 ways to pass a vehicle without probate, and the catch in each: name a ben
+TW 29 20:54 A 12-Month Checklist to Get Your Financial Life in Order. Twelve boxes, one
+TW 29 21:47 Why Tax Brackets Matter More After You Stop Working. Four lines one more do
+TW 30 03:31 10 Ways To Protect Your Assets From Nursing Home Costs. A private nursing h
+TW 30 04:15 What You Need Saved to Cover a $1,000-a-Month Gap in 2027, Roth vs. Pre-Tax
+TW 30 05:00 8 Ways to Get Your Income Under the 2027 Roth IRA Limit
+TW 30 05:53 Social Security at 62 vs. FRA: Same Benefit, Different Math. 2027 example, 
+TW 30 06:46 Last day to apply for a property tax break in all 50 states. Earliest: Indi
+TW 30 07:39 Over-the-Counter vs. Prescription Hearing Aids, and What Each Costs You. $2
+TW 30 09:25 A high dividend yield can look like extra income, but part of it is the sha
+TW 30 11:11 Table of average 30-year fixed mortgage rates for every year from 1971 to 2
+TW 30 12:04 5 Cliffs the Surviving Spouse Doesn't See Coming. Both spouses alive vs. su
+TW 30 12:57 Phone numbers for the State Health Insurance Assistance Program in all 50 s
+TW 30 13:50 12 things you can do in a my Social Security account. Before you collect: s
+TW 30 14:43 The Ways To Wealth retirement card. Headline, about half of people turning 
+TW 30 16:29 SOCIAL SECURITY How Much of Your Paycheck Social Security Replaces, at 4 Ea
+TW 30 17:22 Why Your First 8 Years of Retirement Cost the Most. Hypothetical $1 million
+TW 30 18:15 7 Times a Trump Account Is Useful, and 5 It Isn't. Useful when: 1 someone e
+TW 30 19:08 ESTATE What Happens When You Inherit a House The tax rule, your three optio
+TW 30 20:01 Side-by-side federal tax for a single filer age 67 with $85,000 of pension,
+TW 30 20:54 Bar chart of how long men and women turning 65 are projected to need care. 
+TW 31 03:31 A TOD Overrides Your Will. The beneficiary designation on the account wins,
+TW 31 04:15 INVESTING The Best Investment of the Past 54 Years, and the Worst Year for 
+TW 31 05:00 RMD rules before SECURE 2.0 and now. Roth 401(k)s, 403(b)s, 457(b)s and the
+TW 31 05:53 What You Keep From a $50,000 Withdrawal, by Account. A couple, both 62, in 
+TW 31 06:46 4 questions to ask a new doctor on Medicare. Are you taking new Medicare pa
+TW 31 07:39 Card titled Retire and Claim at 62 vs 67: The $230,900 Trade in One Table.
+TW 31 09:25 Still working at 65, and 4 Medicare decisions before your birthday month: f
+TW 31 11:11 2027 Numbers Everyone 62+ Should Know. A table by age: at 62, claiming cuts
+TW 31 12:04 7 Things to Check on Your 2027 Home Insurance Renewal Before You Pay: dwell
+TW 31 12:57 What Original Medicare leaves you paying in 2027: Part B premium $209.40 a 
+TW 31 13:50 Do you need a trust, a will, or both? A table by situation. Young children:
+TW 31 14:43 Six steps if Medicaid is your long-term care plan: know the $2,000 asset li
+TW 31 15:36 List of 7 simple mistakes that trigger an IRS letter, including leaving off
+TW 31 16:29 Who Pays More for Medicare After a Spouse Dies (and How to Plan). Medicare'
+TW 31 17:22 The get-your-affairs-in-order checklist, and when each paper works. While a
+TW 31 18:15 Comparison of debit and credit card fraud: whose money is missing, the most
+TW 31 19:08 10 Rules You'll Hear About Your 401(k), Ranked, by R.J. Weiss, CFP. I'd fol
+TW 31 20:01 What Counts Toward Your Estate Tax Line, and What Families Forget to Add. F
+TW 31 20:54 How Much of Your Income a Median Home's Payment Takes, 1981 vs. 2025
+TW 31 21:47 3 Boxes to Read on Your Social Security Tax Form. A sample SSA-1099 for 202
+TW 01 03:31 TAXES Your 2026 federal return, filed in 2027 When You Must File a 2026 Ret
+TW 01 04:15 RETIREMENT How Much You Can Safely Spend in Retirement, on a Fixed or Flexi
+TW 01 05:53 What Original Medicare patients pay in 2027 for skilled nursing care: $0 fo
+TW 01 06:46 13 Money Lessons for Parents, from R.J. Weiss, CFP. Your retirement: 1 coll
+TW 01 07:39 Convert $100,000 to a Roth with tax withheld. 0% withheld: $100,000 reaches
+TW 01 09:25 Explainer on three reasons very wealthy people borrow to buy homes and a ta
+TW 01 11:11 Card titled 7 Things a Living Trust Does Not Do.
+TW 01 12:57 A big hospital bill arrived, and how to apply for financial assistance at a
+TW 01 13:50 Five facts about a mortgage after the homeowner dies: the debt stays with t
+TW 01 14:43 How Social Security Turns 35 Years of Wages Into $2,681 a Month in 2027
+TW 01 15:36 What age should you plan your finances to? Out of 100 people alive at 65: a
+TW 01 16:29 Spousal and survivor Social Security benefits compared. Earliest age 62 vs.
+TW 01 17:22 Worked example of a $1.5 million estate shrinking to $921,275 after three y
+TW 01 18:15 Card titled 8 Social Security Rules That Affect Your Check.
+TW 01 19:08 A 2027 example for a married couple. Adding a $10,000 IRA withdrawal costs 
+TW 01 20:01 Trump Accounts for divorced parents, 7 things to know: one account per chil
+TW 01 20:54 Downsizing after 65, and 4 money changes the sale sets off: up to $250,000 
+TW 01 21:47 Reference card of the 2027 Child Tax Credit: $2,300 per child under 17, up 
+TW 02 03:31 The 2026 Tax Return Prep Checklist. Gather these before you file; due April
+TW 02 04:15 Retiring With $2.5 Million, the Worst Start Year vs. a Typical One
+TW 02 05:00 SOCIAL SECURITY 5 Changes You Must Report to Social Security, and When Repo
+TW 02 05:53 RETIREMENT Which Retirement Account to Fill First in 2027, Yes or No The or
+TW 02 06:46 The 2027 Social Security Check at Every Claiming Age: 62 to 70. For people 
+TW 02 07:39 Property Tax Freeze vs. Exemption vs. Deferral, and Which You Qualify For, 
+TW 02 09:25 12 Retirement Decisions, and How Long You Get for Each
+TW 02 11:11 🏡 This version is updated: the Medicaid row now says what the state rules a
+TW 02 12:04 10 Jobs Your House Needs, and How Often to Do Each. Dryer lint filter every
+TW 02 12:57 8 Events That Can Lower Your 2027 Medicare Surcharge, and 3 That Can't. Wha
+TW 02 13:50 13 federal money deadlines after a spouse dies. First weeks: call Social Se
+TW 02 14:43 10 Years From Retirement, Your 10 Moves by Age in 2027
+TW 02 15:36 13 Ways to Teach Your Kids About Money, From a CFP® Professional With 3 Kid
+TW 02 17:22 What Is Medigap? 10 things to know before 65, with 2027 numbers: Original M
+TW 02 18:15 Table comparing the net worth of a buyer and a renter after 5, 10, 20, and 
+TW 02 19:08 5 Moves You Can Still Make for 2026 Before April 15. January 15: last 2026 
+TW 02 20:01 What a $6,000 Raise Adds to Your Paycheck in 2027, Single vs. Married. Pay 
+TW 02 20:54 10 common assets and a revocable trust. Retitle into the trust: home, broke
+TW 02 21:47 6 Questions That Pick Roth or Traditional for You, and Which Way Each Leans
+TW 03 07:39 4 Viral 401(k) Myths That Fail a Fact-Check, by R.J. Weiss, CFP. 1, locked 
+TW 03 12:04 PLANNING Your January to March 2027 Money Checklist, and the 4 Dates That M
+TW 03 14:30 A warning about your 401(k) can sound convincing and still come with someth
+TW 03 17:22 How Two $100,000 Inheritances Can End Up $32,000 Apart. You leave each chil
+TW 04 03:31 6 Things to Do With an RMD You Don't Need, Sorted by Your Goal
+TW 04 12:57 70% of My Retirement Money Is in Roth Accounts. Why Did I Switch to Pre-Tax
+TW 05 07:39 When One Spouse Should Use a Roth and the Other a Traditional IRA. Example 
+TW 05 17:22 How a $1,000 IRA Withdrawal Can Cost $222 in the 12% Bracket. 2027 example:
+TW 06 07:39 13 Takes on Parenting and Money, Ranked by How Much I Agree, from R.J. Weis
+TW 06 12:57 Can You Still Fund a Roth if You Lose Your Traditional IRA Deduction in 202
+TW 07 12:57 4 Half-Truths About Your 401(k), by R.J. Weiss, CFP. A table with the half 
+TW 08 10:00 The “average wedding cost” in the headlines sounds like what a typical coup
+TW 08 12:57 Roth 401(k) or Roth IRA? Which I'd Fund First. If you've decided to save in
+TW 10 12:57 How Much Must You Withdraw to Spend $7,500? Suppose you owe 22% in federal 
+TW 14 12:04 10 Government Benefits for Retirees Worth Checking in 2027, with where to a
+TW 20 12:57 11 Retirement Milestones After 50, With 2027 Numbers: 50, catch-ups start; 
+TW 25 05:00 Your February 2027 Social Security Payment Dates, by Birthday. SSI, Monday 
+RJ 24 12:30 Phone Stolen: 5 Moves for the First Hour. 1, mark it lost but don't erase y
+RJ 24 13:23 6 Ways to Lower What You Pay for Prescriptions, and the Medicare Cap for 20
+RJ 24 14:16 Screenshot of a December 16, 2026 post on X by The Car Dealer (@CarBusiness
+RJ 24 16:55 8 Things to Check Before You Buy an Extended Car Warranty, and the Calls to
+RJ 24 17:48 20 Jobs Losing the Most Workers by 2035, and What Each Pays. BLS projection
+RJ 24 18:41 8 Rights at Work When You Have a Baby, and Who Gets Each One
+RJ 24 19:34 Your 6 Steps Through Airport Security, in Order
+RJ 24 21:20 10 Things You Should Buy New, and 10 You Can Buy Used
+RJ 25 06:19 25 Cars That Hold Their Value Best. Share of value lost after 5 years and t
+RJ 25 08:05 The 9 National Parks Passes, and Which One You Qualify For
+RJ 25 08:58 3 Cards to Use at Costco, and What Each One Pays You
+RJ 25 10:00 Here's to all the people that made Christmas special when we were kids.  I 
+RJ 25 12:30 Screenshot of a December 18, 2026 post by Matt, The Mini-Retirement Maximal
+RJ 25 14:16 9 Tax Moves for Business Owners to Review Before Dec. 31, plus 3 that can w
+RJ 25 15:00 If your Christmas looks a little smaller than what you've seen online, that
+RJ 25 17:48 What Standby Power Costs You a Year, Watt by Watt
+RJ 25 18:41 10 IRS Changes That Could Affect You. A table of ten changes in H.R. 11373,
+RJ 25 19:34 Your Car Won't Start in the Cold, and 5 Things to Try Before a Tow. Turn ev
+RJ 25 20:27 Where Your Cash Can Earn the Most in 2027. Rates checked December 22, 2026:
+RJ 25 21:20 What to Do With a $5,000 Year-End Bonus. You might take home just $3,518. O
+RJ 26 06:19 6 Cancer Screenings Your Insurance Must Cover With No Copay. Mammogram, wom
+RJ 26 07:12 How to check if your saved passwords were in a data breach: in Chrome or a 
+RJ 26 08:05 7 Bad Money Resolutions, Rewritten So They Stick. Good ones say what, how m
+RJ 26 08:58 Screenshot of a post by The Maintenance Guy (@TheRealMaintGuy) advising hom
+RJ 26 12:30 Your Furnace Quit in a Cold Snap, and 5 Steps Before the Repair Call. If a 
+RJ 26 13:23 Post by Cybersecurity Lad (@CyberSecLad) listing 5 ways to protect your mon
+RJ 26 14:16 13 Opinions I Have on Renting vs. Buying a Home, by R.J. Weiss, CFP. The ma
+RJ 26 16:55 4 streaming services and what each charges to share outside your home: Netf
+RJ 26 17:48 Uber One in 2027, and What You Gain and Lose. Gain: $10 a month toward elig
+RJ 26 18:41 See Your Mail Before It Arrives, and 6 Steps That Stop Mail Theft
+RJ 26 19:34 Your card is due on a Sunday, and when each payment has to arrive. Online o
+RJ 26 21:20 8 Things to Change Before Your First 2027 Paycheck. 401(k) contribution $25
+RJ 27 06:19 Home Improvements vs. Repairs When You Sell. Additions, a new roof, central
+RJ 27 07:12 7 Steps for Your First Hour After a Car Accident, and 6 Things to Avoid. Do
+RJ 27 08:05 8 Things to Keep Out of Your Wallet, each with a safer place: 1 Social Secu
+RJ 27 08:58 Is Your Home Insured for Enough, and What You'd Pay If It Isn't. For a home
+RJ 27 10:15 Paying cash at a dealership can feel like the strongest position to be in. 
+RJ 27 12:30 Paying Off a Collection Doesn't Delete It. Under the Fair Credit Reporting 
+RJ 27 13:23 List of 7 exact lines to use with customer service, including asking for a 
+RJ 27 14:16 50 well-known brands still made in the USA, grouped by kitchen and home, to
+RJ 27 16:55 6 Flight Booking Rules From the 2026 Expedia Data. Book on a Friday, 3% che
+RJ 27 17:48 Where AI Helps You vs. Does the Work Itself, 16 Jobs Compared. Microsoft sc
+RJ 27 18:41 Alphabetical table of estimated grocery prices in all 50 states with the av
+RJ 27 19:34 Starting in Tax Year 2026: Only U.S. Citizens, Nationals, and Qualified Ali
+RJ 27 21:20 10 Common Investment Traps That Cost You, and the Fix for Each. 1 Leaving y
+RJ 28 06:19 How Long 12 Things in Your House Last, typical life in years from a survey 
+RJ 28 07:12 Flight Canceled? Your Refund Is Money Back, Not a Voucher. Turn down the ne
+RJ 28 08:05 8 Things Your Employer Must Pay You For, and How Far Back You Can Collect
+RJ 28 08:58 Table of 10 subscriptions and free or one-time replacements, with cost: Lib
+RJ 28 12:30 7 Things to Do Before Your SSN Leaks. FTC: 1.1 million+ identity theft repo
+RJ 28 13:23 The Best Single Fund for a Beginner, and How Your Account Changes It. In a 
+RJ 28 14:16 8 fees that seem too small to matter, and what each costs a year: modem ren
+RJ 28 16:55 12 travel rewards changes coming in 2027 at American, Southwest, Amex Plati
+RJ 28 17:48 Paying the IRS with a card in 2027. Credit card fee 1.75% to 1.85%: $18 to 
+RJ 28 18:41 Ranking of 42 car brands by average 2026 full-coverage insurance cost, from
+RJ 28 19:34 Twelve jobs with high reported burnout and the survey behind each: teachers
+RJ 28 21:20 The Do Not Call Registry never expires, sellers have up to 31 days to drop 
+RJ 29 06:19 R.J. Weiss, CFP ® 1% Smarter Every Day Work & Pay 21 States Owe You a Meal 
+RJ 29 07:12 4 steps to insure jewelry you got for Christmas. Example: a $6,000 stolen r
+RJ 29 08:05 Table of 10 name brands behind Costco Kirkland products with the evidence f
+RJ 29 08:58 Does a spouse's bad credit score affect yours? No, you each keep your own r
+RJ 29 12:30 7 places to park cash, and how each one is taxed: high-yield savings, money
+RJ 29 13:23 The 61 vehicles that earned the 2026 IIHS TOP SAFETY PICK+ award, listed by
+RJ 29 14:16 Amazon ended commingling on March 31, 2026, so your order comes from the se
+RJ 29 16:55 Estimated time to crack six passwords at 10,000 guesses a second, from 4 se
+RJ 29 17:48 10 Things Costco Members Should Know About Returns. In your favor: no time 
+RJ 29 18:41 Table of the most rent you can afford at salaries from $25,000 to $150,000 
+RJ 29 19:34 Bar ranking of 7 U.S. airlines by standard economy seat pitch: JetBlue 32 i
+RJ 29 21:20 5 Insurance Moves Before You Visit the Dealership, and 5 After You Buy. Bef
+RJ 30 06:19 Ten federal employee rights, including discussing pay, overtime on a salary
+RJ 30 07:12 What happens to your brokerage fraud protection when you link a money app. 
+RJ 30 08:05 Average car dealer doc fee in all 50 states from CarEdge quotes, July 2025 
+RJ 30 08:58 Checklist of 8 things to do when you cannot afford a vet bill, four at the 
+RJ 30 12:30 A card titled "10 Things to Focus on Instead of Your $8 Latte" from R.J. We
+RJ 30 14:16 Table of 11 airports with lower average domestic fares than the big hub nea
+RJ 30 16:55 Zelle, Venmo, PayPal, and Cash App compared. If a purchase never comes: Zel
+RJ 30 17:48 The $0 Tuition Line at 77 Colleges. A table with family income on a center 
+RJ 30 18:41 What happens if the appraisal comes in below the sale price. A $400,000 hom
+RJ 30 19:34 Consumer Reports ranking of 29 car brands by 10-year maintenance and repair
+RJ 30 21:20 Does the IRS pay interest on a late refund? Yes, at 8% a year from January 
+RJ 31 06:19 R.J. Weiss, CFP ® 1% Smarter Every Day Everyday money Your 14 Money Milesto
+RJ 31 07:12 R.J. Weiss, CFP ® 1% Smarter Every Day Travel · As of December 2026 7 Disne
+RJ 31 08:05 Divorce risk by wedding cost in 2026 dollars, compared with $7,100 to $14,2
+RJ 31 08:58 Table of 10 stores with senior discounts in 2026, showing percent off, star
+RJ 31 12:30 11 Sapphire Reserve credits and perks, and what each one asks of you, with 
+RJ 31 13:23 R.J. Weiss, CFP ® 1% Smarter Every Day Work & pay · Worked example The 5 Mo
+RJ 31 14:16 Table of 5 tricks companies use to keep you from canceling a subscription a
+RJ 31 16:55 Is a state income tax refund taxable on your federal return? Only if you it
+RJ 31 17:48 Consumer Reports 2027 ranking of 30 car brands by overall score. Subaru and
+RJ 31 18:41 6 Target-Date Fund Myths You've Probably Heard, and What's True Now, by R.J
+RJ 31 19:34 Eight ways a federal student loan can be forgiven or discharged: public ser
+RJ 31 21:20 What Costco price endings mean, according to members and employees: .99 reg
+RJ 01 06:19 What makes a flight cheaper, ranked. Month you fly: 29% all trips, 19% U.S.
+RJ 01 07:12 12 Steps to Make 2027 the Year You Lock Down Your Money. Make stolen data h
+RJ 01 08:05 12 Money Habits That Keep You and Your Spouse on the Same Page, by R.J. Wei
+RJ 01 08:58 Table of 12 official U.S. phone numbers, including 211, Poison Help, 988, S
+RJ 01 12:30 7 sneaky ways gyms can lock you into a contract: the January deal, automati
+RJ 01 13:23 Can you deduct a loss on a hobby or collection? Usually no. A collection yo
+RJ 01 14:16 Table of 15 work-from-home companies with the type of work, BBB letter grad
+RJ 01 16:55 Table titled Is Someone Using Your Social Security Number? listing 7 free c
+RJ 01 17:48 Sixteen store-brand foods and the name-brand company behind each, from reca
+RJ 01 18:41 Six ways to pay less for a rental car: use a branch in town, book pay-later
+RJ 01 19:34 Clark Howard's 10 'Never, Not Ever' Money Rules: never negotiate a car pric
+RJ 01 21:20 Two-column list of 5 reasons to book with Costco Travel, such as no-charge 
+RJ 02 06:19 R.J. Weiss, CFP ® 1% Smarter Every Day Don't get taken · Settings 6 Securit
+RJ 02 07:12 13 Car-Buying Rules You'll Hear, Ranked, by R.J. Weiss, CFP. I'd follow the
+RJ 02 08:05 Can you still negotiate mortgage terms at closing? Yes, but you have the le
+RJ 02 08:58 Checklist of 12 ways to lower a hospital bill, six before care and six afte
+RJ 02 12:30 Card titled 20 Things You Can Negotiate (Most People Never Ask).
+RJ 02 13:23 R.J. Weiss, CFP ® 1% Smarter Every Day Everyday money · Subscriptions 8 Pai
+RJ 02 14:16 Table of 11 money apps tested, showing what each paid, from SurveyMonkey Re
+RJ 02 16:55 13 Opinions I Have On Investing, by R.J. Weiss, CFP. What to own: 1 one or 
+RJ 02 17:48 10 Phone Settings to Lock Down in 10 Minutes. Six-digit passcode, theft pro
+RJ 02 18:41 All 50 states ranked by combined state and average local sales tax as of Ju
+RJ 02 19:34 List of 5 things to know about Kirkland clothing: the markup cap, fabric la
+RJ 02 21:20 8 home insurance rules of thumb that show if you're underinsured: 100% of r
+RJ 03 06:19 Eighteen checks before signing a contractor quote, grouped into before you 
+RJ 03 07:12 7 Bold Money Opinions I Think Are Mostly True: a paid-off car, a six-month 
+RJ 03 08:05 Table of 12 restaurant chains with a published senior or AARP discount, inc
+RJ 03 08:58 List of 6 things never to say to the other driver's insurance adjuster afte
+RJ 03 19:34 Price table of 8 common generics comparing Costco member prices with Cost P
+RJ 04 12:30 The Costco Executive Break-Even Math, and Where Your Spend Lands. Gold Star
+RJ 05 16:55 List of a registered dietitian's 10 permanent Costco staples by section, in
+RJ 06 16:55 Explainer on why Costco gas costs less, with a table showing how many 15-ga
+RJ 07 08:05 13 Expert Takes on Paying for a Wedding, and Mine. 67% of newlyweds in a 20
+['24 08:35', '24 09:28', '24 11:13', '24 17:25', '24 17:52', '24 19:48', '24 20:04', '24 21:24', '24 21:50', '24 22:17', '25 09:28', '25 13:00', '25 14:46', '25 18:45', '25 19:38', '25 20:04', '25 20:53', '26 05:30', '26 07:42', '26 08:35', '26 09:30', '26 11:15', '26 13:00', '26 14:46', '26 17:25', '26 18:29', '26 20:04', '26 20:31', '26 21:50', '27 05:05', '27 05:30', '27 07:42', '27 10:30', '27 14:46', '27 16:06', '27 19:11', '27 19:48', '28 07:42', '28 08:35', '28 09:28', '28 11:15', '28 11:41', '28 14:46', '28 16:06', '28 18:18', '28 19:11', '28 20:31', '28 21:50', '29 06:23', '29 06:49', '29 07:42', '29 08:35', '29 09:28', '29 09:55', '29 13:00', '29 13:53', '29 14:46', '29 15:16', '29 17:25', '29 19:11', '29 20:04', '29 21:24', '30 05:30', '30 07:42', '30 13:53', '30 17:25', '30 18:45', '30 20:04', '31 06:49', '31 08:35', '31 12:34', '31 13:04', '31 13:53', '31 18:18', '01 06:49', '01 07:16', '01 09:42', '01 10:28', '01 13:00', '01 13:27', '01 17:25', '01 18:18', '01 22:17', '02 04:01', '02 06:49', '02 08:09', '02 09:00', '02 12:34', '02 13:53', '02 16:06', '02 18:18', '02 19:11', '02 20:31', '02 21:50', '03 12:34', '04 13:00', '06 08:09', '07 12:34']

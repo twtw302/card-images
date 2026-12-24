@@ -1,0 +1,25 @@
+🚗 If your car connects to an app, it may be sending the automaker your location, your speed, and how hard you brake. In January 2026, the FTC finalized an order against GM and OnStar for collecting and selling that kind of data without clear consent.
+
+That order covers one company. For any other brand, the settings are up to you.
+
+Start on the car's own screen. Look under Settings for Privacy, Connectivity, or Data Sharing. On many newer Fords, there are separate switches for vehicle data and driving data.
+
+Then check the automaker's app, because it can have its own controls. In the Toyota app, go to Account, then Data Privacy Portal, pick your vehicle, and look for the Vehicle Connectivity Consent. Toyota says declining it turns off all data transmission from the car.
+
+Look for a driving score next. It can be sold as a coaching tool or a way to get an insurance discount. If you didn't mean to sign up, leave the program.
+
+Sharing with other companies can be a separate choice. In the Ford app, it's listed as Manage Data with Third Parties.
+
+Think about the trade before you turn everything off. You may lose remote start, automatic crash calls, and help finding a stolen car. If those matter to you, turn off the driving score and outside sharing, and leave the rest on.
+
+Finally, find out what's already been collected. LexisNexis keeps a driving data file that insurers can use. You can ask for your report once every 12 months at no charge, dispute what's wrong, and ask for a freeze.
+
+If your insurance jumped and you haven't had a ticket or a claim, that report is a good place to look.
+
+#thewaystowealthsavings
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
