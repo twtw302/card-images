@@ -13,7 +13,7 @@ Here's how I look at it for my own kids. I've set up their Trump Accounts, but I
 If your child was born from 2025 through 2028 and is a U.S. citizen, ask for the $1,000 federal deposit either way. You don't have to add a dollar of your own to get it.
 
 One more thing to know before you pick a custodial account. In most states your child takes full control at 18 or 21, and you don't get a say in how it's spent.""",
-"One place these two look alike on paper but aren't: college aid. A custodial account counts as your child's asset on the FAFSA, which weighs a student's savings more heavily than a parent's. If you've already opened one of these, which one, and what made you choose it?",
+"One thing to check first is college aid. A custodial account counts as your child's asset on the FAFSA, which weighs a student's savings more heavily than a parent's. Federal guidance on Trump Accounts is still pending. If you've already opened one of these, which one, and what made you choose it?",
 '(To "Can I move my child\'s custodial account into a Trump Account?") Not directly. Contributions go in as cash, so you\'d have to sell something in the custodial account first, which can create a taxable gain. The move would also count toward the $5,000 yearly limit.',
 '(To "What about a Roth IRA for my kid?") It\'s a great option once your child has a job. They can put in up to what they earn, with a cap of $7,500 for 2027, and what they contribute can come back out any time without tax or penalty.',
 "Side-by-side table of a Trump Account and a custodial (UTMA) account under 2027 rules: yearly limit $5,000 vs. none; $1,000 federal deposit vs. none; U.S. stock index funds vs. almost anything; locked until the year the child turns 18 vs. any time for the child; taxed as income at withdrawal vs. capital gains rates; Roth conversion allowed vs. not; child takes over at 18 vs. usually 18 or 21.",1)
@@ -21,7 +21,7 @@ add(P+'BABY2026','family',"""🍼 The first deadline after a baby comes home is 
 
 If you're covered through work, federal rules give you at least 30 days from the birth to add your baby. A Marketplace plan gives you 60. Coverage can go back to the day your child was born, so the hospital stay is included if you sign up in time.
 
-While you're talking with HR, ask about a dependent care FSA. If your employer offers one, a birth usually lets you join in the middle of the year. You can set aside up to $7,500 per household before tax for child care.
+While you're talking with HR, ask about a dependent care FSA. If your employer offers one, a birth usually lets you join in the middle of the year. You can set aside up to $7,500 per household before tax for child care while you work.
 
 The Social Security number is easy if you ask for it on the birth certificate form at the hospital. You'll need it for your taxes, a 529, and a Trump Account.
 
@@ -141,19 +141,19 @@ The IRS set an order for who can open one: a legal guardian first, then a parent
 
 Most children under 18 with a Social Security number already have an account, because the Treasury began opening them on October 1. Somebody still has to claim it. For those accounts, the rules give the claim to a guardian or legal custodian, meaning a person with legal authority over the child's money.
 
-If you have court papers, you're in good shape. Claim the account, and you'll choose the investments and manage it until your grandchild turns 18.
+If you have court papers, you're in good shape. Claim the account, and you'll manage it until your grandchild turns 18.
 
 If you're raising your grandchild without court papers, it's less clear. The claim form does list grandparent as a choice, but the rules don't say what proof you'd need. Contact the Trump Accounts help center before you file.
 
-The $1,000 federal deposit has a different test. The child has to be a U.S. citizen born from 2025 through 2028, and you have to expect to claim them as your qualifying child on your taxes for the year you ask. In general, that means they live with you more than half the year.
+The $1,000 federal deposit has a different test. The child has to be a U.S. citizen born from 2025 through 2028, and you have to expect them to be your qualifying child for taxes in the year you ask. In general, that means they live with you more than half the year.
 
 If the parents are handling things, you can still help. Once the account is claimed and active, grandparents can add money. All the gifts from family, friends, and an employer share one $5,000 limit for the year, so check with the parents first.
 
-Only one account can be claimed for each child. If you and a parent both try, the first person to activate it runs it. A quick phone call can save a real argument.""",
+Only one account can be claimed for each child. If you and a parent both try, the first authorized person to activate it runs it. A quick phone call can save a real argument.""",
 "If you're not sure whether the account has been claimed, ask the parents to check in the official Trump Accounts app. There isn't a way for a relative to look up a child's account by name. Are you raising a grandchild, or helping from the sidelines?",
 '(To "Can I see my grandchild\'s account if I put money in?") Not on your own. The person who claimed it manages it and gets the statements. Ask them to share a copy once a year.',
 '(To "Is adding money the best way to help?") It depends on the goal. If it\'s college, look at a 529 first, since many states give a tax break and withdrawals for school are tax-free. I put 529 savings first for my own kids.',
-"Reader question: Can a grandparent claim a Trump Account? Yes, but usually last in line. IRS order: legal guardian, parent, adult brother or sister, then grandparent. A court-appointed guardian is first. If parents are involved, leave it to them. The $1,000 deposit requires expecting to claim the child as your qualifying child.",1)
+"Reader question: Can a grandparent claim a Trump Account? Yes, but usually last in line. IRS order: legal guardian, parent, adult brother or sister, then grandparent. A court-appointed guardian is first. If parents are involved, leave it to them. The $1,000 deposit requires expecting the child to be your qualifying child.",1)
 def rj(*a,**k): add(*a,**k)
 rj(R+'KIDPHONE','savings',"""📱 Before your kid's new phone leaves the kitchen table, turn on purchase approval. It's the setting that keeps a $99 pack of game coins off your card.
 

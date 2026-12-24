@@ -12,7 +12,7 @@
   "t": "14:43",
   "ig": "",
   "hex": "9099be22af19f220",
-  "txt": "sha256:35a62a066d65db606f726e8849c91c8fe2f2ef7fa7f8e1bf824c283c550fe608:/home/claude/card-images/src/2026-12-24-chat14/t/TW-20261224-CHT-GPTRUMP.txt",
+  "txt": "sha256:d5a2e896c0aa99c63ce5ca56aedcde58626b4f29e8a22fe0bcce68aa6a098542:/home/claude/card-images/src/2026-12-24-chat14/t/TW-20261224-CHT-GPTRUMP.txt",
   "igtxt": ""
  },
  "TW-20261224-CHT-ACCOUNTS9": {
@@ -28,8 +28,8 @@
   "t": "16:29",
   "ig": "2026-12-30T14:46",
   "hex": "9e4ebc1238323221",
-  "txt": "sha256:8574b8402c18ae4625df0949999799be9609ce13ee1817bc2283853474534519:/home/claude/card-images/src/2026-12-24-chat14/t/TW-20261224-CHT-BABY2026.txt",
-  "igtxt": "sha256:03dda03a680ae5e728f3afdd99f706fc8c203ef2bd3888273cfe1f5d0b921c0e:/home/claude/card-images/src/2026-12-24-chat14/t/TW-20261224-CHT-BABY2026.ig.txt"
+  "txt": "sha256:54bfec6563ba341097c5aa9c079ac818c3509e381612b42783b14cbfd1d4787c:/home/claude/card-images/src/2026-12-24-chat14/t/TW-20261224-CHT-BABY2026.txt",
+  "igtxt": "sha256:a3a10a697767cc64e34e768624843c6e5f3ec6b4dd91d8902085e47539f8695b:/home/claude/card-images/src/2026-12-24-chat14/t/TW-20261224-CHT-BABY2026.ig.txt"
  },
  "TW-20261224-CHT-PARENTCALLS": {
   "d": "2026-12-30",

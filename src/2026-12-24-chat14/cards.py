@@ -36,7 +36,7 @@ T('42px 1fr 214px',None,[(c,(n(i+1),x,V(w,25,k))) for i,(c,x,w,k) in enumerate([
 tw(P+'GRANDKID8','twtw-cht-raising-grandchild-8-programs-'+D,'Raising a Grandchild, and 8 Programs That Can Help Pay','FAMILY',
 H(72,'Raising a Grandchild, and 8','Programs That Can Help Pay')+
 T('42px 300px 1fr',None,[(c,(n(i+1),K(a),b)) for i,(c,a,b) in enumerate([
-('b','Child-only TANF','A monthly cash benefit for the child. <b>Most states don\'t count your income,</b> only the child\'s.'),
+('b','Child-only TANF','A monthly cash benefit for the child. <b>It\'s usually based on the child\'s income,</b> not yours.'),
 ('b','Medicaid or CHIP','Health coverage for the child. States generally don\'t count a grandparent\'s income.'),
 ('','SNAP and WIC','Adding the child to your household can raise SNAP. WIC covers children until age 5.'),
 ('','School meals','Free when your household gets SNAP or, usually, TANF.'),
@@ -111,11 +111,11 @@ tw(P+'GPTRUMP','twtw-cht-can-grandparent-claim-trump-account-'+D,'Can a Grandpar
 H(78,'Can a Grandparent Claim','a Trump Account?')+
 hero('Yes,','<b>but you\'re usually last in line.</b> The IRS lets a grandparent open one only when no guardian, parent, or adult sibling is available to do it.')+
 T('1fr 1fr',['Your situation','What it means'],[
-('b',('<span class="k">You\'re the court-appointed guardian</span>','<b>You\'re first in line.</b> You can claim the account and choose the investments.')),
-('b',('<span class="k">You\'re raising the child without court papers</span>','The claim form has a choice for grandparents. You sign, under penalty of perjury, that you\'re authorized to act.')),
-('r',('<span class="k">The parents are in the picture</span>','<b>Leave the claim to them.</b> Whoever activates the account first runs it, and each child gets one.')),
+('b',('<span class="k">You\'re the court-appointed guardian</span>','<b>You\'re first in line.</b> You can claim the account and manage it until they turn 18.')),
+('b',('<span class="k">You\'re raising the child without court papers</span>','The claim form lists grandparents, but the rules call for legal authority over the child\'s money. Ask the help center first.')),
+('r',('<span class="k">The parents are in the picture</span>','<b>Leave the claim to them.</b> The first authorized person to activate it runs it, and each child gets one.')),
 ('',('<span class="k">You just want to help</span>','Once it\'s claimed, you can add money. Everyone together can put in up to <b>$5,000 a year.</b>')),
-('',('<span class="k">You want the $1,000 federal deposit for them</span>','You can request it only if you expect to claim the child as your <b>qualifying child</b> on your taxes this year.'))])
+('',('<span class="k">You want the $1,000 federal deposit for them</span>','You can request it only if you expect the child to be your <b>qualifying child</b> for taxes this year.'))])
 +pn('The IRS order','<b>Legal guardian, then parent, then adult brother or sister, then grandparent.</b>')
 +fn('Most eligible children under 18 already have an account the Treasury opened. The rules give the claim to a guardian or legal custodian, so without court papers, ask the Trump Accounts help center what it needs. The $1,000 is for U.S. citizens born 2025 to 2028. Sources: IRS Form 4547 instructions; 26 CFR 1.530A-1T(f). Checked Dec. 24, 2026.'))
 # RJ
