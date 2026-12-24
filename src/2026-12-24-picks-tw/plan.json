@@ -1,0 +1,17 @@
+{
+ "P1": {
+  "hex": "e1625daa9a86a79e",
+  "txt": "sha256:4808d4c40cac2727ee5591a59a30a46312a4651515d26daf1c8514e15671caf9:/home/claude/card-images/src/2026-12-24-picks-tw/t/P1.txt",
+  "ig": "sha256:9f54e8210a80b4cefe06428c18f622e8f84e282c0538f3c428348a91d1a5433a:/home/claude/card-images/src/2026-12-24-picks-tw/t/P1.ig.txt"
+ },
+ "P2": {
+  "hex": "967e95dad1739b32",
+  "txt": "sha256:7c66f55dcd0190b4094cd5f6230c768220aa8eeac57ff008b2b6c3ca9d834de0:/home/claude/card-images/src/2026-12-24-picks-tw/t/P2.txt",
+  "ig": ""
+ },
+ "P3": {
+  "hex": "4b21de93037ab043",
+  "txt": "sha256:07ed3520d0dd3f678f2536c22b3cdaf03883d4267364e3901c66a9fdde951f6a:/home/claude/card-images/src/2026-12-24-picks-tw/t/P3.txt",
+  "ig": "sha256:81c7968e41a7da30ae08ff81fbbb773f7fcc79376ee071f09d76b19966024bc9:/home/claude/card-images/src/2026-12-24-picks-tw/t/P3.ig.txt"
+ }
+}
