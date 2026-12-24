@@ -1,0 +1,21 @@
+🔐 Your email is the first account to lock before tax season. A thief who gets into it can ask for a password reset on your tax software, your payroll site, and plenty of others, and those links land in the same inbox.
+
+In Gmail, open your Google Account and tap Security & sign-in. Add a passkey, then check that your recovery phone is a number you still have. A passkey uses your fingerprint, face, or screen lock, so you aren't typing a password that a fake email could steal.
+
+The IRS is next. If you sign in with IDMe, you can add a passkey there too. Then open Profile in your IRS account and turn on email notifications, so you get an email when there's new activity.
+
+Your tax software holds your Social Security number, your income, and your bank details in one place. TurboTax keeps its two-step sign-in under Sign in & security in your Intuit Account. If you ever change the phone number there, go back and turn it on again, because the change switches it off.
+
+At your payroll site, look at your mailing address first. If you didn't agree to get your W-2 online, it comes on paper, and it goes to the address your employer has. If the address is wrong, tell your payroll office too, because some payroll companies stop taking W-2 address changes at the end of December.
+
+The refund account is worth two minutes. Make sure the bank account on your return is open and in your name. After you file, the IRS can't change it over the phone. If the bank sends the money back, your refund can be frozen while you sort it out.
+
+Last, look at your credit freezes. If you lifted one for a loan or an apartment, make sure it went back on. You have to check Equifax, Experian, and TransUnion separately.
+
+Do the email one today and the rest this weekend.
+
+#thewaystowealthsavings
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
