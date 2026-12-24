@@ -38,7 +38,7 @@ Last, open a 529 and set up a small automatic deposit. For my own kids, I put th
 "8 money steps after a 2026 baby: 1 Social Security number at the hospital, 2 health insurance within 30 to 60 days, 3 dependent care FSA, 4 guardian in your will, 5 life insurance, 6 Child Tax Credit up to $2,200, 7 Trump Account and $1,000 deposit, 8 a 529 with automatic deposits.",1)
 add(P+'GRANDKID8','family',"""🏡 If your grandchild lives with you, some of the most useful help is based on the child's income, not yours. Many grandparents never apply because they assume they earn too much.
 
-Start with child-only TANF. It's a monthly cash benefit for the child, and most states leave the grandparent's income out of the math. The amount is modest and depends on your state.
+Start with child-only TANF. It's a monthly cash benefit for the child, and it's usually based on the child's income, not yours. The amount is modest and depends on your state.
 
 Medicaid and CHIP work in a similar way. For a child living with a grandparent, states generally don't count your income, and you usually don't need custody papers to apply.
 
