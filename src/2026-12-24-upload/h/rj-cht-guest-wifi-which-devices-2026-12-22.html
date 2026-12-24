@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--card:#ffffff;
+--hairline:#e5e2dc;--soft-fill:#efece7;--blush:#f5eeec;--ink-wash:#e9ecf3;--navy50:#f3f5f9;
+--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--navy-tint:#f2f3f8;--creme:#F4EDCA;
+--r-sm:12px;--r-md:18px;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.top-bar-brand sup{font-size:55%}
+.headline{font-family:var(--font-display);font-size:86px;font-weight:700;color:var(--navy);line-height:1.05;letter-spacing:-1.3px;margin:0 0 14px -4px}
+.headline .hl{display:block;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+.container{border-color:var(--red);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.05),transparent 380px),radial-gradient(circle at 2% 100%,rgba(165,28,48,0.035),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar{background:linear-gradient(180deg,#b0213a 0%,var(--red) 100%)}.top-bar-brand{font-size:26px}.top-bar-hashtag{color:#f0c9ce;font-size:17px}
+.pill{align-self:center;background:var(--ink-wash);color:var(--navy);font-size:16px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:6px 16px;border-radius:99px;margin-bottom:12px}
+.headline{text-align:center;margin-left:0;font-size:64px}
+.content>*{flex-shrink:0}.content{padding-top:22px}.card{overflow:hidden}.rj-face{width:50px;height:50px}.footer{padding:4px 52px 10px;gap:2px}.footer::before{display:none}.top-bar{padding:15px 52px}
+.source{font-size:18px;color:var(--slate);line-height:1.3;margin-top:12px}.pay{background:var(--navy);border-radius:16px;padding:18px 28px;color:var(--cream);font-size:30px;line-height:1.3;font-weight:500}.pay b{font-weight:700}.b{color:var(--blue-text)}.r{color:var(--red)}.source{text-align:center;margin-top:11px}.content{padding-top:18px}.pill{font-size:19px;padding:6px 20px;margin-bottom:10px}
+.h{font:700 35px/1.15 Lora;color:var(--navy);letter-spacing:-.4px}.t{font-size:29px;line-height:1.28;color:var(--ink-soft)}.t b{color:var(--navy)}.headline{margin-bottom:10px}.q{background:var(--creme);border-radius:16px;padding:11px 26px 12px;text-align:center}.q div{font:700 34px/1.18 Lora;color:var(--navy)}.q span{font-size:22px;font-weight:700;color:var(--slate)}.st{all:unset;display:block;padding:15px 4px 16px}.st .t{margin-top:3px;font-size:30px}.d0,.d1{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:5px 24px;align-items:center}.d0{background:var(--navy);color:#fff;font-size:25px;font-weight:700}.d1{border-top:1px solid var(--hairline);font-size:32px;line-height:1.18;padding:11px 24px;color:var(--navy);letter-spacing:-.6px}.d1 b{font-weight:500}.d1 span{font-weight:700}
+.on{font-size:30px;line-height:1.26;color:var(--ink-soft);padding:16px 4px}.on b{color:var(--navy)}.tv{background:var(--navy);border-radius:16px;padding:13px 26px 15px}.tv .h{color:#fff}.tv p{font-size:30px;line-height:1.32;color:#fff;white-space:nowrap;letter-spacing:-.5px}.source{margin-top:9px}</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="top-bar-hashtag">1% SMARTER EVERY DAY</span></div>
+<main class="content"><div class="pill">Don&rsquo;t get taken</div><h1 class="headline" style="font-size:76px"><span class="hl">Which Devices Belong</span><span class="hl">on Guest Wi-Fi?</span></h1><div class="q"><div>&ldquo;Your fridge and your laptop<br>should not be on the same network.&rdquo;</div><span>FBI Portland field office, 2019</span></div><div class="st"><div class="h">Start in your router&rsquo;s app</div><p class="t">Give guest Wi-Fi its own strong password. Check that guest access to your main network is <b>off.</b></p></div><div class="card"><div class="d0"><span>Device</span><span>Where to start</span></div><div class="d1"><b>Visitors&rsquo; phones and laptops</b><span class="b">Guest Wi-Fi</span></div><div class="d1"><b>Your phone and computer</b><span class="">Main Wi-Fi</span></div><div class="d1"><b>Home printer</b><span class="">Usually main Wi-Fi</span></div><div class="d1"><b>Connected appliances and smart plugs</b><span class="b">Separate smart home network, if available</span></div></div><div class="on"><b>Only have main and guest Wi-Fi?</b> Try guest Wi-Fi for gadgets that only need the internet. Test one device at a time.</div><div class="tv"><div class="h">What about your TV?</div><p><b>Use the TV&rsquo;s own apps?</b> Guest Wi-Fi may work.</p><p><b>Cast from your phone?</b> Both usually need the same Wi-Fi.</p></div><div class="source">FBI Portland, FTC, NSA, Apple, Google, and TP-Link. Checked Dec. 24, 2026.</div></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

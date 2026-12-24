@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--card:#ffffff;
+--hairline:#e5e2dc;--soft-fill:#efece7;--blush:#f5eeec;--ink-wash:#e9ecf3;--navy50:#f3f5f9;
+--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--navy-tint:#f2f3f8;--creme:#F4EDCA;
+--r-sm:12px;--r-md:18px;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.top-bar-brand sup{font-size:55%}
+.headline{font-family:var(--font-display);font-size:86px;font-weight:700;color:var(--navy);line-height:1.05;letter-spacing:-1.3px;margin:0 0 14px -4px}
+.headline .hl{display:block;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+.container{border-color:var(--red);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.05),transparent 380px),radial-gradient(circle at 2% 100%,rgba(165,28,48,0.035),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar{background:linear-gradient(180deg,#b0213a 0%,var(--red) 100%)}.top-bar-brand{font-size:26px}.top-bar-hashtag{color:#f0c9ce;font-size:17px}
+.pill{align-self:center;background:var(--ink-wash);color:var(--navy);font-size:16px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:6px 16px;border-radius:99px;margin-bottom:12px}
+.headline{text-align:center;margin-left:0;font-size:64px}
+.content>*{flex-shrink:0}.content{padding-top:22px}.card{overflow:hidden}.rj-face{width:46px;height:46px}.footer{padding:4px 52px 10px;gap:2px}.footer::before{display:none}.top-bar{padding:15px 52px}
+.source{font-size:18px;color:var(--slate);line-height:1.3;margin-top:12px}.pay{background:var(--navy);border-radius:16px;padding:18px 28px;color:var(--cream);font-size:30px;line-height:1.3;font-weight:500}.pay b{font-weight:700}.b{color:var(--blue-text)}.r{color:var(--red)}.source{text-align:center}.top-bar-hashtag{font-size:25px;color:#fff;letter-spacing:2.6px}.q{padding:4px 26px}.w{display:grid;grid-template-columns:44px 326px 1fr;align-items:center;padding:13px 0;border-top:1px solid var(--hairline)}.w:first-child{border:0}.w i{font:700 34px Lora;color:var(--red)}.w b{font:700 30px/1.2 Lora;color:var(--navy);white-space:nowrap;letter-spacing:-.6px}.w span{font-size:26px;color:var(--ink-soft);line-height:1.2;letter-spacing:-.5px;white-space:nowrap}
+.ans{background:var(--blue-tint);border-radius:18px;padding:16px 26px 18px;margin:16px 0}.qq{font:700 36px/1.2 Lora;color:var(--navy);text-align:center}.ex{display:grid;grid-template-columns:260px 1fr;gap:16px;margin:12px 0}.ex>div{background:#fff;border-radius:12px;padding:8px 14px 12px;text-align:center}.av{border:3px solid var(--red)}.be{border:3px solid var(--blue-text)}.ex em{display:block;font-style:normal;font-size:24px;font-weight:700;color:var(--red)}.be em{color:var(--blue-text)}.ex s,.ex strong{font:700 46px/1.15 Lora;color:var(--navy);white-space:nowrap;letter-spacing:-1px}.ex s{text-decoration-color:var(--red);text-decoration-thickness:4px}.ans p{font-size:29px;line-height:1.28;color:var(--navy);text-align:center}.ans small{display:block;font-size:22px;color:var(--slate);margin-top:4px}.pay{font-size:28px;padding:15px 26px}</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="top-bar-hashtag">DON&rsquo;T GET TAKEN</span></div>
+<main class="content"><h1 class="headline" style="font-size:66px"><span class="hl">7 Security Questions to Stop</span><span class="hl">Answering Honestly</span></h1><div class="card q"><div class="w"><i>1</i><b>Favorite food</b><span>&ldquo;Pizza&rdquo; alone worked nearly 20% of the time</span></div><div class="w"><i>2</i><b>Father&rsquo;s middle name</b><span>Guessed in 10 tries 15% of the time</span></div><div class="w"><i>3</i><b>City you were born in</b><span>Guessed in 10 tries 7% of the time</span></div><div class="w"><i>4</i><b>Mother&rsquo;s maiden name</b><span>Can be in obituaries and family trees</span></div><div class="w"><i>5</i><b>First pet&rsquo;s name</b><span>Federal password rules warn against it</span></div><div class="w"><i>6</i><b>Street you grew up on</b><span>Data brokers sell old addresses</span></div><div class="w"><i>7</i><b>High school</b><span>Often on your social media profile</span></div></div><div class="ans"><div class="qq">What&rsquo;s your mother&rsquo;s maiden name?</div><div class="ex"><div class="av"><em>Avoid</em><s>Anderson</s></div><div class="be"><em>Better</em><strong>purple lantern bicycle 47</strong></div></div><p>Treat it like a password. Use a different random answer each time, and save it in your password manager.<small>Don&rsquo;t use this example. It&rsquo;s public now.</small></p></div><div class="pay"><b>Still tell the truth on applications and identity checks.</b> If a site offers a passkey instead of questions, take it.</div><div class="source">Rates for 1 to 3 are from Google&rsquo;s 2015 study (1 is for English speakers). Also: NIST SP 800-63B-4; FTC. 4, 6, and 7 are general reasoning.</div></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div></footer></div></body></html>

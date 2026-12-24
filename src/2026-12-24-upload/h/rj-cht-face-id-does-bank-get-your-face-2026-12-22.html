@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>card</title><style>
+:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--card:#ffffff;
+--hairline:#e5e2dc;--soft-fill:#efece7;--blush:#f5eeec;--ink-wash:#e9ecf3;--navy50:#f3f5f9;
+--blue:#4E84C4;--blue-text:#3e74b4;--blue-tint:#e3ecf5;--red-tint:#fcf2f3;--navy-tint:#f2f3f8;--creme:#F4EDCA;
+--r-sm:12px;--r-md:18px;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);
+--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--navy);
+background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.09),transparent 380px),radial-gradient(circle at 2% 100%,rgba(41,51,82,0.07),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar,.footer{flex-shrink:0}
+.content{flex:1;min-height:0;padding:34px 52px 0 52px;display:flex;flex-direction:column}
+.top-bar{background:linear-gradient(180deg,#2d3859 0%,var(--navy) 100%);padding:19px 52px;display:flex;justify-content:space-between;align-items:center}
+.top-bar-brand{font-family:var(--font-display);font-size:28px;font-weight:700;color:var(--cream)}
+.top-bar-hashtag{font-size:18px;font-weight:700;color:#9aa2b5;text-transform:uppercase;letter-spacing:3.5px}
+.footer{margin-top:auto;padding:6px 52px 14px 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px}
+.footer-main{display:flex;align-items:center;gap:20px}
+.footer-text{font-size:24px;font-weight:600;color:var(--navy)}
+.footer-div{color:var(--slate);font-size:22px}
+.footer-text sup{font-size:55%}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;text-align:center}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline)}
+.top-bar-brand sup{font-size:55%}
+.headline{font-family:var(--font-display);font-size:86px;font-weight:700;color:var(--navy);line-height:1.05;letter-spacing:-1.3px;margin:0 0 14px -4px}
+.headline .hl{display:block;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--hairline);border-radius:var(--r-md);box-shadow:var(--shadow-card)}
+.container{border-color:var(--red);background:radial-gradient(circle at 90% 2%,rgba(41,51,82,0.05),transparent 380px),radial-gradient(circle at 2% 100%,rgba(165,28,48,0.035),transparent 400px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%)}
+.top-bar{background:linear-gradient(180deg,#b0213a 0%,var(--red) 100%)}.top-bar-brand{font-size:26px}.top-bar-hashtag{color:#f0c9ce;font-size:17px}
+.pill{align-self:center;background:var(--ink-wash);color:var(--navy);font-size:16px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;padding:6px 16px;border-radius:99px;margin-bottom:12px}
+.headline{text-align:center;margin-left:0;font-size:64px}
+.content>*{flex-shrink:0}.content{padding-top:22px}.card{overflow:hidden}.rj-face{width:50px;height:50px}.footer{padding:4px 52px 10px;gap:2px}.footer::before{display:none}.top-bar{padding:15px 52px}
+.source{font-size:18px;color:var(--slate);line-height:1.3;margin-top:12px}.pay{background:var(--navy);border-radius:16px;padding:18px 28px;color:var(--cream);font-size:30px;line-height:1.3;font-weight:500}.pay b{font-weight:700}.b{color:var(--blue-text)}.r{color:var(--red)}.source{text-align:center;margin-top:11px}.content{padding-top:18px}.pill{font-size:19px;padding:6px 20px;margin-bottom:10px}
+.h{font:700 35px/1.15 Lora;color:var(--navy);letter-spacing:-.4px}.t{font-size:29px;line-height:1.28;color:var(--ink-soft)}.t b{color:var(--navy)}.headline{margin-bottom:2px}.no{font:700 150px/.98 Lora;color:var(--blue-text);text-align:center;margin-bottom:14px;letter-spacing:-3px}.fl{display:grid;grid-template-columns:1fr 140px 1fr;align-items:stretch}.p1,.p2{border-radius:18px;padding:16px 22px 18px}.p1{background:var(--blue-tint)}.p2{background:#fff;border:3px solid var(--navy)}.hh{display:flex;align-items:center;gap:14px;height:86px}.fl p{font-size:30px;line-height:1.27;color:var(--ink-soft);margin-top:8px}.fl p b{color:var(--navy)}.fl .h{font-size:36px}.ar{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:24px;line-height:1.2;font-weight:700;color:var(--navy);gap:8px}
+.sf{background:var(--red-tint);border-radius:16px;padding:15px 26px 17px;margin:16px 0}.sf .t{font-size:30px;margin-top:4px}.r0,.r1{display:grid;grid-template-columns:36% 64%;padding:6px 24px;align-items:center}.r0{background:var(--navy);color:#fff;font-size:25px;font-weight:700}.r1{border-top:1px solid var(--hairline);font-size:31px;color:var(--ink-soft);padding:11px 24px;letter-spacing:-.3px;white-space:nowrap}.r1 b{color:var(--navy)}</style></head>
+<body><div class="container"><div class="top-bar"><span class="top-bar-brand">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="top-bar-hashtag">1% SMARTER EVERY DAY</span></div>
+<main class="content"><div class="pill">Everyday money</div><h1 class="headline" style="font-size:76px"><span class="hl">Does Face ID Send Your</span><span class="hl">Photo to Your Bank?</span></h1><div class="no">No.</div><div class="fl"><div class="p1"><div class="hh"><svg width="58" height="84" viewBox="0 0 58 84"><g fill="none" stroke="#293352" stroke-width="4"><rect x="3" y="3" width="52" height="78" rx="11" fill="#fff"/><path d="M15 29v-9h9M43 29v-9h-9M15 51v9h9M43 51v9h-9"/><path d="M23 45q6 6 12 0"/></g><circle cx="24" cy="36" r="2.6" fill="#293352"/><circle cx="34" cy="36" r="2.6" fill="#293352"/></svg><div class="h">On your iPhone</div></div><p>Your iPhone checks your face against encrypted Face ID data. <b>That data stays on your phone.</b></p></div><div class="ar"><span>Match<br>or no match</span><svg width="120" height="30" viewBox="0 0 120 30"><path d="M4 15h94" stroke="#293352" stroke-width="6"/><path d="M92 2l24 13-24 13z" fill="#293352"/></svg></div><div class="p2"><div class="hh"><div class="h">In your banking app</div></div><p>The app learns whether Face ID recognized you. <b>It can&rsquo;t see your Face ID data.</b></p></div></div><div class="sf"><div class="h">What if the bank asks for a selfie?</div><p class="t">That&rsquo;s a separate identity check. If you upload a photo, the bank or its verification service can receive it.</p></div><div class="h" style="margin-bottom:9px">Two iPhone settings worth checking</div><div class="card"><div class="r0"><span>Permission</span><span>Go to Settings, then tap</span></div><div class="r1"><b>Face ID sign-in</b><span>Face ID &amp; Passcode &rsaquo; Other&nbsp;Apps</span></div><div class="r1"><b>Camera access</b><span>Privacy &amp; Security &rsaquo; Camera</span></div></div><div class="source">Apple Support and Capital One. Checked Dec. 24, 2026.</div></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer></div></body></html>

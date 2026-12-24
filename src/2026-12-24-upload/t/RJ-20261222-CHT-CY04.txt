@@ -1,0 +1,23 @@
+🔑 "What if the password company gets hacked?" is a fair question, and the answer depends on one thing: whether the company has the key.
+
+Apple Passwords, 1Password, Bitwarden, Dashlane, Keeper, LastPass, NordPass, and Proton Pass all say they don't. Your passwords are scrambled on your own device before anything gets stored, and only you can unscramble them. If somebody breaks in and copies the files, they still need your key.
+
+This isn't just theory. In 2022, someone copied backups of LastPass customers' vaults. The passwords inside were still encrypted, but the website addresses weren't. How well each person was protected came down to how strong their main password was. That's the reason to make yours long and never use it anywhere else.
+
+Google Password Manager is the one to check. Its standard setup protects your passwords with Google's own encryption. Turn on on-device encryption, and Google says only you have the key to unlock them. That also means a lost key can lock you out, so add a recovery phone and email before you start.
+
+Microsoft says Edge encrypts your synced passwords, including on your device before they sync. Its security page doesn't say whether Microsoft could unlock them. That's not proof that it can. It's a question the page leaves open.
+
+There's a trade-off with the first group. When a company can't see your passwords, it often can't rescue you if you lose your way in. Save your recovery key or emergency kit on paper, somewhere your spouse could find it.
+
+Don't let any of this push you back to a notebook of repeated passwords. Reusing one password is the bigger danger for most people. When one site leaks, thieves try that same login at banks and email accounts.
+
+If you have an iPhone, Apple's Passwords app is already on it, and it's in the first group.
+
+#thewaystowealthsavings
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.

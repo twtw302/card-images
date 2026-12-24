@@ -1,0 +1,23 @@
+🔒 Someone may be able to move your retirement account to another brokerage without ever knowing your password.
+
+They open an account in your name at a different firm, using details stolen somewhere else. Then they ask that firm to bring your investments over. That's how a normal transfer works too, which is the problem. It starts at the new firm, not at yours. The request usually needs your account number, so be careful with old statements.
+
+A transfer lock closes that door. While it's on, your brokerage turns away requests to move the account. When you want to move, you turn it off first.
+
+Fidelity, Vanguard, Interactive Brokers, Robinhood, and Webull let you do it yourself in the security or account settings. J.P. Morgan and Wells Fargo have it, but customer service has to turn it on. Merrill Edge has no dedicated lock, according to an August letter from two U.S. senators to the industry's regulator, but it's worth calling to ask what restriction it can add.
+
+Schwab, Citi, E*TRADE, and Morgan Stanley are the ones to ask about. The same letter said they had no lock. A November guide reported that E*TRADE and Morgan Stanley have since added one, but the firms' own pages don't confirm it. If you're with one of the four, call and ask what it can do today.
+
+Ask one more question wherever you are: does the lock cover my IRA? Vanguard's, Robinhood's, and Webull's public pages don't clearly say. Webull does say retirement accounts pending a full distribution aren't eligible. Check that the account you care about most shows as locked.
+
+Then find out what else the lock stops. Robinhood's blocks withdrawals too. Fidelity's stops electronic money going out. Webull's leaves bank transfers alone.
+
+If you help a parent with their accounts, do this one together. The IRA may be the largest thing they own besides the house.
+
+#thewaystowealthretirement
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.

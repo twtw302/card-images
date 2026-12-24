@@ -1,0 +1,29 @@
+🍕 If your bank asks for your mother's maiden name when you set up a security question, there's a good argument for giving a completely made-up answer.
+
+Your mother's maiden name is a fact about your family. It's also something someone else may be able to look up.
+
+Other answers don't even need looking up. In a 2015 study, Google found that guessing "pizza" for favorite food worked nearly 20% of the time among English speakers, on the first try. Ten guesses got the father's middle name about 15% of the time.
+
+The federal government's own password standard now says sites shouldn't use security questions. Its example of one to avoid is the name of your first pet. Plenty of sites still ask anyway, so the fix falls to you.
+
+Treat the answer like a password. The site doesn't check whether your favorite food is really lasagna. It only checks that you type the same thing next time. So make the answer a few random words with no link to you.
+
+This only applies to recovery questions you set up yourself. When a bank, lender, or government form asks for facts about you, or quizzes you from your credit file to confirm who you are, give the true answer.
+
+Just making something up isn't enough. In the same research, 37% of people had given false answers on purpose, and it often backfired because so many picked the same fakes. Random is what helps, not merely untrue.
+
+Then save it. Google found 40% of its English-speaking U.S. users couldn't remember their own answers when they needed them. Put the question and your answer in the notes section of that login in your password manager.
+
+Use a different answer at each site. If one company gets hacked, the answer it stored shouldn't open your account somewhere else.
+
+If a site offers a passkey or an authenticator app instead of questions, take that.
+
+Start with your email, your bank, and your cell phone carrier. Those three can be used to reset nearly everything else.
+
+#thewaystowealthsavings
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
