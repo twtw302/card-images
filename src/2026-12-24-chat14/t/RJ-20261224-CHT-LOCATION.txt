@@ -1,6 +1,6 @@
 📍 Sharing your location once can turn into sharing it for years. You did it for a concert or a road trip, and nobody ever turned it off.
 
-On an iPhone, open Find My and tap People. Everyone on that list who can see you is there. Tap a name, then Stop Sharing My Location. You can also hide your location for the rest of the day.
+On an iPhone, open Find My and tap People. Check each name to see if you're sharing with them. Tap a name, then Stop Sharing My Location. You can also hide your location from someone, but sharing starts again the next day.
 
 Google Maps has its own list, and it works on both kinds of phones. Tap your photo, then Location sharing. Check it even if you have an iPhone.
 

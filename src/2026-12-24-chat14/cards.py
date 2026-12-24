@@ -60,7 +60,7 @@ T('42px 316px 1fr',None,[(c,(n(i+1),K(a),b)) for i,(c,a,b) in enumerate([
 ('','A former employer','Ask about life insurance, a final paycheck, and retirement accounts.'),
 ('','A credit bureau','Ask for a deceased notice, so no one opens accounts in that name.'),
 ('','The probate court or an attorney','Find out where the original will goes and who has authority to act.')])])
-+pn('Before you pay any bill','Your parent\'s debts are <b>usually paid by the estate, not by you.</b> You can tell a collector you need time to find the executor.')
++pn('Before you pay any bill','Your parent\'s debts are <b>usually paid by the estate, not by you.</b> A collector can\'t say you owe a debt that isn\'t yours.')
 +fn('You can owe a debt you co-signed or held jointly, and some states have other exceptions. A power of attorney ends at death. Sources: SSA; VA; CFPB; FTC, Debts and Deceased Relatives; NAIC. Checked Dec. 24, 2026.'),'.rw{padding:5px 20px;line-height:1.2}.rw .k{font-size:25px}')
 # 5 accounts
 tw(P+'ACCOUNTS9','twtw-cht-accounts-when-you-die-'+D,'What Happens to Your Accounts When You Die, Account by Account','ESTATE',
@@ -69,9 +69,9 @@ T('278px 306px 1fr',['Account','Who gets it','What they should know'],[
 ('r',('<b>Bank account,</b> your name only','<b>Your estate</b>','May wait on the court. Small estates often have a shortcut.')),
 ('',('<b>Joint bank account</b>','Usually the other owner','Goes straight to them, whatever your will says.')),
 ('',('<b>Bank account with a POD name</b>','The person you named','They bring ID and a death certificate.')),
-('',('<b>Brokerage account</b>','The TOD name, the joint owner, or your estate','The tax cost usually resets to the value on the day you died.')),
+('',('<b>Brokerage account</b>','The TOD name, the joint owner, or your estate','The tax cost usually resets at death, but often only half if it\'s joint.')),
 ('',('<b>IRA</b>','The beneficiary on file','Most heirs other than a spouse have <b>10 years</b> to empty it.')),
-('',('<b>401(k)</b>','<b>Your spouse,</b> unless they signed it away','Federal law usually puts a spouse ahead of the form.')),
+('',('<b>401(k)</b>','<b>Your spouse</b> if married, or else the name on file','A spouse comes ahead of the form unless they signed a waiver.')),
 ('r',('<b>HSA</b>','The beneficiary on file','A spouse keeps it as an HSA. <b>Anyone else owes income tax on it that year.</b>')),
 ('',('<b>529 plan</b>','The successor owner you named','That person controls it, including who it pays for.')),
 ('',('<b>Savings bonds</b>','The co-owner or POD name','With no second living name, they go to your estate.'))])
@@ -90,8 +90,8 @@ T('42px 1fr 318px',['','What changes','Who it affects'],[(c,(n(i+1),a,b)) for i,
 ('r','<b>Medicaid work rule.</b> 80 hours a month of work, school, or service, and renewal every 6 months.','Adults 19 to 64 in the expansion group'),
 ('r','<b>Medicaid back coverage</b> drops from 3 months to 2, or to 1 for expansion adults.','New applicants with older bills'),
 ('','<b>Minimum wage</b> goes up in 16 states, by $0.26 to $1.27 an hour.','Hourly workers from Arizona to Washington'),
-('b','<b>Lower income tax rates</b> in Indiana, Mississippi, Montana, Nebraska, and North Carolina.','Taxpayers in those 5 states')])])
-+fn('Match: 2027 contributions, claimed on the return you file in 2028; it shrinks above $20,500 single, $41,000 joint. The IRA limit stays $7,500 ($8,600 at 50 and older). The work rule has exemptions, and some states started early. Sources: IRS; SSA; CMS; EPI; state revenue departments. Checked Dec. 24, 2026.'),'.rw{padding:5px 20px;line-height:1.2}')
+('b','<b>Lower top income tax rates</b> in Indiana, Mississippi, Montana, Nebraska, and North Carolina.','Taxpayers in those 5 states')])])
++fn('Match: 2027 contributions, claimed on the return you file in 2028; it shrinks above $20,500 single, $41,000 joint. The IRA limit stays $7,500 ($8,600 at 50 and older). The work rule has exemptions. Some states started early, and many won\'t end coverage over it before July. Sources: IRS; SSA; CMS; EPI; state revenue departments. Checked Dec. 24, 2026.'),'.rw{padding:5px 20px;line-height:1.2}')
 # 7 property tax
 city={'Los Angeles':'','Cook':'Chicago','Harris':'Houston','Maricopa':'Phoenix','Miami-Dade':'','Kings':'Brooklyn','Riverside':'','Clark':'Las Vegas','Queens':'','King':'Seattle','Tarrant':'Fort Worth','Bexar':'San Antonio','Broward':'Fort Lauderdale','Santa Clara':'San Jose','Wayne':'Detroit','Middlesex':'Cambridge','New York':'Manhattan','Alameda':'Oakland','Hillsborough':'Tampa','Suffolk':'Long Island','Bronx':'','Nassau':'Long Island','Travis':'Austin','Franklin':'Columbus','Collin':'Plano','Hennepin':'Minneapolis','Wake':'Raleigh','Mecklenburg':'Charlotte','Cuyahoga':'Cleveland','Allegheny':'Pittsburgh','Fulton':'Atlanta','Pima':'Tucson','Duval':'Jacksonville','Oakland':'Pontiac'}
 ab={'California':'CA','Illinois':'IL','Texas':'TX','Arizona':'AZ','Florida':'FL','New York':'NY','Nevada':'NV','Washington':'WA','Michigan':'MI','Massachusetts':'MA','Pennsylvania':'PA','Ohio':'OH','Minnesota':'MN','North Carolina':'NC','Utah':'UT','Virginia':'VA','Georgia':'GA','Maryland':'MD'}
@@ -103,7 +103,7 @@ tw(P+'PTAX50','twtw-cht-property-tax-400000-home-50-counties-'+D,'Property Tax o
 H(62,'Property Tax on a $400,000 Home','in the 50 Biggest Counties')+
 fr('One year\'s bill at the rate homeowners in each county actually pay.')+
 '<div class="cd"><div class="ct">'+''.join(f'<div class="q {"r" if i<5 else "b" if i>44 else ""}"><em>{i+1}</em><span>{a}</span><b>${round(v):,}</b></div>' for i,(v,a,s) in enumerate(q))+'</div></div>'+
-pn('Buying in California or Florida?','These averages include people who bought years ago under a tax cap. <b>A new buyer usually pays more than the figure shown.</b>')+
+pn('Buying in California, Florida, or Michigan?','These averages include people who bought years ago under a tax cap. <b>A new buyer usually pays more than the figure shown.</b>')+
 fn('Total real estate taxes paid divided by total home value, times $400,000. Your city, exemptions, and purchase date change the bill. Counties ranked by population. Source: U.S. Census Bureau, 2025 American Community Survey (tables B25090, B25082, B01003), our math. Checked Dec. 24, 2026.'),
 '.ct{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:repeat(25,1fr);flex:1}.q{display:grid;grid-template-columns:34px 1fr auto;align-items:center;padding:0 18px 0 14px;border-bottom:1px solid #e5e2dc;border-right:1px solid #e5e2dc;font-size:21px;color:#293352;font-weight:600;line-height:1}.q i{font-style:normal;font-weight:400;font-size:18px;color:#5b6478;margin-left:4px}.q em{font-style:normal;font-size:17px;color:#5b6478;font-weight:400}.q b{font-family:Lora,serif;font-size:25px}.q.r{background:#fcf2f3}.q.r b{color:#A51C30}.q.b{background:#e3ecf5}.q.b b{color:#3e74b4}.fr{margin-bottom:10px}.pn{margin-top:10px;padding:11px 24px 13px}.pn .x{font-size:26px}')
 # 8 reader question
@@ -128,9 +128,9 @@ T('42px 1fr 312px 312px',['','Setting','iPhone','Android'],[(c,(n(i+1),K(a,b),x,
 ('','Age limits on apps','Match them to your child\'s age.','Content &amp; Privacy Restrictions','Controls, Google Play, content filters'),
 ('','A bedtime','Apps go quiet overnight.','Screen Time Schedule','Screen time, Downtime'),
 ('','Who can contact them','Start with people they know.','Allowed Contacts','Controls, Contacts, calls &amp; text'),
-('','Nude photo warnings','Blurs the image first.','Communication Safety','Contacts, calls &amp; text, Sensitive content warnings'),
-('','Location sharing','For a lost phone or a late ride.','Family Sharing, in Find My','Location tab'),])])
-+pn('Where to find these','<b>iPhone:</b> Settings, Family, your child\'s name. <b>Android:</b> the Family Link app on your phone.')
+('','Nude photo warnings','Blurs the image first.','Communication Safety','Controls, Contacts, calls &amp; text, Sensitive content warnings'),
+('','Location sharing','For a lost phone or a late ride.','Settings, Family, Location Sharing','Location tab'),])])
++pn('Where to find these','<b>iPhone:</b> Settings, Family, your child\'s name (1 to 6). <b>Android:</b> the Family Link app on your phone.')
 +fn('iPhone steps are for iOS 27 with Family Sharing and a Child Account. Android steps are for a supervised Google Account. Purchase approval on Android covers buying through Google Play\'s billing. Sources: Apple Support; Google Family Link Help. Checked Dec. 24, 2026.'),'.rw{padding:5px 18px;line-height:1.18;column-gap:14px}.rw .k{font-size:25px}')
 rj(R+'VENMOCASH','rj-cht-venmo-cash-app-6-settings-'+D,'6 Venmo and Cash App Settings to Change Before You Send Money','MONEY APPS',
 H(56,'6 Venmo and Cash App Settings to','Change Before You Send Money')+
@@ -139,9 +139,9 @@ T('42px 1fr 372px',['','Venmo','Where'],[(c,(n(i),K(a,b),w)) for i,c,a,b,w in [
 (2,'','Hide your past payments','Changing number 1 only covers new ones.','Same Privacy screen, past payments'),
 (3,'','Hide your friends list','It shows who you know, which helps an impersonator.','Privacy, Friends List, <b>Private</b>')]],'fx')+'<div style="height:14px"></div>'+
 T('42px 1fr 372px',['','Cash App','Where'],[(c,(n(i),K(a,b),w)) for i,c,a,b,w in [
-(4,'hi','Turn on Security Lock','It asks for your face, fingerprint, or PIN before money moves.','Profile icon, Security, <b>Security Lock</b>'),
+(4,'hi','Turn on Security Lock','Choose "Sending payments" so it asks for your face, fingerprint, or PIN.','Profile icon, Security, <b>Security Lock</b>'),
 (5,'','Limit who can request money','Random requests are a common scam.','Profile icon, Privacy, Payment requests, <b>Contacts only</b>'),
-(6,'','Turn on payment alerts','You find out within minutes if someone else sends money.','Profile icon, Notifications')]])
+(6,'','Turn on payment alerts','You find out sooner if someone else sends money.','Profile icon, Notifications')]])
 +pn('What no setting can fix','These apps work like cash. <b>If you send money to the wrong person or a scammer, you may not get it back.</b> Check the name and photo first.')
 +fn('Menu names can change with app updates. Sources: Venmo Help Center and User Agreement; Cash App Support and Security pages. Checked Dec. 24, 2026.'),'.rw{padding:10px 20px}')
 rj(R+'DOORBELL','rj-cht-doorbell-camera-4-settings-'+D,'Who Can See Your Doorbell Camera Video (and 4 Settings That Keep It Yours)','PRIVACY',
@@ -151,20 +151,20 @@ T('330px 1fr',['Who','When they can see it'],[
 ('',(K('The camera company'),'Saved clips sit on its servers. End-to-end encryption locks it out.')),
 ('',(K('Police'),'When you share a clip, with a search warrant, or in some emergencies.'))],'fx')+'<div style="height:14px"></div>'+
 T('42px 1fr 384px',['','Setting to change','Ring example, in Control Center'],[(c,(n(i+1),K(a,b),w)) for i,(c,a,b,w) in enumerate([
-('b','Remove old shared users','An ex, a former roommate, or a past house sitter.','Shared Users'),
-('b','Save clips for less time','A clip that\'s gone can\'t be requested or leaked.','Video Management, Video Storage Time'),
+('b','Remove old shared users','An ex, a former roommate, or a past house sitter.','User Permissions'),
+('b','Save clips for less time','Covers new clips only. Delete old ones yourself.','Video and Snapshot Storage'),
 ('b','Turn on end-to-end encryption','Only your enrolled devices can open the video.','Video Encryption'),
-('b','Choose your police request setting','Sharing is always your choice when police ask you.','Public Safety')])])
+('b','Choose your police request setting','You can always say no when police ask.','Public Safety')])])
 +pn('The trade-off','With end-to-end encryption on, <b>shared users and some smart alerts stop working.</b> Decide which matters more to you.')
 +fn('Settings and names differ by brand; look for a privacy or security menu in your camera\'s app. End-to-end encryption isn\'t available on every model. Sources: Ring Support (Control Center, end-to-end encryption, Community Requests, law enforcement guidelines). Checked Dec. 24, 2026.'),'.rw{padding:8px 20px}')
-rj(R+'CARDATA','rj-cht-car-driving-data-4-settings-'+D,'Your Car Shares Your Driving Data, and 4 Settings to Turn It Off','CARS',
-H(58,'Your Car Shares Your Driving Data,','and 4 Settings to Turn It Off')+
+rj(R+'CARDATA','rj-cht-car-driving-data-4-settings-'+D,'Your Car May Share Your Driving Data, and 4 Settings to Turn It Off','CARS',
+H(50,'Your Car May Share Your Driving Data,','and 4 Settings to Turn It Off')+
 fr('Many newer cars send location, speed, and hard braking to the automaker. Some of it has reached insurers.')+
 T('42px 1fr 420px',['','Setting','Where to look'],[(c,(n(i+1),K(a,b),w)) for i,(c,a,b,w) in enumerate([
-('','The switch in the car','Turn off vehicle and driving data sharing on the screen.','<b>Ford:</b> Settings, Privacy, Data sharing with Ford'),
+('','The switch in the car','Turn off vehicle and driving data sharing on the screen.','<b>Ford:</b> Settings, then look for privacy or data sharing'),
 ('','The switch in the automaker\'s app','Look for data, privacy, or connected services.','<b>Toyota:</b> Account, Data Privacy Portal, decline the Vehicle Connectivity Consent'),
 ('','Driving scores','Leave any program that grades your driving or offers an insurance quote from it.','Often called Driving Score, Driver Feedback, or Driving Insights'),
-('','Sharing with other companies','This can be separate from sharing with the automaker.','<b>Ford app:</b> Privacy and data sharing, Manage Data with Third Parties')])])
+('','Sharing with other companies','This can be separate from sharing with the automaker.','<b>Ford app:</b> Account, Legal and privacy, Privacy and data sharing')])])
 +pn('See what\'s already out there','LexisNexis collects driving data for insurers. <b>You can get your report once a year at no charge,</b> dispute mistakes, and ask for a freeze.')
 +fn('Turning sharing off can also turn off remote start, crash alerts, and stolen-car help. A January 2026 FTC order bars GM from giving driving data to consumer reporting agencies for 5 years. Sources: FTC; CFPB; Ford and Toyota privacy pages. Checked Dec. 24, 2026.'),'.rw{padding:12px 20px}')
 rj(R+'LOCATION','rj-cht-who-sees-your-location-5-settings-'+D,'Who Can See Your Location Right Now (and 5 Settings to Check)','PRIVACY',

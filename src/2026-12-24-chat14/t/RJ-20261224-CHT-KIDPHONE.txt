@@ -6,7 +6,7 @@ Next, lock the settings. On an iPhone, set a Screen Time passcode that's differe
 
 Set the age limit for apps while you're there. Then pick a bedtime for the phone, so apps go quiet at night while calls from you still come through.
 
-The next two are about people. You can limit who your child can call and text, and both systems can blur a photo that looks like nudity before your child sees it. Check that it's on, and tell your child why.
+The next two are about people. You can limit who your child can call and text in the phone's main apps, and both systems can blur a photo that looks like nudity before your child sees it. Check that it's on, and tell your child why.
 
 Last, turn on location sharing. It finds a lost phone, and it saves a lot of "where are you" texts.
 

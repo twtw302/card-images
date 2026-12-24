@@ -1,14 +1,14 @@
-🚗 If your car connects to an app, it may be sending the automaker your location, your speed, and how hard you brake. In January 2026, the FTC finalized an order against GM and OnStar for collecting and selling that kind of data without clear consent.
+🚗 If your car connects to an app, it may be sending the automaker your location, your speed, and how hard you brake. In January 2026, the FTC finalized an order settling claims that GM and OnStar collected and sold that kind of data without clear consent.
 
 That order covers one company. For any other brand, the settings are up to you.
 
-Start on the car's own screen. Look under Settings for Privacy, Connectivity, or Data Sharing. On many newer Fords, there are separate switches for vehicle data and driving data.
+Start on the car's own screen. Look under Settings for Privacy, Connectivity, or Data Sharing. Ford lists vehicle data and driving data separately, and the taps vary by model.
 
 Then check the automaker's app, because it can have its own controls. In the Toyota app, go to Account, then Data Privacy Portal, pick your vehicle, and look for the Vehicle Connectivity Consent. Toyota says declining it turns off all data transmission from the car.
 
 Look for a driving score next. It can be sold as a coaching tool or a way to get an insurance discount. If you didn't mean to sign up, leave the program.
 
-Sharing with other companies can be a separate choice. In the Ford app, it's listed as Manage Data with Third Parties.
+Sharing with other companies can be a separate choice. In the Ford app, it's listed as Manage Data with Third Parties, and it covers Google Maps and your preferred dealer.
 
 Think about the trade before you turn everything off. You may lose remote start, automatic crash calls, and help finding a stolen car. If those matter to you, turn off the driving score and outside sharing, and leave the rest on.
 
