@@ -1,4 +1,4 @@
-🏠 A fixed rate keeps your loan payment the same for as long as you have the loan. It does nothing for the part of your payment that goes to property taxes and insurance.
+🏠 On most fixed-rate loans, the loan payment stays the same for as long as you have the loan. A fixed rate does nothing for the part of your payment that goes to property taxes and insurance.
 
 That part sits in an escrow account. Your servicer collects a slice of the yearly bills each month, pays them when they come due, and redoes the math once a year.
 
@@ -8,9 +8,9 @@ So a $2,000 payment becomes $2,200. After a year the catch-up ends, and it drops
 
 Your own shortage could be larger or smaller. It depends on when the bills were paid and whether your servicer raised its cushion. Federal rules let it hold up to one-sixth of a year's escrow bills as extra, or about two months' worth.
 
-Check the two bills first. Compare the tax figure with your county's, and look for a homestead or senior exemption that dropped off. Then compare the premium with your policy. If your coverage lapsed, the servicer may have bought insurance for you, and that usually costs more than a policy you find yourself.
+Check the two bills first. Compare the tax figure with your local tax bill, and look for a homestead or senior exemption that dropped off. Then compare the premium with your policy. If your coverage lapsed, the servicer may have bought insurance for you, and that usually costs more than a policy you find yourself.
 
-If the shortage is at least one month's escrow payment, your servicer can't demand it all at once. When it asks you to repay, it has to spread that over at least 12 months. You can ask to pay it sooner, which removes the catch-up but not the higher bills.
+If the shortage is at least one month's escrow payment, your servicer can't demand it all at once. When it asks you to repay, it has to spread that over at least 12 months. A negative balance follows a different rule and can be collected faster. You can also ask to pay a shortage sooner, which removes the catch-up but not the higher bills.
 
 If a number looks wrong, call first. Then send a written notice of error to the address your servicer uses for errors, which may not be the one you send payments to.
 

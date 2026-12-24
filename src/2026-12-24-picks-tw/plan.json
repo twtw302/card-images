@@ -13,5 +13,25 @@
   "hex": "4b21de93037ab043",
   "txt": "sha256:07ed3520d0dd3f678f2536c22b3cdaf03883d4267364e3901c66a9fdde951f6a:/home/claude/card-images/src/2026-12-24-picks-tw/t/P3.txt",
   "ig": "sha256:81c7968e41a7da30ae08ff81fbbb773f7fcc79376ee071f09d76b19966024bc9:/home/claude/card-images/src/2026-12-24-picks-tw/t/P3.ig.txt"
+ },
+ "P4": {
+  "hex": "062773a46ca8de4a",
+  "txt": "sha256:bbb023250c5394e840d23221b517ce03ce3a5540037b9a971f65f59d2fba52c9:/home/claude/card-images/src/2026-12-24-picks-tw/t/P4.txt",
+  "ig": "sha256:11d227dac0f2b2a64a94eb8cce8aef0b698778c75b89f99fff83fc8d360b9159:/home/claude/card-images/src/2026-12-24-picks-tw/t/P4.ig.txt"
+ },
+ "P5": {
+  "hex": "07a32d7e07eb644b",
+  "txt": "sha256:7d9a845843dc0586bc4c879d019f141f822304ad07c1fc742f1587bdeda733a3:/home/claude/card-images/src/2026-12-24-picks-tw/t/P5.txt",
+  "ig": ""
+ },
+ "P6": {
+  "hex": "578b0a1b82d0508b",
+  "txt": "sha256:79b943529080a203edd9065dcd77478a8d1d36b3224c3bf2d43e295c447efeac:/home/claude/card-images/src/2026-12-24-picks-tw/t/P6.txt",
+  "ig": "sha256:3cddc4daca7d0db4aedff6f18f1f8de332865fbaa0df6cd0de4a2d6fdc0179b7:/home/claude/card-images/src/2026-12-24-picks-tw/t/P6.ig.txt"
+ },
+ "P7": {
+  "hex": "1243921d0ebced2f",
+  "txt": "sha256:78f79ad2389e3d41e3de6ffe383910d736792cbbc01f535c7f627e3e1d459d62:/home/claude/card-images/src/2026-12-24-picks-tw/t/P7.txt",
+  "ig": "sha256:328e2c28693093915c08c570994d32c61e969db78eeef4a509adcc6ca11e37f7:/home/claude/card-images/src/2026-12-24-picks-tw/t/P7.ig.txt"
  }
 }
