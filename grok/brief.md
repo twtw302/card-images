@@ -339,3 +339,20 @@ R.J. Weiss page:
 - 12-31 Is a State Income Tax Refund Taxable on Your Federal Return?
 - 01-01 Can You Deduct a Loss on a Hobby or Collection?
 - 01-02 Can You Still Negotiate Mortgage Terms at Closing?
+
+### Added December 24, chat batch of 13, The Ways To Wealth
+- 12-27 10 New Money Rules That Start January 1, 2027, and Who Each One Affects
+- 12-27 Can a Grandparent Claim a Trump Account?
+- 12-28 What Happens to Your Accounts When You Die, Account by Account
+- 12-28 You Had a Baby in 2026, and 8 Money Steps Before the First Birthday
+- 12-30 When a Parent Dies, These 10 Calls Come First
+- 12-30 Raising a Grandchild, and 8 Programs That Can Help Pay
+- 01-01 Property Tax on a $400,000 Home in the 50 Biggest Counties
+- 01-03 Trump Account vs. Custodial Account for Your Child, Side by Side
+
+### Added December 24, chat batch of 13, R.J. Weiss page
+- 12-25 Your Kid Got a Phone for Christmas, and 7 Settings to Turn On First
+- 12-30 Who Can See Your Location Right Now (and 5 Settings to Check)
+- 01-03 6 Venmo and Cash App Settings to Change Before You Send Money
+- 01-03 Your Car May Share Your Driving Data, and 4 Settings to Turn It Off
+- 01-04 Who Can See Your Doorbell Camera Video (and 4 Settings That Keep It Yours)
