@@ -1,0 +1,4 @@
+# Bench note, Dec 10 upload run (1:30 PM)
+Scheduled today from the bench: all 10 run C refreshes (Dec 9), checked by this run's own independent fact-check (6 PASS, 4 PASS WITH FIX, captions only; fixes applied to the posted captions: Airbnb 'through March 2027' removed, house card TOD count to 'most states' and Medicaid after-55 limit, paid collection reply sentence dropped, HPV line reworded). The 11:03 run left no verdict file (project full).
+Bench now: no passed, unscheduled refreshes on hand. Held by R.J.: TW-1209-05, RJ-1208-02, RJ-1208-07, RJ-1207-01, RJ-1207-03, RJ-1207-07, TW-1206-07. F2 (Remarry Before 60 refresh, opens Dec 15) approved for the next refresh run.
+Short: TW Dec 13 to 16 has 46 open slots; RJ Dec 12 to 16 has 32. Refreshes built now open Dec 23 or later under the 30-day rule, so near days need picks.
