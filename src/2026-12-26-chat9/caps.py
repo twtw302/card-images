@@ -31,7 +31,7 @@ Most of that help doesn't come from a nursing home. Much of it comes from family
 
 When care is paid for, Medicaid covers 43% of the total and families cover 37%. Regular Medicare isn't built for this. It covers short skilled care after a hospital stay, but it doesn't pay for ongoing help with bathing or dressing.
 
-You can't know which group you'll be in. You can decide who would step in. Sign a financial power of attorney and a health care power of attorney while you're healthy, and tell those people where the papers are.""",
+You can't know which group you'll be in. You can decide who would step in. Sign a financial power of attorney and a health care power of attorney while you're healthy, and tell those people where the papers are. Update them if you move to a new state.""",
 "The study puts the average lifetime cost of paid care at about $120,900 in 2020 dollars, but averages hide a lot here. More than half of people use no paid care at all, and about 15% go past $250,000. Have you talked with your family about who would help you?",
 '(To "Doesn\'t Medicare pay for a nursing home?") For a short time, after a qualifying hospital stay. It pays in full for days 1 to 20 of skilled care and part of days 21 to 100. After that, or if you only need help with daily tasks, it doesn\'t pay.',
 '(To "Should I buy long-term care insurance?") It depends on your savings, your health, and who could care for you. People with very little saved often end up on Medicaid, and people with a lot can often pay themselves. It\'s worth pricing for the group in between, usually in your 50s or early 60s.',
@@ -71,7 +71,7 @@ Use your own bills for this, not the state number. Add up the last 12 months of 
 
 That total is what your house costs you in retirement. It's worth knowing before you decide how much income you need, or whether to stay.
 
-If your property tax is the biggest piece, ask your county about senior exemptions and freezes. Many states have them, and you usually have to apply.""",
+If your property tax is the biggest piece, ask your county about senior exemptions and freezes. Many states have them, and you usually have to apply. For insurance, get a new quote every couple of years and check that the policy still covers what it would cost to rebuild. Don't drop the coverage just because the lender no longer requires it.""",
 "A few notes on the numbers. The insurance figures are for 2023, the newest year the state data covers, and premiums have gone up in many places since then. The tax figure is the median, so half of homeowners pay more. How close is your state's total to what you pay?",
 '(To "My taxes are way higher than that!") That happens a lot, since the number is the middle bill for the whole state. Counties in the same state can be thousands of dollars apart, often because home values are so different.',
 '(To "Why isn\'t gas or oil heat included?") It varies too much by home. Some houses heat with electricity, so it\'s already in the bill, and others use natural gas, propane, or oil. If yours does, add your last 12 months of heating bills to the total.',
@@ -107,7 +107,7 @@ A leftover 2026 can be a good buy in January. Dealers often want last year's car
 
 The base trim is also the hardest to find. Dealers tend to stock the ones that cost more. Ask for the total price in writing, with every dealer fee, before you drive over.
 
-Then compare it with a two- or three-year-old version of the same car. With models that hold their value well, the used one may not save you as much as you'd think, and a new car often gets a lower loan rate.""",
+Then compare it with a two- or three-year-old version of the same car. With models that hold their value well, the used one may not save you as much as you'd think, and a new car often gets a lower loan rate. Look at the monthly payment, the loan length, and what you'd pay in total, since a long loan can make a cheap car cost a lot more.""",
 "Before you pick by price alone, get an insurance quote on the exact model. Two cars with the same sticker can cost very different amounts to insure. What did you pay for your last car, and was it new or used?",
 '(To "Can I negotiate the delivery charge?") Not usually. It\'s set by the manufacturer and it\'s the same no matter how close you live to the factory. You can negotiate the price of the car itself and any extras the dealer added.',
 '(To "What about the Nissan Versa?") Nissan stopped making it, and it was the last new car with a base price under $20,000. If you still see one on a lot, check the model year and the full warranty start date.',
@@ -124,7 +124,7 @@ You can often fix this with one text. Ask the person who gave it to you for a ph
 
 For something bought on Amazon, the order number is what matters. It's 17 digits and it's on the packing slip or gift receipt. The refund comes as an Amazon gift card, as long as the order was marked as a gift.
 
-Watch the deadlines as well. Kohl's and Macy's take most holiday purchases back through January 31. JCPenney does too, but only with a receipt or gift receipt. Best Buy's holiday window for most items ends January 15, and phones can be due sooner.""",
+Watch the deadlines as well. Kohl's and Macy's take most holiday purchases back through January 31. JCPenney does too, but only with a receipt or gift receipt. Best Buy's holiday window for most items ends January 15, and phones can be due sooner. If you're not sure, call before you go.""",
 "One more option if the store says no: ask to exchange it for the same item in another size or color. Some stores are more flexible about that than about giving you credit. Have you ever gotten back a lot less than a gift was worth?",
 '(To "Will the person who gave it to me find out?") In most stores, no. If you return it by mail or through an account lookup, the giver may get an email, so return it in person if you\'d rather keep it quiet.',
 '(To "Why do they need my ID?") Stores use it to limit return fraud. Your information goes into a database that tracks returns without a receipt, sometimes run by an outside company. If you don\'t want to share it, you\'ll need some proof of purchase.',
@@ -162,7 +162,7 @@ Watch out for the options that only look like activity. Moving points between Ma
 
 Before you spend money to save points, check what they're worth. A thousand hotel points may only be worth a few dollars.
 
-Take 10 minutes this week. Log in to each account, write down the balance and the expiration date, and put a reminder in your phone for two months before.""",
+Take 10 minutes this week. Log in to each account, write down the balance and the expiration date, and put a reminder in your phone for two months before that date.""",
 "If your American miles already expired, you may be able to get them back. American lets you reactivate expired miles for a fee within 24 months, so compare the cost with what the miles would buy. How many old accounts do you have with points sitting in them?",
 '(To "What about my credit card points?") Bank points usually stay put as long as the account is open and in good standing. The risk is closing the card. Use them or move them before you cancel it.',
 '(To "What happens to my miles if I die?") It depends on the program. Some will move them to a family member with the right paperwork, and others say they\'re gone. Keep a list of your account numbers where your family can find it.',

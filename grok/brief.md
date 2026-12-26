@@ -375,3 +375,15 @@ R.J. Weiss page:
 ### Added December 25, 1:30 PM run, The Ways To Wealth
 - 12-31 8 Places to Keep Your Photos and Files at No Extra Cost
 - 01-03 12 Medicare Terms to Know Before 65, With the 2027 Numbers
+
+## Already scheduled, added December 26 (nine chat cards; 36 older posts also moved to January 4 to 30)
+
+- TW: After 65, How Likely Are You to Need Long-Term Care? (2026-12-30T20:54)
+- TW: Who Can Access Your Photos and Accounts After You Die? (2027-01-04T18:15)
+- TW: 3 Costs of a Paid-Off Home, Compared Across All 50 States (2027-01-06T12:04)
+- TW: Medicare in 2027: What Changes and What It Costs (2027-01-10T12:04)
+- RJ: No Gift Receipt? What 12 Major Stores Will Give You Back (2027-01-01T16:55)
+- RJ: When Airline Miles and Hotel Points Expire, Program by Program (2027-01-01T21:20)
+- RJ: Paid Every 2 Weeks? Find Your 3-Paycheck Months in 2027 (2027-01-02T19:34)
+- RJ: 15 Major Car Insurers, Ranked by Complaint Rate (2027-01-04T12:30)
+- RJ: The Cheapest New Cars You Can Buy in 2027 (2027-01-05T17:48)
