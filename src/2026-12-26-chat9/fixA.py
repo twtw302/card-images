@@ -1,0 +1,8 @@
+def ap(f,L):
+    s=open(f).read()
+    for a,b in L:
+        assert s.count(a)==1,(f,s.count(a),a); s=s.replace(a,b)
+    open(f,'w').write(s)
+if __name__=='__main__':
+    ap('cards.py',[("Settings, Accounts Center, Personal details, <b>Memorialization</b>","Accounts Center, Account ownership and control, <b>Memorialization</b>"),("They look after your page.","They look after your profile."),("Print it and keep it with your will.","Print it and keep it with your estate papers."),("contact Amazon with a death certificate, and","contact Amazon with a death certificate and estate papers, and")])
+    ap('caps.py',[("once you've been out of the hospital or a nursing facility for 60 days in a row","once you've gone 60 days in a row without hospital or skilled nursing care"),("there's no fee or interest. It won't lower the total.","there's no fee or interest. Signing up early in the year works best. It won't lower the total."),("It often comes from a spouse or a daughter who isn't paid.","Much of it comes from family and friends who aren't paid."),("a legacy contact looks after your page once","a legacy contact looks after your profile once"),("lets a person look after your page but","lets a person look after your profile but"),("they'll need both that key and a death certificate.","they'll need both that key and a death certificate. Access lasts three years, and then Apple deletes the account."),("Your phone's passcode is worth writing down and keeping with your will too.","Your phone's passcode is worth writing down too. Store it somewhere safe that your family knows about, but don't put it in the will itself, which can become public."),("All of this takes about 15 minutes. If","None of this takes long. If")])

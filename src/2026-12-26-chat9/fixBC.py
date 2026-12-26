@@ -1,0 +1,33 @@
+from fixA import ap
+ap('cards.py',[
+("q(\"Lowe's\",'In-store credit, if approved','Not listed','Yes'),","q('Nordstrom','Gift card, if approved','Current price','Yes'),"),
+("last 60 days','Maybe')","last 60 days','Yes')"),
+("You need the 17-digit order number","Needs the 17-digit order number"),
+("It can get you the full price instead","It can get you what they paid instead"),
+("('Safeco','Safeco Ins. Co. of America',1.62)","('Safeco','Now sold as Liberty Mutual',1.62)"),
+("0.50 is half as many complaints.","0.50 is half what you\\'d expect."),
+("<b>Buy something small through the program\\'s shopping or dining portal.</b> One posted purchase counts as earning. Leave a few weeks for it to show up.","<b>American, Marriott, Hilton, IHG, and Wyndham have dining programs.</b> Link a card, and one posted meal counts as earning."),
+("Alaska and Hawaiian now share Atmos Rewards.","Alaska and Hawaiian share Atmos Rewards, which can lock an account idle for 2 years."),
+("('Chevrolet Trailblazer LS','2026','SUV',23600,1795)","('Chevy Trailblazer Limited LS','2027','SUV',23600,1795),('Subaru Impreza','2027','Hatch',24595,1295),('Kia K4 Hatchback EX','2027','Hatch',25090,1245)"),
+(",('Buick Envista Preferred','2026','SUV',24700,1795),('Toyota Corolla Cross L','2027','SUV',25535,1595)]","]"),
+("the Trax starts at $25,495 when it arrives","it starts at $25,495 with delivery when it arrives"),
+("Low-speed vehicles left out. The Mitsubishi Outlander Sport ($23,995 before delivery) would also rank here.","Two that could join the list: the Mitsubishi Outlander Sport ($23,995 before delivery) and the Slate electric truck ($26,400 with delivery), which just started production."),
+("Tax is the median paid on owner-occupied homes.","Tax is the median paid on owner-occupied homes, with or without a mortgage."),
+("so many employers pay that check on","so employers often pay that check on"),
+])
+ap('caps.py',[
+("Kohl's, Macy's, and JCPenney take most holiday purchases back through January 31, but electronics and phones can be due much sooner. Best Buy's holiday window for most items ends January 15.","Kohl's and Macy's take most holiday purchases back through January 31. JCPenney does too, but only with a receipt or gift receipt. Best Buy's holiday window for most items ends January 15, and phones can be due sooner."),
+("it's on the packing slip or gift receipt.","it's on the packing slip or gift receipt. The refund comes as an Amazon gift card, as long as the order was marked as a gift."),
+("T.J. Maxx, Lowe's, and Best Buy credit; Amazon","T.J. Maxx, Nordstrom, and Best Buy credit; Amazon"),
+("Safeco was the only one above average, at 1.62.","Safeco was the only one above average, at 1.62. Liberty Mutual retired the Safeco name in April 2026, but your policy papers may still show it."),
+("A company at 0.50 has half the complaints you'd expect for its size.","A company at 0.50 has half the complaints you'd expect for the premiums it collects."),
+("Delta, United, Southwest, JetBlue, and Alaska all let you keep your miles without doing anything. American is the big exception. If nothing happens in your account for 24 months, the whole balance goes away.","Miles at Delta, United, Southwest, and JetBlue don't expire. Alaska's don't either, but it can lock an account after two years with no activity. American is the big exception. If nothing happens in your account for 24 months, the whole balance goes away, unless you're under 21 or the main cardholder on an American card."),
+("For the rest, it doesn't take a trip to keep them. Many of these programs have a shopping or dining portal, and one small purchase counts as earning. Buying something you needed anyway is enough, as long as you go through the program's link and give it time to post.","You don't always need a trip to keep them. American, Marriott, Hilton, IHG, and Wyndham have dining programs, and one meal at a participating restaurant counts as earning. Sign up and link your card first, and give it time to post."),
+("for a fee within 24 months, or sometimes through a special offer, so compare","for a fee within 24 months, so compare"),
+("The lowest price you can pay for a new car right now is about $22,500, and that's before tax.","The lowest starting price on a new car right now is about $22,500 with delivery, and that's before tax."),
+("Four of these are still 2026 models, because the 2027 versions aren't on sale yet or haven't been priced. The Trax is the one to watch.","Two of these are still 2026 models, the Trax and the Elantra. The Trax is the one to watch."),
+("it was the last new car that started under $20,000","it was the last new car with a base price under $20,000"),
+("Paid every week? You'll have five paychecks in January, April, July, October, and December of 2027 if you're paid on Fridays.","Paid every week? If it's on Fridays, you'll have five paychecks in April, July, October, and December of 2027, and in January too if your January 1 check isn't sent early."),
+("so many employers will send that check","so employers often send that check"),
+("Counties can be very far apart. In Illinois, for example, a house near Chicago can owe several times what a similar house owes downstate.","Counties in the same state can be thousands of dollars apart, often because home values are so different."),
+])

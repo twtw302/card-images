@@ -1,0 +1,74 @@
+{
+ "TW-20261226-CHT-LTCODDS": {
+  "d": "2026-12-30",
+  "t": "20:54",
+  "ig": "",
+  "hex": "e6e12456c1fdc5df",
+  "txt": "sha256:72157a8ea993c3921a393025c037ab1881044ec1f8a9a0acb11dc97a383fc8ec:/home/claude/card-images/src/2026-12-26-chat9/t/TW-20261226-CHT-LTCODDS.txt",
+  "igtxt": ""
+ },
+ "TW-20261226-CHT-PHOTOS": {
+  "d": "2027-01-04",
+  "t": "18:15",
+  "ig": "2027-01-05T12:34",
+  "hex": "8131dfac18fe62f1",
+  "txt": "sha256:897dfe7ecaf6d31b752362ce84138595c2481b9ce52463d4ad157bce865ab9fb:/home/claude/card-images/src/2026-12-26-chat9/t/TW-20261226-CHT-PHOTOS.txt",
+  "igtxt": "sha256:f1be9798f4dbeb7a037a68b5bcd018d690ccf0e3de8fe3c4bbf94f29bf41f919:/home/claude/card-images/src/2026-12-26-chat9/t/TW-20261226-CHT-PHOTOS.ig.txt"
+ },
+ "TW-20261226-CHT-PAIDHOME": {
+  "d": "2027-01-06",
+  "t": "12:04",
+  "ig": "2027-01-06T12:34",
+  "hex": "845a70274483841a",
+  "txt": "sha256:a677aa4b58503fb59a0ce21c8a5623c3019af397672eea8d7fb93f7e2c2414e2:/home/claude/card-images/src/2026-12-26-chat9/t/TW-20261226-CHT-PAIDHOME.txt",
+  "igtxt": "sha256:a2811c45314d44aa8c8f02b40ead659ce531f978d25d1420dc294e6ac42aa14b:/home/claude/card-images/src/2026-12-26-chat9/t/TW-20261226-CHT-PAIDHOME.ig.txt"
+ },
+ "TW-20261226-CHT-MED27": {
+  "d": "2027-01-10",
+  "t": "12:04",
+  "ig": "",
+  "hex": "0737485461412fd8",
+  "txt": "sha256:a375905fab02796301840bf8ea88deff94dfa8e3195a3f25eb1ccd561a1f25e3:/home/claude/card-images/src/2026-12-26-chat9/t/TW-20261226-CHT-MED27.txt",
+  "igtxt": ""
+ },
+ "RJ-20261226-CHT-NORECEIPT": {
+  "d": "2027-01-01",
+  "t": "16:55",
+  "ig": "2027-01-01T17:25",
+  "hex": "6dcc02f516c07055",
+  "txt": "sha256:dd79559fa48b24c2f8996d5bf176438de2c4e90ff000d5c6ef83a153fac3c43d:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-NORECEIPT.txt",
+  "igtxt": "sha256:51afc7e4d432e1666df21bd2ac790b571b4bf36ee1c36e804c40d6105a895502:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-NORECEIPT.ig.txt"
+ },
+ "RJ-20261226-CHT-EXPIRE": {
+  "d": "2027-01-01",
+  "t": "21:20",
+  "ig": "2027-01-02T10:17",
+  "hex": "0ab160ca83e28d43",
+  "txt": "sha256:0457c6e60d49296f7a9764b16baddd69747cfddca45de684a41f5b9d8d06125b:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-EXPIRE.txt",
+  "igtxt": "sha256:948c7b6ab47e3b9d7039b0fb606945f8016d1abfcc6f2c38301b6fc6f9083209:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-EXPIRE.ig.txt"
+ },
+ "RJ-20261226-CHT-PAY3": {
+  "d": "2027-01-02",
+  "t": "19:34",
+  "ig": "2027-01-02T20:04",
+  "hex": "fd622a3f293a1449",
+  "txt": "sha256:b88b4188c01e81c356b28879ca3952b27330968f0d5cfae9d1ce4a3d824a7a4f:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-PAY3.txt",
+  "igtxt": "sha256:ace97148e825801eb664d52013367972c253cb2545084822c992f51e3ebf6c57:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-PAY3.ig.txt"
+ },
+ "RJ-20261226-CHT-COMPLAINTS": {
+  "d": "2027-01-04",
+  "t": "12:30",
+  "ig": "2027-01-05T18:48",
+  "hex": "cac9be9c9773eac6",
+  "txt": "sha256:600ba3a1dcbbaeb20b36fee3515134233eeaa9821c8f9097b3412d4f7879a8e8:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-COMPLAINTS.txt",
+  "igtxt": "sha256:5153de9ad1652e8b95f2758e8e6f8fca7f6effd9c8f30070d4eeb0fbf82b56a8:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-COMPLAINTS.ig.txt"
+ },
+ "RJ-20261226-CHT-CHEAPCARS": {
+  "d": "2027-01-05",
+  "t": "17:48",
+  "ig": "2027-01-05T21:50",
+  "hex": "d93d2f36ce63c3b0",
+  "txt": "sha256:c9266fabdcf5ac020f38e60998977d0773ba6475e99cdf1c2e10a3b2159ad8c0:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-CHEAPCARS.txt",
+  "igtxt": "sha256:58de7500b20c95b10f8c08f9e8d0a30505ffd5f47b49deb863db6e750aa1be9c:/home/claude/card-images/src/2026-12-26-chat9/t/RJ-20261226-CHT-CHEAPCARS.ig.txt"
+ }
+}
