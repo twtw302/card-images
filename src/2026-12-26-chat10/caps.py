@@ -42,7 +42,7 @@ add(J+'NOAI','savings',"""📱 If your phone started summarizing your texts or a
 
 Apple used to have one switch for all of it. With iOS 27, that switch is gone. Now you turn off the new Siri in one place, notification summaries in another, and the Messages and Mail summaries inside each app's settings.
 
-The summaries are where I'd start. They shorten what someone wrote to you, and a short version of a text from your doctor or your bank can leave out the part you needed.
+The summaries are a good place to start. They shorten what someone wrote to you, and a short version of a text from your doctor or your bank can leave out the part you needed.
 
 On Android, the big one is Gemini. You can set the digital assistant to None, so it stops opening when you hold the power button or swipe from the corner. Turn off "Hey Google" as well. Deleting the app doesn't do this for you, because the phone can still have it set as the assistant.
 
@@ -55,7 +55,7 @@ You'll lose a few useful things. Samsung's call translation and Apple's Siri ans
 If you help your parents with their phones, this is a good one to do while you're home for the holidays.""",
 "Can't find a setting? Open Settings and type one word into the search bar at the top, like \"summarize\" or \"assistant.\" It's faster than hunting through menus, and it works on both kinds of phones. Which AI feature on your phone bothers you the most?",
 '(To "Will this turn off AI in Google search?") No. These are phone settings. The AI answers at the top of a Google search are part of Search, and Google doesn\'t have a setting that removes them. You can pick the Web filter after you search to see only links.',
-'(To "Does turning it off save battery?") It might, a little, but we didn\'t find a number from Apple, Google, or Samsung. I\'d do it for privacy or because it\'s annoying, not for battery.',
+'(To "Does turning it off save battery?") It might, a little, but we didn\'t find a number from Apple, Google, or Samsung. Better reasons are privacy, or that it annoys you.',
 "What AI you can turn off on your phone. iPhone on iOS 27: Siri AI, notification summaries, text and email summaries, personalized replies in Mail. Android with Gemini: the default assistant, the power button, Hey Google, saved chats. Samsung Galaxy: each Galaxy AI feature, or Process data only on device. There is no single off switch, and the old Google Assistant is no longer an option on phones.",1)
 json.dump(C,open('caps.json','w'),indent=1,ensure_ascii=False)
 for k,v in C.items():
