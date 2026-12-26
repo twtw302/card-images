@@ -378,6 +378,7 @@ R.J. Weiss page:
 
 ## Already scheduled, added December 26 (nine chat cards; later the same day 24 posts were pulled forward so December 27 to January 2 are full)
 
+- TW: 8 Things the Farm Bill Changes for Your Money, and When (2026-12-26T12:04)
 - TW: After 65, How Likely Are You to Need Long-Term Care? (2026-12-30T20:54)
 - TW: Who Can Access Your Photos and Accounts After You Die? (2027-01-04T18:15)
 - TW: 3 Costs of a Paid-Off Home, Compared Across All 50 States (2026-12-30T18:15)
