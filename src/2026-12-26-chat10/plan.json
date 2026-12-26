@@ -1,0 +1,26 @@
+{
+ "TW-20261226-CHT-VADIC": {
+  "d": "2026-12-26",
+  "t": "18:15",
+  "ig": "",
+  "hex": "3fa1922d1b6210ab",
+  "txt": "sha256:78e7cb88cbe55b8732ea2f2ac1ee7e5e183cb0e8013888d70f7e0916d282c5ab:/home/claude/card-images/src/2026-12-26-chat10/t/TW-20261226-CHT-VADIC.txt",
+  "igtxt": ""
+ },
+ "RJ-20261226-CHT-BUMPED": {
+  "d": "2026-12-26",
+  "t": "16:55",
+  "ig": "2026-12-26T17:57",
+  "hex": "68ac61aa899d93e7",
+  "txt": "sha256:eee5fb947daff2af74397bb177a8184e16afae5bbf3ebfe2d6c8d7c90b251b0e:/home/claude/card-images/src/2026-12-26-chat10/t/RJ-20261226-CHT-BUMPED.txt",
+  "igtxt": "sha256:b865620864ced3a7dd1e20c0265dd26eff045b9acd5b536e97e55730480d3320:/home/claude/card-images/src/2026-12-26-chat10/t/RJ-20261226-CHT-BUMPED.ig.txt"
+ },
+ "RJ-20261226-CHT-NOAI": {
+  "d": "2026-12-26",
+  "t": "17:48",
+  "ig": "2026-12-26T19:15",
+  "hex": "084dec708b1e8534",
+  "txt": "sha256:dcfc84fdca24fbb5bf6ca47b8c35edd2d5a5d32da6a2a4eca99e394e47cc3ae0:/home/claude/card-images/src/2026-12-26-chat10/t/RJ-20261226-CHT-NOAI.txt",
+  "igtxt": "sha256:f1024112f46bc1973984834d2ab4c63ea071bd8e9dbf7ae2d8c90244b1662b60:/home/claude/card-images/src/2026-12-26-chat10/t/RJ-20261226-CHT-NOAI.ig.txt"
+ }
+}

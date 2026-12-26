@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Don’t Want AI on Your Phone? Here’s What You Can Turn Off</title><style>:root{--navy:#293352;--red:#A51C30;--cream:#FAF9F7;--slate:#5b6478;--ink-soft:#3f4a64;--hairline:#e5e2dc;--wash:#e9ecf3;--warm:#efece7;--blue:#3e74b4;--bluet:#e3ecf5;--shadow-card:0 1px 2px rgba(41,51,82,0.05),0 12px 32px rgba(41,51,82,0.07);--font-display:'Lora',Georgia,serif;--font-body:'Poppins',system-ui,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1080px;height:1350px;background:var(--cream);font-family:var(--font-body);-webkit-font-smoothing:antialiased;}
+.container{height:100%;display:flex;flex-direction:column;overflow:hidden;border:8px solid var(--red);background:radial-gradient(circle at 88% 4%,rgba(41,51,82,0.06),transparent 320px),radial-gradient(circle at 4% 98%,rgba(165,28,48,0.035),transparent 340px),linear-gradient(180deg,#fbfaf8 0%,var(--cream) 100%);}
+.masthead{flex-shrink:0;background:linear-gradient(180deg,#af2236 0%,var(--red) 100%);padding:15px 52px;display:flex;justify-content:space-between;align-items:center;}
+.masthead-name{font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--cream);}
+.masthead-name sup{font-size:55%;}
+.masthead-slogan{font-size:17px;font-weight:700;color:#f0c9ce;text-transform:uppercase;letter-spacing:3.5px;}
+.content{flex:1;min-height:0;padding:8px 40px 0 40px;display:flex;flex-direction:column;}
+.pill{align-self:center;font-size:15px;font-weight:700;letter-spacing:2px;color:var(--navy);background:var(--wash);border-radius:99px;padding:6px 16px;margin:10px 0 6px;text-transform:uppercase;}
+.headline{font-family:var(--font-display);font-size:60px;font-weight:700;color:var(--navy);line-height:1.04;letter-spacing:-1.2px;text-align:center;margin-bottom:8px;}
+.headline .hl{display:block;white-space:nowrap;}
+.framing{font-size:22px;font-weight:500;color:var(--ink-soft);line-height:1.3;text-align:center;margin-bottom:12px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px;}
+.card{background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:var(--shadow-card);padding:10px 16px 6px;}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--navy);padding-bottom:5px;margin-bottom:2px;}
+.ch b{font-family:var(--font-display);font-size:30px;color:var(--navy);}
+.ch span{font-size:14px;font-weight:700;letter-spacing:1.3px;color:var(--slate);text-transform:uppercase;}
+.card.new .ch{border-color:var(--red);}
+.card.new .ch b{color:var(--red);}
+.card.used .ch{border-color:var(--blue);}
+.card.used .ch b{color:var(--blue);}
+.r{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--hairline);}
+.r:first-of-type{border-top:none;}
+.r .n{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--slate);width:24px;flex-shrink:0;text-align:right;line-height:1.25;}
+.r .t{font-size:22px;color:var(--ink-soft);line-height:1.18;}
+.r .t b{display:block;}
+.r .t b{color:var(--navy);font-weight:700;}
+.test{background:var(--warm);border-left:5px solid var(--navy);border-radius:12px;padding:9px 18px;margin-bottom:6px;}
+.test .l{font-size:15px;font-weight:700;letter-spacing:1.6px;color:var(--navy);}
+.test .x{font-size:22px;color:var(--navy);line-height:1.28;}
+.src{font-size:16px;color:var(--slate);line-height:1.35;text-align:center;margin-bottom:2px;}
+.footer{flex-shrink:0;margin-top:auto;padding:6px 52px 13px 52px;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.footer::before{content:'';width:72px;height:1px;background:var(--hairline);margin-bottom:6px;}
+.footer-main{display:flex;align-items:center;gap:18px;}
+.footer-text{font-size:23px;font-weight:600;color:var(--navy);}
+.footer-disclaimer{font-size:13px;color:#8a8f9c;line-height:1.25;text-align:center;}
+.rj-face{width:58px;height:58px;border-radius:50%;object-fit:cover;flex-shrink:0;box-shadow:0 0 0 2px var(--cream),0 0 0 3px var(--hairline);}
+
+
+
+.headline{font-size:60px;margin-bottom:6px;}
+.framing{margin-bottom:12px;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px;}
+.st{background:#fff;border:1px solid var(--hairline);border-top:3px solid var(--navy);border-radius:12px;box-shadow:var(--shadow-card);padding:12px 12px 12px;text-align:center;}
+.st .v{font-family:var(--font-display);font-size:40px;font-weight:700;color:var(--navy);line-height:1.05;white-space:nowrap;}
+.st .c{text-wrap:balance;font-size:22px;color:var(--ink-soft);line-height:1.2;margin-top:3px;}
+.sec{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--red);padding-bottom:4px;margin:2px 0 2px;}
+.sec b{font-size:17px;font-weight:700;letter-spacing:1.8px;color:var(--red);text-transform:uppercase;}
+.sec span{font-size:16px;font-weight:700;letter-spacing:1.2px;color:var(--slate);text-transform:uppercase;}
+.list{background:#fff;border:1px solid var(--hairline);border-radius:14px;box-shadow:var(--shadow-card);padding:2px 16px;margin:6px 0 10px;}
+.it{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--hairline);}
+.it:first-child{border-top:none;}
+.num{width:36px;height:36px;border-radius:50%;background:var(--red);color:var(--cream);font-family:var(--font-display);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.it .t{font-size:23px;color:var(--ink-soft);line-height:1.22;}
+.it .t b{color:var(--navy);}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 10px;}
+.sp{background:var(--wash);border-radius:12px;padding:10px 14px;}
+.sp .k{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--navy);}
+.sp .x{font-size:22px;color:var(--ink-soft);line-height:1.22;}
+.pay{background:var(--navy);border-radius:14px;padding:16px 22px;margin-bottom:8px;}
+.pay .l{font-size:15px;font-weight:700;letter-spacing:1.8px;color:#c9cfdd;}
+.pay .x{font-size:26px;color:var(--cream);line-height:1.26;margin-top:3px;}
+.pay .x b{color:#fff;}
+
+.content{padding-bottom:0}
+.headline .hl{display:block;white-space:nowrap}
+.fr{font-size:24px;font-weight:500;color:#3f4a64;line-height:1.3;margin:0 0 14px}
+.fr b{color:#293352}
+.cd{background:#fff;border:1px solid #e5e2dc;border-radius:18px;box-shadow:0 1px 2px rgba(41,51,82,.05),0 12px 32px rgba(41,51,82,.07);overflow:hidden;flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
+.cd.fx{flex:0 0 auto}
+.hd{background:#293352;color:#FAF9F7;font-size:17px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:11px 22px;display:grid;column-gap:16px}
+.rw{flex:1;display:grid;column-gap:16px;align-items:center;padding:7px 22px;border-top:1px solid #e5e2dc;font-size:22px;line-height:1.24;color:#3f4a64}
+.rw b{color:#293352;font-weight:700}
+.rw .k{font-family:Lora,serif;font-weight:700;font-size:27px;line-height:1.1;color:#293352}
+.rw .v{font-family:Lora,serif;font-weight:700;font-size:30px;line-height:1.1;color:#293352}
+.bl{color:#3e74b4!important}.rd{color:#A51C30!important}
+.rw.hi{background:#efece7}.rw.b{background:#e3ecf5}.rw.r{background:#fcf2f3}
+.n{width:42px;height:42px;border-radius:50%;background:#293352;color:#FAF9F7;font-family:Lora,serif;font-weight:700;font-size:23px;display:flex;align-items:center;justify-content:center}
+.hero{flex:0 0 auto;background:#fff;border:1px solid #e5e2dc;border-radius:18px;box-shadow:0 2px 4px rgba(41,51,82,.06),0 22px 52px rgba(41,51,82,.10);padding:16px 28px;margin-bottom:14px;display:flex;align-items:center;gap:26px}
+.hero .a{font-family:Lora,serif;font-weight:700;font-size:84px;line-height:1;color:#293352;white-space:nowrap}
+.hero .w{font-size:26px;line-height:1.28;color:#3f4a64;font-weight:500}.hero .w b{color:#293352}
+.pn{flex:0 0 auto;background:#293352;border-radius:14px;padding:15px 26px 17px;margin-top:14px}
+.pn .l{font-size:16px;font-weight:700;color:#f0a9b4;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:4px}
+.pn .x{font-size:26px;font-weight:500;color:#FAF9F7;line-height:1.27}
+.fn{flex:0 0 auto;font-size:15px;color:#5b6478;line-height:1.32;margin:10px 4px 8px}
+.bar{height:26px;border-radius:0 6px 6px 0}
+.content{padding:8px 44px 0}.fr{text-align:center}.fn{text-align:center}.pn{background:#293352}
+.rw{padding:5px 22px;font-size:21px}</style></head><body><div class="container"><div class="masthead"><span class="masthead-name">R.J. Weiss, CFP<sup>&reg;</sup></span><span class="masthead-slogan">1% Smarter Every Day</span></div>
+<main class="content"><span class="pill">PHONE SETTINGS</span><h1 class="headline" style="font-family:Lora,serif;font-weight:700;color:#293352;font-size:60px;line-height:1.05;letter-spacing:-1.4px;margin:0 0 10px;"><span class="hl">Don't Want AI on Your Phone?</span><span class="hl">Here's What You Can Turn Off</span></h1><div class="cd"><div style="background:#293352;color:#FAF9F7;font-size:18px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:9px 22px;flex:0 0 auto">iPhone on iOS 27 (15 Pro, or 16 and newer)</div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>The new Siri AI</b></div><div>Settings, Siri, <b>Turn Off Siri.</b> Turn Siri back on and pick <b>Siri Classic</b> for the old one</div></div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>Notification summaries</b></div><div>Settings, Notifications, <b>Summarize Notifications</b></div></div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>Text and email summaries</b></div><div>Settings, Apps, <b>Messages</b> or <b>Mail,</b> then the Summarize switch</div></div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>Replies in your style in Mail</b></div><div>Settings, Apps, Mail, <b>Personalize Smart Replies</b></div></div><div style="background:#293352;color:#FAF9F7;font-size:18px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:9px 22px;flex:0 0 auto">Android phones with Gemini</div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>Gemini as your assistant</b></div><div>Settings, Apps, Default apps, Digital assistant app, <b>None</b></div></div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>The power button</b></div><div>Settings, System, Gestures, <b>Press &amp; hold power button</b></div></div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>"Hey Google"</b></div><div>Gemini app, Menu, your picture, Settings, <b>Talk to Gemini hands-free,</b> off</div></div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>Your saved chats</b></div><div>Gemini app, Menu, your picture, <b>Gemini History,</b> Turn off</div></div><div style="background:#293352;color:#FAF9F7;font-size:18px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:9px 22px;flex:0 0 auto">Samsung Galaxy (extra steps)</div><div class="rw " style="grid-template-columns:330px 1fr"><div><b>Galaxy AI features</b></div><div>Settings, Galaxy AI, <b>turn off each one you can,</b> then restart</div></div><div class="rw b" style="grid-template-columns:330px 1fr"><div><b>Keep it off the cloud</b></div><div>Settings, Galaxy AI, <b>Process data only on device</b></div></div></div><div class="pn"><div class="l">What you can't do</div><div class="x"><b>There's no single off switch on any of these.</b> And Google no longer lets you go back to the old Google Assistant on a phone.</div></div><p class="fn">Still on iOS 26? One switch covers most of it, under Settings, Apple Intelligence &amp; Siri. iPhones older than the 15 Pro don't have Apple Intelligence. Names vary by phone and update, so search Settings if yours differ. Sources: Apple, Google, and Samsung support pages. Checked Dec. 26, 2026.</p></main>
+<footer class="footer"><div class="footer-main"><img class="rj-face" src="data:image/jpeg;base64,__FACE__" alt=""><span class="footer-text">thewaystowealth.com</span></div><div class="footer-disclaimer">Educational content. Not individualized financial, tax, legal, or investment advice.</div></footer>
+</div></body></html>

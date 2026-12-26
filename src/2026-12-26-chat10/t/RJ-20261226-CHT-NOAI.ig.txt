@@ -1,0 +1,21 @@
+📱 If your phone started summarizing your texts or answering questions you didn't ask, you can turn most of it off. You just have to do it one piece at a time.
+
+Apple used to have one switch for all of it. With iOS 27, that switch is gone. Now you turn off the new Siri in one place, notification summaries in another, and the Messages and Mail summaries inside each app's settings.
+
+The summaries are where I'd start. They shorten what someone wrote to you, and a short version of a text from your doctor or your bank can leave out the part you needed.
+
+On Android, the big one is Gemini. You can set the digital assistant to None, so it stops opening when you hold the power button or swipe from the corner. Turn off "Hey Google" as well. Deleting the app doesn't do this for you, because the phone can still have it set as the assistant.
+
+If you've used Gemini, check your saved chats too. When you turn that setting off, Google says it still keeps new chats for about two months. To erase the old ones too, pick "Turn off and delete history."
+
+Samsung phones have their own set, called Galaxy AI. You can turn off most of them one at a time. There's also a setting that keeps the work on your phone and off Samsung's servers. That one doesn't turn AI off, but it limits where your information goes. It also stops some of the features from working.
+
+You'll lose a few useful things. Samsung's call translation and Apple's Siri answers are two of them. Try turning off the ones that bother you first, and leave the rest for a week.
+
+If you help your parents with their phones, this is a good one to do while you're home for the holidays.
+
+#thewaystowealthsavings
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
