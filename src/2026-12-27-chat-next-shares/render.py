@@ -1,7 +1,7 @@
 import re,sys,json
 from playwright.sync_api import sync_playwright
 from PIL import Image
-B=open('/mnt/project/claude_rj-face.b64').read().strip()
+B=open('/home/claude/card-images/src/2026-12-21-c/tools/rj-face.b64').read().strip()
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1350},device_scale_factor=2)
     for _,(a,f,t0) in json.load(open('out.json')).items():
