@@ -40,10 +40,10 @@ THE WAYS TO WEALTH, NEW SWINGS
 
 R.J. WEISS PAGE, PROVEN
 22. 3 Steps to Set Up Your Child's Trump Account. 1.05M, 3,598 shares, 102x. Last Nov 28. From Jan 4. Best single bet on the list.
-23. 34 Grocery Chains Ranked Against Walmart on Price. 441K, 166K, 256K, 69K, 1.55M, 141K; 8x or better every time. Last Dec 4. From Jan 5.
+23. 34 Grocery Chains Ranked Against Walmart on Price. 441K, 166K, 256K, 1.55M, 141K; 9x or better every time. Last Dec 4. From Jan 5.
 24. 5 Questions Not to Answer at the Dealership. 186K, 547K, 160K; 15x or better every time. Last Dec 6. From Jan 6.
 25. The Subscriptions That Drop Their Price When You Cancel. 1.29M, 258K, 157K; 15x or better every time. Last Dec 6. From Jan 7.
-26. The Real Math on Leasing a Car. 118K, 121K, 740K, 141K; 11x or better every time. Last Dec 5. From Jan 8; not beside 24.
+26. The Real Math on Leasing a Car. 359K, 740K, 141K among its runs; 7x or better every time. Last Dec 5. From Jan 8; not beside 24.
 27. 7 Accounts That Need More Than a Power of Attorney. 158K, 160K, 121K; 11x or better every time. Last Dec 8. From Jan 8.
 28. 3 Shopping Memberships, Compared Line by Line. 503K. Last Nov 17. From Jan 5; Costco cap 2 a week.
 29. Trip Delay Coverage on 10 Cards. 395K. Last Nov 15. From Jan 4.
