@@ -2,8 +2,9 @@
 
 Card ID: TW-20261227-CHT-NEXTGIFTS | Lineage: itself | Promise key: family-trump-account-future-stock-gifts | HTML and build files: card-images/src/2026-12-27-chat-future-gifts/ (h/twtw-cht-future-stock-gifts-trump-accounts-2026-12-27.html)
 Headline: If Your Kids Got the SpaceX Shares, Here's What Could Come Next
-Status: BUILT, version 3. R.J. picked this headline in chat Dec 27, 6:40 AM CT. Table sorted by birth year. Independent fact-check in chat Dec 27: PASS WITH FIX, all four fixes made. NOT SCHEDULED: waiting for R.J.'s answer in chat (offered Monday Dec 28, 7:39 AM CT).
-Run by December 31, 2026. After that the 2009 row is wrong and has to be rewritten.
+Status: SCHEDULED, Facebook Dec 28 7:39 AM CT (6b3109b3099bea9d03033e08); Instagram Dec 28 5:12 PM CT (6b3109c2e1a66c0620c06761). Image: 2989704a01607786. R.J. approved the Facebook slot and the move in chat Dec 27, 6:49 AM CT. Headline picked by R.J. Independent fact-check in chat Dec 27: PASS WITH FIX, all four fixes made. The 11:03 AM run does not need to check it again.
+Moved to make room, approved by R.J.: 7 money rules that aren't always true (6b2a81024cd842fc46b01bda), Dec 28 7:39 AM to Dec 30 2:43 PM CT.
+Must run by December 31, 2026. After that the 2009 row is wrong and has to be rewritten.
 Gate note: the card and captions name companies and roles (SpaceX's CEO and president, an Anthropic co-founder, Nvidia's CEO), never a person's name (2.5 item 1).
 
 CAPTION
