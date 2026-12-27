@@ -5,8 +5,8 @@ def T3(h,rs,vc):
     g='grid-template-columns:'+('290px 130px 1fr' if 'big' in vc else '290px 214px 1fr')
     return '<div class="cd'+(' fx' if 'big' not in vc else ' fx')+'" style="margin-top:'+('0' if 'big' in vc else '9')+'px"><div class="hd" style="'+g+'">'+''.join(f'<span>{x}</span>' for x in h)+'</div>'+''.join(f'<div class="rw {k}" style="{g}"><div class="k {c}">{a}</div><div class="{vc} {c}">{b}</div><div>{d}</div></div>' for k,a,b,d,c in rs)+'</div>'
 F='twtw-cht-next-spacex-shares-who-gets-'+D
-tw('TW-20261227-CHT-NEXT2',F,'SpaceX to Send 2 Shares to Kids Who Missed the First Round','TRUMP ACCOUNTS',
-'<div class="brk"><span class="b">BREAKING NEWS</span><span class="d">December 27, 2026</span></div>'+H(74,'SpaceX to Send 2 Shares','to Kids Who Missed','the First Round')+
+tw('TW-20261227-CHT-NEXT2',F,'Elon Musk Announces 2 SpaceX Shares for Kids Who Missed the First Round','TRUMP ACCOUNTS',
+'<div class="brk"><span class="b">BREAKING NEWS</span><span class="d">December 27, 2026</span></div>'+H(72,'Elon Musk Announces','2 SpaceX Shares for Kids','Who Missed the First Round')+
 fr('Announced Saturday night for Trump Accounts. <b>No date has been set.</b>')+
 T3(['Account was claimed','New shares','Where that leaves you'],[
 ('','By December 17','0','Already got 2 shares on December 21.',''),

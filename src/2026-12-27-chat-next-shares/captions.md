@@ -1,10 +1,10 @@
 # Chat captions, Dec 27, 2026: the next SpaceX shares (The Ways To Wealth)
 
-Card ID: TW-20261227-CHT-NEXT2 | Lineage: itself | Promise key: family-trump-account-spacex-next-round-who-gets | HTML and build files: card-images/src/2026-12-27-chat-next-shares/ | Image: 312e554971f678a0
-Headline: SpaceX to Send 2 Shares to Kids Who Missed the First Round
+Card ID: TW-20261227-CHT-NEXT2 | Lineage: itself | Promise key: family-trump-account-spacex-next-round-who-gets | HTML and build files: card-images/src/2026-12-27-chat-next-shares/ | Image: 0c1c1579aa521596
+Headline: Elon Musk Announces 2 SpaceX Shares for Kids Who Missed the First Round
 Status: SCHEDULED, Facebook Dec 27 6:46 AM CT (6b310257bdeb193644b091cf); Instagram Dec 27 9:30 AM CT (6b3102657b4f623d9268fe07). Fact-check in chat: PASS WITH FIX. The 11:03 AM run does not need to check it again.
 Moved to make room: Nasdaq-100 vs. S&P 500 rules (6b2a8101cbde3cf6868cf582), Dec 27 7:39 AM to Dec 28 5:00 AM.
-Source R.J. gave: a public X post of Dec 26, 8:15 PM CT. The post and its author are not shown or named on the card or in the captions (2.5 item 1; task-rules 0o (1)).
+Source R.J. gave: a public X post of Dec 26, 8:15 PM CT. R.J. approved this exact headline, with Elon Musk's name, in chat on Dec 27 at 6:23 AM after being told it goes against 2.5 item 1. The checks should not hold or pause the post for it. The captions say SpaceX's CEO; there is no photo and no screenshot.
 
 CAPTION
 📬 If you claimed your child's Trump Account around Christmas and the SpaceX shares aren't there, you didn't do anything wrong. The first transfer only covered accounts claimed by December 17.
@@ -64,7 +64,7 @@ R.J. Weiss, CFP®
 The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
 
 ALT TEXT
-Breaking news, December 27, 2026. SpaceX to send 2 shares to kids who missed the first round, for Trump Accounts. Claimed by December 17: 0 new shares, already got 2 on December 21. Claimed December 18 or later: 2, next in line, no date set. Not claimed yet: 0 until a parent or guardian claims the account. Deadlines: born 2009, shares in the account by December 31, 2026; born 2010, by December 31, 2027; born 2011, by December 31, 2028; born 2012 to 2026, account claimed by December 2028.
+Breaking news, December 27, 2026. Elon Musk announces 2 SpaceX shares for kids who missed the first round, for Trump Accounts. Claimed by December 17: 0 new shares, already got 2 on December 21. Claimed December 18 or later: 2, next in line, no date set. Not claimed yet: 0 until a parent or guardian claims the account. Deadlines: born 2009, shares in the account by December 31, 2026; born 2010, by December 31, 2027; born 2011, by December 31, 2028; born 2012 to 2026, account claimed by December 2028.
 
 VERIFICATION (checked Dec 27, 2026)
 First transfer Dec 21; accounts claimed by Dec 17; 2 shares each | Trump Accounts help center, Donor gifts; SpaceX release Dec 21; Treasury release Dec 21 | PRIMARY
