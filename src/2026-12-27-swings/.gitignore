@@ -1,0 +1,10 @@
+data/*.dat
+data/Geos*
+data/*.Current
+data/*.pdf
+data/p970.txt
+data/p501.txt
+data/__pycache__
+__pycache__
+cards0.py
+caps0.py

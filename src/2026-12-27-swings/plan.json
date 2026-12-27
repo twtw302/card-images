@@ -1,0 +1,74 @@
+{
+ "TW-20261227-CHT-YEAR18": {
+  "d": "2027-01-03",
+  "t": "12:57",
+  "ig": "2027-01-04T16:06",
+  "hex": "fdfc9b0e050d539b",
+  "txt": "sha256:ff314685369f1a21188782082906074e5d807ad2cb057806fd28a75f839a07d0:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-YEAR18.txt",
+  "igtxt": "sha256:13036b59d795d5fedc935d701d863194befe7e81dc696cf66aee9d412239fd49:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-YEAR18.ig.txt"
+ },
+ "TW-20261227-CHT-SNAPSTATE": {
+  "d": "2027-01-03",
+  "t": "18:15",
+  "ig": "",
+  "hex": "2546aaa4e804f30d",
+  "txt": "sha256:b64a434abf18a3981fe4b7644266563ffa2046a98a1950465845ccc63793fbca:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-SNAPSTATE.txt",
+  "igtxt": ""
+ },
+ "TW-20261227-CHT-GRANDTAX": {
+  "d": "2027-01-04",
+  "t": "07:39",
+  "ig": "",
+  "hex": "3c8146f097351ffc",
+  "txt": "sha256:64a2389907399d2df7904cf36d4a780985f398f17e662fb2f9b32761073faa7c:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-GRANDTAX.txt",
+  "igtxt": ""
+ },
+ "TW-20261227-CHT-COLLEGETAX": {
+  "d": "2027-01-05",
+  "t": "12:04",
+  "ig": "",
+  "hex": "f011b3dab0571e16",
+  "txt": "sha256:332f8803afaf343a1e5ad396761d930fe56d7f60031f3b8f5f3c08ea6eae2ab5:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-COLLEGETAX.txt",
+  "igtxt": ""
+ },
+ "TW-20261227-CHT-RICHTOWN": {
+  "d": "2027-01-06",
+  "t": "18:15",
+  "ig": "2027-01-06T19:11",
+  "hex": "53816a973be6487b",
+  "txt": "sha256:4bf3d910096b0babaacaf6d634210f3e13915b602c3c960a11f5a01dc2a4da30:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-RICHTOWN.txt",
+  "igtxt": "sha256:02f50fc91476326b182db09b8a80f2dc548b2f8084f130af3865959752478eca:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-RICHTOWN.ig.txt"
+ },
+ "TW-20261227-CHT-TRUMPFORM": {
+  "d": "2027-01-08",
+  "t": "06:46",
+  "ig": "",
+  "hex": "9e7232ae3d7099ab",
+  "txt": "sha256:02a497dfc744fcf247ebce7b84114322cbfe63d046530cbc2e879341dbfc06af:/home/claude/card-images/src/2026-12-27-swings/t/TW-20261227-CHT-TRUMPFORM.txt",
+  "igtxt": ""
+ },
+ "RJ-20261227-CHT-BEST24": {
+  "d": "2027-01-03",
+  "t": "17:48",
+  "ig": "2027-01-03T18:18",
+  "hex": "81fe80a00ce6a4a0",
+  "txt": "sha256:c68c8398574944040200f8e3e39e03e0ac72971893a6f65ffefc45dbb6044522:/home/claude/card-images/src/2026-12-27-swings/t/RJ-20261227-CHT-BEST24.txt",
+  "igtxt": "sha256:d8526a452698c64e8a62828a1f079f40fcc30425feb1f39ea57d86e9c7f4fbdd:/home/claude/card-images/src/2026-12-27-swings/t/RJ-20261227-CHT-BEST24.ig.txt"
+ },
+ "RJ-20261227-CHT-JOBS10": {
+  "d": "2027-01-04",
+  "t": "12:30",
+  "ig": "2027-01-05T10:17",
+  "hex": "6db0d084ee218c33",
+  "txt": "sha256:1c13cf8656a157a3f227d392517a734076872675f0065e54794c469997145a08:/home/claude/card-images/src/2026-12-27-swings/t/RJ-20261227-CHT-JOBS10.txt",
+  "igtxt": "sha256:3c588d94a9228886e463465ff13b7b63b538e9ac074a4b7a2da85cf7f591fd17:/home/claude/card-images/src/2026-12-27-swings/t/RJ-20261227-CHT-JOBS10.ig.txt"
+ },
+ "RJ-20261227-CHT-TEENFILE": {
+  "d": "2027-01-05",
+  "t": "07:12",
+  "ig": "",
+  "hex": "ba853eb9ba513d89",
+  "txt": "sha256:87b2577ff4fed4036f1eb2e1170794dc5c11ea02d428327076f36239351fd4d1:/home/claude/card-images/src/2026-12-27-swings/t/RJ-20261227-CHT-TEENFILE.txt",
+  "igtxt": ""
+ }
+}
