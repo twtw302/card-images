@@ -13,7 +13,7 @@ A child born from 2010 through 2021 would get only the yearly SpaceX share. It a
 
 If your child was born in 2009, the shares they already have are probably the last. Their cutoff is December 31, and nobody has promised a transfer by then.
 
-There's also a smaller gift. SpaceX's president said in October that she and her husband would give more shares to some 11- to 17-year-olds: kids in military families overseas, kids in foster care, and kids in certain Texas counties near their home. I couldn't find any confirmation that those have gone out.
+There's also a smaller gift. SpaceX's president said in October that she and her husband would give more shares to some 11- to 17-year-olds: kids in military families overseas, kids in foster care, and kids in certain Texas counties near their home. There's been no public confirmation that those have gone out.
 
 You may have seen that SpaceX shares will go out "every month." Those are for accounts claimed after December 17, the cutoff for the first round. Kids in that group are promised the same two shares yours got, as long as the shares arrive before the year the child turns 18. It isn't two more a month for a child who already has them.
 
@@ -40,7 +40,7 @@ Born 2009: probably nothing more. Their cutoff is December 31, and nobody has pr
 
 "Every month" is easy to misread. Monthly SpaceX transfers are for accounts claimed after December 17. It isn't two more a month for a child who already has them.
 
-Some 11- to 17-year-olds (overseas military families, foster care, parts of Texas) were also promised a second gift from SpaceX's president. I couldn't find any confirmation that it has gone out.
+Some 11- to 17-year-olds (overseas military families, foster care, parts of Texas) were also promised a second gift from SpaceX's president. There's been no public confirmation that it has gone out.
 
 An investor who pushed for these accounts also says he expects gifts from Amazon, Google, OpenAI, and Nvidia's CEO. That's only talk so far, and it could be cash.
 
