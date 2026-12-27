@@ -1,0 +1,58 @@
+{
+ "TW-20261227-RER-MVSM": {
+  "d": "2027-01-05",
+  "t": "18:15",
+  "ig": "",
+  "hex": "b62eeef12f665ecb",
+  "txt": "sha256:57c0d4f42bb6b650184e1aaf77ec26b4fb99221a5a23fe0537467bea6a375517:/home/claude/card-images/src/2026-12-27-winners7/t/TW-20261227-RER-MVSM.txt",
+  "igtxt": ""
+ },
+ "TW-20261227-RER-SENIOR": {
+  "d": "2027-01-07",
+  "t": "12:04",
+  "ig": "",
+  "hex": "09d94476d66d9f73",
+  "txt": "sha256:28a40c5b744693399bf7a1140b1ab70923a0897d9bfa7536f165e6da351e18b9:/home/claude/card-images/src/2026-12-27-winners7/t/TW-20261227-RER-SENIOR.txt",
+  "igtxt": ""
+ },
+ "TW-20261227-RER-CHILDCARE": {
+  "d": "2027-01-08",
+  "t": "18:15",
+  "ig": "",
+  "hex": "9ba9d2e031368273",
+  "txt": "sha256:e4bd3c988b36e4f92e5664c71ec03744174e8520ebb782586f91e53abad8766b:/home/claude/card-images/src/2026-12-27-winners7/t/TW-20261227-RER-CHILDCARE.txt",
+  "igtxt": ""
+ },
+ "RJ-20261227-RER-TRUMP5": {
+  "d": "2027-01-04",
+  "t": "16:55",
+  "ig": "",
+  "hex": "b16bce6598ad0eb0",
+  "txt": "sha256:ff43c9cc2c1bd27bd599cac32923bd7eb4cc8c163e8e1b0e4b2c9b80808f8d10:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-TRUMP5.txt",
+  "igtxt": ""
+ },
+ "RJ-20261227-RER-STATES": {
+  "d": "2027-01-05",
+  "t": "12:30",
+  "ig": "2027-01-05T16:06",
+  "hex": "ef62cd842c172056",
+  "txt": "sha256:949957f1c2afe65807cbbdfdf8ae65f0a64414cf800dab187b8b2bb30a782776:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-STATES.txt",
+  "igtxt": "sha256:245711de7ad92a0a320a208e6c24e555be447194d83f30fb4dc838b2792e451c:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-STATES.ig.txt"
+ },
+ "RJ-20261227-RER-TDELAY": {
+  "d": "2027-01-06",
+  "t": "17:48",
+  "ig": "2027-01-06T16:06",
+  "hex": "d5bb833f02bd7409",
+  "txt": "sha256:bcf91da27d75da7393a57e81cc4e0044824706dd7b61f6d568c775c85407ffe8:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-TDELAY.txt",
+  "igtxt": "sha256:016e1485eae2407ca0404e1ffdc541a04c919d3ff5ceef74e551b0b6869f8e9f:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-TDELAY.ig.txt"
+ },
+ "RJ-20261227-RER-PAYONLINE": {
+  "d": "2027-01-07",
+  "t": "08:05",
+  "ig": "2027-01-08T18:18",
+  "hex": "ef55070edd4d67c6",
+  "txt": "sha256:31a416226959057411c0d633b5c31cf91a70f597628633635ee57ed11850a86c:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-PAYONLINE.txt",
+  "igtxt": "sha256:4ce367744b9e1dc06ec3d47c997e2c1c75d3c3580611eefd96cc4e49abdc1c07:/home/claude/card-images/src/2026-12-27-winners7/t/RJ-20261227-RER-PAYONLINE.ig.txt"
+ }
+}

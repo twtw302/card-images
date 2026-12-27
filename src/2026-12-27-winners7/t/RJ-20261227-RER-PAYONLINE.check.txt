@@ -1,0 +1,80 @@
+CARD TEXT
+
+5 Ways to Pay Online With a Credit Card, Ranked Safest to Riskiest
+R.J. Weiss, CFP
+®
+1% Smarter Every Day
+CARD SECURITY
+5 Ways to Pay Online
+With a Credit Card, Ranked
+Safest to Riskiest
+How you pay
+Store gets your number?
+What to know
+1
+Apple Pay
+No
+a one-time code
+You approve each purchase with your face, finger, or passcode. Not every store takes it.
+2
+A virtual number
+from your card's app
+No
+a stand-in
+If it's stolen, you can turn it off and keep your real card. Not every card has one.
+3
+PayPal or Amazon Pay
+No
+That password now guards every card inside. Turn on two-step login.
+4
+A card saved at the store
+Yes
+kept on file
+Anyone who gets into your account there can often shop with it.
+5
+Typing in the number
+Yes
+every time
+A hacked checkout page can copy it as you type.
+Why credit beats debit
+If your credit card number is stolen, you owe $0.
+With debit, it's $0 only if you report it within 60 days of the statement, and the cash is gone until the bank fixes it.
+That's federal law when only the number is stolen and you still have the card. The order is our own, based on who gets your number. Google Pay on an Android phone can also send a stand-in number if the card is set up there. Sources: Apple, Google, PayPal, and Amazon Pay help pages; CISA; FTC; 15 U.S.C. 1643 and 1693g. Checked Dec. 27, 2026.
+thewaystowealth.com
+Educational content. Not individualized financial, tax, legal, or investment advice.
+
+
+CAPTION
+💳 Typing your card number at checkout is last on this list, and it's still how a lot of us pay online. There are at least three ways to buy the same thing without handing the store your real number.
+
+Thieves don't need to break into your bank. They can hide a few lines of code on a store's checkout page and copy the number as you type. The page looks completely normal.
+
+That's why Apple Pay is first. The store gets a one-time code and a stand-in number that isn't printed on your card. Google Pay can work in a similar way when the card is set up on your Android phone.
+
+A virtual number is next. Some banks let you make one in their app, and you give the store that number instead. If it gets stolen, you shut it off and keep using your real card.
+
+PayPal and Amazon Pay keep your number from the store, too. The weak spot is your password. If someone gets into that account, they can shop with every card in it, so turn on two-step login today.
+
+A card saved at the store is handy, and it's fine at a few places you use all the time. At a shop you'll visit once, don't save it. You'd be trusting them to protect it for years.
+
+If you do have to type a number, make it a credit card. When only the number is stolen, federal law says you owe nothing. A debit card gives you 60 days from the statement to report it, and in the meantime the money is missing from your checking account.
+
+None of this helps if the store itself is fake. If a price looks too good and you've never heard of the seller, look them up before you pay, no matter how you're paying.
+
+#thewaystowealthcardsecurity
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
+
+FIRST COMMENT
+A quick job for today: open the two or three stores you shop most and look at your saved cards. Delete any debit card first, then any card you don't use there. How many stores have your card saved right now?
+
+REPLIES
+1. (To "Is Google Pay as safe as Apple Pay?") If the card is set up in Google Wallet on your Android phone, it can work much the same way and send the store a stand-in number. On a computer, a card saved to your Google account may send the real number unless Chrome offers you a virtual one.
+2. (To "My bank says I have zero liability on debit, too.") Many banks do promise that, and it's worth having. The difference is timing. With debit, your own money is gone while they look into it. With credit, you dispute the charge and don't have to pay that part while they look into it.
+
+ALT
+5 ways to pay online with a credit card, ranked safest to riskiest. 1: Apple Pay. 2: a virtual number. 3: PayPal or Amazon Pay. 4: a card saved at the store. 5: typing in the number. The first three keep your real number from the store. If a credit card number is stolen you owe $0; with debit, only if you report it within 60 days of the statement.
