@@ -420,3 +420,11 @@ R.J. Weiss page:
 - TW: If Your Kids Got the SpaceX Shares, Here's What Could Come Next (2026-12-28T07:39)
 - TW: How Far Off Expert Stock Forecasts Were Since 2000 (2026-12-27T07:39)
 - TW: Elon Musk Announces 2 SpaceX Shares for Kids Who Missed the First Round (2026-12-27T06:46)
+
+## Already scheduled, added December 28, 1:30 PM run
+
+- TW: 7 Ways to Avoid Probate Without a Trust (2027-01-03T07:39)
+- TW: Your 2027 Capital Gains Stack, and When an IRA Withdrawal Adds Tax (2027-01-03T04:15)
+- TW: 12 Documents to Gather for Your Parent, and the 5 Only They Can Sign (2027-01-03T19:08)
+- RJ: The Cost of Giving Birth in Your State, Vaginal vs. C-Section (2027-01-03T14:16)
+- RJ: 22 Papers to Keep, and the 7 You Can Shred (2027-01-03T18:41)
