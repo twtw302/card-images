@@ -1,0 +1,70 @@
+CARD TEXT
+
+Why Your Password Needs Length More Than Symbols
+R.J. Weiss, CFP
+®
+1% Smarter Every Day
+DON'T GET TAKEN
+Why Your Password Needs
+Length More Than Symbols
+How long each one lasts against 10,000 guesses a second.
+Password123!
+The classic
+4 seconds
+YankeesFan
+A favorite team
+31 seconds
+Y@nk33sFan
+Swap in symbols
+2 minutes
+YankeesFan1986
+Add a year
+4 hours
+Y@nk33sFan1986!
+All of that
+4 months
+Fabulous-Jimmy-Outrank-Dose
+Four random words
+Centuries
+What to do, strongest first
+1
+Use a passkey
+anywhere it's offered. There's no password to steal.
+2
+Use an app for login codes,
+not texts. A thief can take over your number.
+3
+Let a password manager
+make a different one for every account.
+4
+For the few you memorize,
+use four or more random words.
+Bars use a log scale. Times come from zxcvbn, an open-source tool, and assume a thief has a stolen password file and can guess 10,000 times a second. Faster computers cut every time shown. Don't use these examples. Checked Dec. 28, 2026.
+thewaystowealth.com
+Educational content. Not individualized financial, tax, legal, or investment advice.
+
+
+CAPTION
+🔐 You swapped an "a" for an @ and an "e" for a 3, and the site said your password was strong. The software thieves use knows that trick.
+
+Take Y@nk33sFan. Against a stolen password file and 10,000 guesses a second, it holds out about two minutes, up from 31 seconds for plain YankeesFan.
+
+Even Y@nk33sFan1986!, with length, capitals, numbers, and a symbol, falls in about four months under the same assumptions. Fabulous-Jimmy-Outrank-Dose, four random words, runs to centuries. Length and randomness do the work that symbols only look like they're doing.
+
+The bigger risk is reuse. When one site leaks your password, thieves try that same email and password on banks, email accounts, and shopping sites, a trick called credential stuffing. A password manager ends that by giving every account its own long, random password, and you memorize only the one that opens the manager.
+
+Then add a second step. Passkeys and physical security keys are the strongest, because there's no password to type into a fake site. Where those aren't offered, use an authenticator app instead of text-message codes, since a thief who talks your carrier into a SIM swap gets your texts. A text code is still far better than no second step at all.
+
+If you help a parent with their accounts, the password manager and the authenticator app are the two changes worth making together.
+
+Start with your email. If somebody gets into that, they can reset almost everything else.
+
+FIRST COMMENT
+If you only fix one today, make it your email. Do you use a password manager, or the same few passwords everywhere?
+
+REPLIES
+1. (To "How am I supposed to remember all of these?") You don't. A password manager remembers them, and you memorize one long one. The one built into your iPhone or Android phone is a fine place to start.
+2. (To "My bank locks me out after five tries. Does this matter?") Yes, because that isn't how it usually happens. A company gets hacked, the thief takes the whole password file, and then guesses as long as they want on their own computer.
+
+ALT
+Why your password needs length more than symbols, at 10,000 guesses a second. Password123!: 4 seconds. YankeesFan: 31 seconds. Y@nk33sFan: 2 minutes. YankeesFan1986: 4 hours. Y@nk33sFan1986!: 4 months. Fabulous-Jimmy-Outrank-Dose, four random words: centuries.

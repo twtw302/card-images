@@ -1,0 +1,120 @@
+CARD TEXT
+
+Your 2027 Federal Tax Brackets for Every Filing Status
+The Ways To Wealth
+TAXES
+Your 2027 Federal Tax Brackets
+for Every Filing Status
+Find your status, then your
+taxable income
+for the year, after deductions.
+Single
+10%
+$0 to $12,800
+12%
+$12,801 to $52,025
+22%
+$52,026 to $109,125
+24%
+$109,126 to $208,325
+32%
+$208,326 to $264,550
+35%
+$264,551 to $661,375
+37%
+Over $661,375
+Married Filing Jointly
+10%
+$0 to $25,600
+12%
+$25,601 to $104,050
+22%
+$104,051 to $218,250
+24%
+$218,251 to $416,650
+32%
+$416,651 to $529,100
+35%
+$529,101 to $793,650
+37%
+Over $793,650
+Married Filing Separately
+10%
+$0 to $12,800
+12%
+$12,801 to $52,025
+22%
+$52,026 to $109,125
+24%
+$109,126 to $208,325
+32%
+$208,326 to $264,550
+35%
+$264,551 to $396,825
+37%
+Over $396,825
+Head of Household
+10%
+$0 to $18,250
+12%
+$18,251 to $69,650
+22%
+$69,651 to $109,100
+24%
+$109,101 to $208,300
+32%
+$208,301 to $264,550
+35%
+$264,551 to $661,350
+37%
+Over $661,350
+Standard deduction
+2026
+2027
+Single or married filing separately
+$16,100
+$16,600
+Married filing jointly
+$32,200
+$33,200
+Head of household
+$24,150
+$24,925
+Extra at 65+, unmarried / per spouse
+$2,050 / $1,650
+$2,100 / $1,700
+The part most people miss
+A rate applies only to the dollars inside its bracket.
+A single filer with $60,000 of taxable income pays $7,742, about 13%, not 22% of all of it.
+The separate senior deduction of up to $6,000 (2025 to 2028) is not shown. Sources: IRS Rev. Proc. 2026-35, secs. 3.01 and 3.15; Rev. Proc. 2025-32 for 2026. Checked Dec. 28, 2026.
+thewaystowealth.com
+|
+R.J. Weiss, CFP
+®
+Educational content. Not individualized financial, tax, legal, or investment advice.
+
+
+CAPTION
+📊 The IRS has published every 2027 bracket. This is the table for the money you earn this coming year. The return you file this spring uses the 2026 brackets, which are a little lower.
+
+The seven rates didn't change: 10%, 12%, 22%, 24%, 32%, 35%, and 37%.
+
+Every line moved up. If you're single, the top of the 12% bracket goes from $50,400 to $52,025. If you're married filing jointly, it goes from $100,800 to $104,050.
+
+A bracket rate applies only to the dollars inside that bracket.
+
+Say you're single with $60,000 of taxable income in 2027. You pay 10% on the first $12,800, 12% on the next $39,225, and 22% only on the last $7,975. That comes to $7,742 in federal tax, about 13% of that income.
+
+These are taxable income figures, meaning after your standard or itemized deduction. The 2027 standard deduction is $16,600 if you're single, $33,200 for a married couple, and $24,925 for a head of household.
+
+At 65 or older you add $2,100 if you're unmarried, or $1,700 for each married spouse who's 65 or older. The separate senior deduction of up to $6,000 per person runs through 2028. It comes on top of that and isn't on the card.
+
+FIRST COMMENT
+For a retired couple, the line to watch in 2027 is $104,050 of taxable income, the top of the 12% bracket. With the $33,200 standard deduction plus $1,700 each for two spouses 65 or older, that's $140,650 of income before any dollar is taxed at 22%, before the senior deduction. Which bracket does your last dollar land in?
+
+REPLIES
+1. (To "What is head of household?") It's for an unmarried person who pays more than half the cost of keeping up a home for a qualifying person, such as a child. Its brackets sit between single and joint, so the 12% line is $69,650 instead of $52,025.
+2. (To "Should we file separately?") Married filing separately matches the single brackets until the 35% rate, which stops at $396,825 instead of $661,375. That is one reason most couples come out ahead filing jointly.
+
+ALT
+2027 federal tax brackets for all four filing statuses. The 12% bracket ends at $52,025 single, $104,050 joint, $52,025 married filing separately, and $69,650 head of household. The 37% rate starts above $661,375 single and $793,650 joint. 2027 standard deduction: $16,600 single, $33,200 joint, $24,925 head of household.

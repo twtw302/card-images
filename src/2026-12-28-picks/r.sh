@@ -1,0 +1,1 @@
+python3 $1.py >/dev/null && for f in $(python3 -c "import json;print(' '.join('h/'+v[1]+'.html' for v in json.load(open('out_$1.json')).values()))"); do python3 /home/claude/fc1220/render2.py $f o | tail -1 | grep -v "'sh': 1350, 'sw': 1080.*'ov': 0, 'clip': 0" && echo $f; done; rm -f h/_*
