@@ -1,0 +1,21 @@
+🔐 If you use the same few passwords everywhere, you don't have to fix all of them today. Fix four. They're the ones a thief could use to get into everything else.
+
+Start with your email. When you forget a password, the reset link goes there. So if somebody gets into your email, they can reset your bank, your phone, and your shopping accounts. Give it a new password you don't use anywhere else. If it offers a passkey, turn that on. Then check that the backup email and phone number are really yours.
+
+Next is your password manager. If you don't have one, the one built into your phone is a good place to start. Protect it with one long password you can remember and a second step to sign in.
+
+Third is your bank and your credit cards. Use a different password for each one, and turn on alerts for every charge.
+
+Fourth is your cell phone company. A thief who moves your number to another phone gets your text codes. Ask your carrier how to lock your number so that can't happen without you.
+
+For everything after that, let the password manager make up the passwords. Aim for at least 16 random characters. You won't have to remember them.
+
+Swapping an "a" for an @ doesn't do much. The software thieves use already knows that trick.
+
+If you help a parent with their phone, do these four with them. It takes about an hour, and email is the one to do first.
+
+#thewaystowealthsavings
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
