@@ -496,3 +496,16 @@ These replace the December 28 titles of the same cards.
 - TW: When to Drop Full Coverage on a Paid-Off Car (2027-01-12T05:53)
 - RJ: 24 Benefits for a Veteran's Spouse or Widow (2027-01-12T14:16)
 - RJ: 4 Reasons Not to Swipe Your Debit Card (2027-01-12T19:34)
+
+## Already scheduled, added December 29 (10 refreshed cards)
+
+- TW: Which Spouse Should Delay Social Security to 70, and Which Can Claim Early (2027-01-03T21:47)
+- RJ: The 10 Least-Visited U.S. National Parks in 2025 (2027-01-04T08:58)
+- TW: 7 Tax Cliffs and Slopes in 2027, and What $1 Over Each One Costs You (2027-01-04T15:36)
+- RJ: Why Airlines Push Credit Cards So Hard on Every Flight (2027-01-05T13:23)
+- TW: 8 Things to Know Before Applying for Social Security in 2027 (2027-01-05T17:22)
+- TW: POD vs. TOD, and Which Accounts Each One Covers (2027-01-07T05:00)
+- TW: 5 Things Your Executor Actually Needs, and 4 They Don't (2027-01-11T15:36)
+- TW: How Marginal Tax Rates Actually Work in 2027 (2027-01-11T20:01)
+- TW: 7 Tax Deductions That Changed for Your 2026 Return (2027-01-18T05:53)
+- RJ: Debt Collectors Cannot Do These 12 Things (2027-01-21T12:30)

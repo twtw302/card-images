@@ -1,0 +1,21 @@
+📈 The IRS has set the 2027 tax brackets, and every line moved up about 3 percent. The way they work did not change: a higher bracket only taxes the dollars above its line.
+
+That is the whole idea behind a marginal tax system. Your income is taxed in layers, and each layer keeps its own rate no matter how much you earn above it.
+
+Take a single filer with $120,000 of taxable income in 2027. The first $12,800 is taxed at 10 percent, the next $39,225 at 12 percent, the next $57,100 at 22 percent, and only the last $10,875 at 24 percent. The total is $21,159.
+
+So this person is in the 24 percent bracket, but the tax on all $120,000 works out to 17.6 percent.
+
+That is why a raise can never shrink your federal take-home pay on its own. A $1,000 raise taxed at 24 percent still leaves $760.
+
+The top rate is the number that matters for decisions at the edge. A dollar into a pre-tax 401(k) comes off the top layer, so at this income it saves 24 cents now. A Roth conversion adds dollars to the top layer, so it costs at your top rate too.
+
+Two limits on the card. These are federal income tax brackets only, so state tax and payroll tax come on top. And some benefits shrink as income rises, which can make the real cost of the next dollar higher than the bracket alone.
+
+#thewaystowealthtaxes
+
+P.S. If you like learning about money this way, you'll like my book, 50 Lessons Every Adult Should Know About Money. Sign up for my Friday email on the Ways to Wealth home page and I'll send you the whole book as a PDF. The email itself is short: the week's top post, what's new on the blog, and the best article I read.
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
