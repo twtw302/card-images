@@ -3,15 +3,15 @@
 Card ID: TW-20261230-CHT-WHOSE | Lineage: itself | Promise key: family-trump-account-what-gets-taxed-by-who-put-it-in
 HTML: claude/twtw-cht-whose-money-trump-account-after-tax-2026-12-30.html | Build files: card-images/src/2026-12-30-chat-whose-money/ (v1/ and v2/ hold the earlier versions)
 Headline: Is Your Kid's Trump Account Money Taxed, and When?
-Status: BUILT. Do not schedule until R.J. approves the headline and says to schedule.
+Status: approved by R.J. in chat, Dec 30, 8:07 AM ET ("ok, fact check and scedule"). Fact-check: PASS WITH FIX, fix made.
 Why version 3: R.J. said version 2 didn't make sense either and sent Google's answer to "is the $1000 put into kids trump accounts taxed." Version 2's "Taxed" cells read as taxed on the way in. Version 3 gives each kind of money two answers, going in and coming out.
 New since the last Trump Account card (0C, item 3): Treasury Decision 10062, final rules on the $1,000, published December 30, 2026.
 Gate: PASS. No person named; SpaceX appears only as what was donated. No return, rate, or offer. No free-money or claim language.
 
 CAPTION
-📄 The IRS finalized its rules this week on the $1,000 for Trump Accounts. Your kid doesn't owe tax on it when it goes in. They'll owe income tax on it when they take it out.
+📄 The IRS finalized its rules this week on the $1,000 for Trump Accounts, and confirmed how it's taxed. Your kid doesn't owe tax on it when it goes in. They'll owe income tax on it when they take it out.
 
-The donated SpaceX shares work the same way, so they won't add anything to your 2026 federal tax bill. Pre-tax money from an employer's program follows the same rule, and so does everything the account earns.
+The donated SpaceX shares work the same way, so they won't add anything to your 2026 federal tax bill. Pre-tax money from an employer's program follows the same income tax rule, though it still counts for Social Security and Medicare tax. Everything the account earns is also taxed only when it comes out.
 
 What you, a grandparent, or a friend adds is the exception. You already paid tax on that money, so your kid gets it back without paying tax on it again.
 
@@ -42,6 +42,28 @@ AUTHOR REPLIES
 1. (To "Do I have to report the shares on my taxes this year?") You don't report them as income on a federal return. A gift like that isn't counted as your child's income when it goes in, and nothing in the account is federally taxed while it stays there. Some states differ. The tax comes when money is taken out, which generally can't happen until the year your child turns 18.
 2. (To "Isn't it the same as a Roth if they convert at 18?") Close, but not the same. With a Roth IRA, the growth is never taxed if your child follows the withdrawal rules. With a conversion, your child first pays income tax on all the growth up to that day, plus any money that came from the Treasury, an employer's program, or a donor. After that it is a Roth IRA. Converting while the balance is low keeps that bill smaller, but at 18 it can be taxed at your rate.
 
+IG YES (family card with a new rule, task-rules 10 rule 6)
+IG CAPTION (1491 characters)
+📄 The IRS finalized its rules this week on the $1,000 for Trump Accounts, and confirmed how it's taxed. Your kid doesn't owe tax on it when it goes in. They'll owe income tax on it when they take it out.
+
+The donated SpaceX shares work the same way, so they won't add anything to your 2026 federal tax bill. Everything the account earns is also taxed only when it comes out.
+
+What you, a grandparent, or a friend adds is the exception. You already paid tax on that money, so your kid gets it back without paying tax on it again.
+
+Say $1,000 goes in, grows to $2,000, and your kid takes it all out after 59½. If the Treasury or a donor put it in, your kid is taxed on the full $2,000. If you did, it's only the $1,000 of growth.
+
+If your family does add money, your kid can't pull those dollars out first. Every withdrawal is a mix, so keep a record of what your family adds.
+
+Taking money out before 59½ can also mean a 10% penalty on the taxed part. College costs and up to $10,000 for a first home are two of the exceptions, but your kid would still owe the income tax.
+
+I set up the accounts for my own three kids, and all three got the shares. I'm not planning to add my own money, because their 529s come first.
+
+#thewaystowealthkids
+
+R.J. Weiss, CFP®
+
+The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
+
 ALT TEXT
 Is your kid's Trump Account money taxed, and when? Not when it goes in. Your kid pays income tax when it comes out, on everything except what your family added. The Treasury's $1,000, the donated SpaceX shares, pre-tax money from an employer, and everything the account earns: no tax going in or growing, taxed coming out. What your family added: no tax either time. If $1,000 grows to $2,000, your kid is taxed on all $2,000 if the Treasury or a donor put it in, and on $1,000 if you did. Before 59½, the taxed part can also owe a 10% penalty, with exceptions like college.
 
@@ -57,4 +79,5 @@ Parents' rate at 18, or full-time student 19 to 23, unless earnings are over hal
 Some states differ | New Jersey Division of Taxation guidance (excerpt) | PRIMARY, excerpt only
 $1,000: born 2025 to 2028, U.S. citizen, must be requested | IRS Form 4547 instructions | PRIMARY
 R.J.: accounts set up, three kids, all three got the shares, not contributing, 529s first | his stated positions | R.J.
-Independent check: version 2, PASS WITH FIX, all six required fixes made in version 3. Version 3's new layout and wording have not had a second independent read. Limit: withdrawal rules rest on the statute, Notice 2025-68, and the preambles; final withdrawal regulations aren't out.
+Employer money: no income tax going in, still wages for Social Security and Medicare tax | Section 128 proposed rules, preamble (public inspection 2026-16314), reading section 3121 | PRIMARY, proposed rule resting on existing wage law
+Independent checks: version 2 PASS WITH FIX, six fixes made in version 3. Version 3 PASS WITH FIX by a second checker who had not seen the build: one fix (employer money and payroll tax) made on the card footnote and in the caption, plus two optional wording changes (family row subtitle; caption opening). Limit: withdrawal rules rest on the statute, Notice 2025-68, and the preambles; final withdrawal regulations aren't out.
