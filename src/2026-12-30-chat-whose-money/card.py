@@ -1,32 +1,25 @@
 exec(open('head.py').read())
 F='twtw-cht-whose-money-trump-account-after-tax-'+D
-G='grid-template-columns:minmax(0,1fr) 206px 142px 142px;column-gap:12px'
-def row(k,name,note,tax,a,b,ca='',cb=''):
-    return f'<div class="rw {k}" style="{G}"><div><div class="nm">{name}</div><div class="nt">{note}</div></div><div class="tx">{tax}</div><div class="v {ca}">{a}</div><div class="v {cb}">{b}</div></div>'
-def block(c,l,h2,rows): return f'<div class="cd fx {c}"><div class="hd" style="{G}"><span class="big">{l}</span><span>{h2}</span><span>Kid keeps,<br>12% bracket</span><span>Kid keeps,<br>22% bracket</span></div>{rows}</div>'
-tw('TW-20261230-CHT-WHOSE',F,'Whose Money Belongs in a Trump Account, and What Your Kid Keeps After Tax','TRUMP ACCOUNTS',
-H(74,'Whose Money Belongs in a','Trump Account, and What','Your Kid Keeps After Tax')+
-fr('Say $1,000 doubles to $2,000, and your kid takes it all out. Here\'s what\'s left after federal tax. <b>It\'s an example, not a forecast.</b>')+
-block('own','If it\'s your $1,000','What gets taxed',
- row('','Roth IRA','If your kid has a paycheck','Nothing','$2,000','$2,000')+
- row('','529 plan','If it pays for school','Nothing','$2,000','$2,000')+
- row('','Custodial account','UTMA or UGMA, in stock funds','Growth, at the 0% or 15% rate','$2,000','$1,850')+
- row('r','Trump Account','Your own or a grandparent\'s money','Growth, as regular income','$1,880','$1,780','rd','rd'))+
-block('oth','If it\'s someone else\'s $1,000','What gets taxed',
- row('b','Trump Account','The Treasury, an employer, or a donor','All of it, as regular income','$1,760','$1,560','bl','bl')+
- '<div class="cost"><span class="z">$0</span><span>is your cost. The tax is higher, but your kid is still ahead.</span></div>')+
-pn('How I\'d use it','<b>Say yes to other people\'s money.</b> For yours, try the others first.')+
-'<p class="ex"><b>Before 59½,</b> the taxed part of a Trump Account can owe 10% more, with exceptions like college. <b>Starting the year they turn 18,</b> your kid can convert it to a Roth IRA and pay the tax in a low-income year.</p>'+
-fn('Single filer, 2027 rates, no state or yearly dividend tax. The 0% gains rate ends at $51,050 of taxable income. Roth IRA and Trump Account money is taken after 59½. Sources: IRS Notice 2025-68, Rev. Proc. 2026-35, Topics 313, 451, and 557. Checked Dec. 30, 2026.'),
-'''.content{padding-top:20px!important}.fr{font-size:25px;margin-bottom:12px}
-.hd{padding:7px 22px 8px;line-height:1.15;align-items:center;font-size:16px;letter-spacing:.6px;text-transform:none}.hd .big{font-family:Lora,serif;font-size:27px;letter-spacing:0}
-.hd span:nth-child(n+3){text-align:right}
-.rw{padding:6px 22px 7px}.nm{font-family:Lora,serif;font-weight:700;font-size:28px;line-height:1.1;color:#293352}.nt{font-size:20px;line-height:1.2;color:#5b6478;margin-top:2px;white-space:nowrap}
-.tx{font-size:21px;line-height:1.2}.rw .v{font-size:39px;letter-spacing:-.5px;text-align:right}
-.oth{margin-top:12px}.oth .hd{background:#3e74b4;color:#fff}
-.cost{display:flex;align-items:center;gap:18px;padding:3px 22px 10px;background:#e3ecf5;font-size:24px;font-weight:500;line-height:1.22;color:#293352}
-.cost .z{font-family:Lora,serif;font-weight:700;font-size:54px;line-height:1;color:#3e74b4}
-.pn{padding:12px 26px 14px;margin-top:12px}.pn .x{font-size:26px}
-.ex{flex:0 0 auto;font-size:23px;line-height:1.28;color:#3f4a64;font-weight:500;margin:11px 4px 0}.ex b{color:#293352}
-.fn{font-size:14.5px;line-height:1.3;margin:8px 4px 6px}''')
+G='grid-template-columns:minmax(0,1fr) 224px 180px;column-gap:12px'
+def row(k,name,note,b,cb): return f'<div class="rw {k}" style="{G}"><div><div class="nm">{name}</div><div class="nt">{note}</div></div><div class="v bl">No tax</div><div class="v {cb}">{b}</div></div>'
+tw('TW-20261230-CHT-WHOSE',F,"Is Your Kid's Trump Account Money Taxed, and When?",'TRUMP ACCOUNTS',
+H(70,"Is Your Kid's Trump Account",'Money Taxed, and When?')+
+fr('<b>Not when it goes in.</b> Your kid pays income tax when it comes out, on everything except what your family added.')+
+f'<div class="cd fx"><div class="hd" style="{G}"><span>The money</span><span>Goes in and grows</span><span>Comes out</span></div>'+
+row('','The $1,000 from the Treasury','If requested, for kids born 2025 to 2028','Taxed','rd')+
+row('','The donated SpaceX shares','Plus other gifts sent through the Treasury','Taxed','rd')+
+row('','Money from an employer','Pre-tax, through a workplace program','Taxed','rd')+
+row('','Everything the account earns','No matter who put the money in','Taxed','rd')+
+row('b','What your family added','You already paid tax on this money','No tax','bl')+'</div>'+
+pn('Say $1,000 goes in and grows to $2,000','<b>If the Treasury or a donor put it in,</b> your kid is taxed on all $2,000 when it comes out. <b>If you did,</b> only on the $1,000 of growth.')+
+'<p class="ex">Money generally can\'t come out until the year your kid turns 18. If family added some, each withdrawal is part taxed, part not. <b>Before 59½, the taxed part can also owe a 10% penalty,</b> with exceptions like college.</p>'+
+fn('Federal income tax; some states differ. Family money includes gifts from friends. The $1,000 is for U.S. citizens. Sources: IRS Notice 2025-68, Treasury Decisions 10056 and 10062, IRS Topic 557. Checked December 30, 2026.'),
+'''.content{padding-top:24px!important}
+.fr{font-size:28px;line-height:1.3;margin:2px 0 16px}
+.hd{padding:11px 24px;font-size:22px;letter-spacing:.1px;text-transform:none;align-items:center}
+.rw{padding:14px 24px 17px}.nm{font-family:Lora,serif;font-weight:700;font-size:32px;line-height:1.12;color:#293352;white-space:nowrap}.nt{font-size:22px;line-height:1.22;color:#5b6478;margin-top:3px;white-space:nowrap}
+.rw .v{font-size:40px;letter-spacing:-.4px;white-space:nowrap}
+.ex{flex:0 0 auto;font-size:24px;line-height:1.32;color:#3f4a64;font-weight:500;margin:15px 4px 0}.ex b{color:#293352}
+.pn{padding:16px 26px 18px;margin-top:16px}.pn .l{font-size:18px}.pn .x{font-size:28px;line-height:1.28}
+.fn{font-size:15px;line-height:1.32;margin:12px 4px 0}''')
 json=__import__('json');json.dump(OUT,open('out.json','w'),indent=1)

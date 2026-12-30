@@ -1,31 +1,31 @@
-# Chat captions, Dec 30, 2026: whose money belongs in a Trump Account (The Ways To Wealth)
+# Chat captions, Dec 30, 2026: is Trump Account money taxed, and when (The Ways To Wealth), version 3
 
-Card ID: TW-20261230-CHT-WHOSE | Lineage: itself | Promise key: family-trump-account-after-tax-by-whose-money
-HTML: claude/twtw-cht-whose-money-trump-account-after-tax-2026-12-30.html | Build files: card-images/src/2026-12-30-chat-whose-money/
-Headline: Whose Money Belongs in a Trump Account, and What Your Kid Keeps After Tax
-Status: BUILT, waiting for R.J.'s headline and schedule choice. Not independently fact-checked yet.
-Source of the idea: an advisor's X post R.J. sent (own money vs. other people's money), its replies, and a second advisor's article. Inspiration only: nobody named, no screenshot, no copied wording or table.
-Not a repeat: Dec 23 (4 reasons), Jan 5 (UTMA vs. Trump Account), Jan 12 (7 useful, 5 not), and Nov 28 (529 vs. Trump Account) state the tax rule in a sentence. None shows dollars kept after tax or splits it by who put the money in.
-Gate: PASS. Growth example carries "an example, not a forecast" at LEAD size. No person, company, fund, or rate of return on the card. No free-money or claim language.
+Card ID: TW-20261230-CHT-WHOSE | Lineage: itself | Promise key: family-trump-account-what-gets-taxed-by-who-put-it-in
+HTML: claude/twtw-cht-whose-money-trump-account-after-tax-2026-12-30.html | Build files: card-images/src/2026-12-30-chat-whose-money/ (v1/ and v2/ hold the earlier versions)
+Headline: Is Your Kid's Trump Account Money Taxed, and When?
+Status: BUILT. Do not schedule until R.J. approves the headline and says to schedule.
+Why version 3: R.J. said version 2 didn't make sense either and sent Google's answer to "is the $1000 put into kids trump accounts taxed." Version 2's "Taxed" cells read as taxed on the way in. Version 3 gives each kind of money two answers, going in and coming out.
+New since the last Trump Account card (0C, item 3): Treasury Decision 10062, final rules on the $1,000, published December 30, 2026.
+Gate: PASS. No person named; SpaceX appears only as what was donated. No return, rate, or offer. No free-money or claim language.
 
 CAPTION
-🧾 A dollar you put in your kid's Trump Account and a dollar from the Treasury don't get taxed the same way when they come out.
+📄 The IRS finalized its rules this week on the $1,000 for Trump Accounts. Your kid doesn't owe tax on it when it goes in. They'll owe income tax on it when they take it out.
 
-You already paid tax on your dollar, so your child gets it back tax-free and only owes on the growth. The Treasury's $1,000, money from an employer's program, and gifts from a donor were never taxed to your child. When that money comes out, every dollar of it counts as income, and so does the growth.
+The donated SpaceX shares work the same way, so they won't add anything to your 2026 federal tax bill. Pre-tax money from an employer's program follows the same rule, and so does everything the account earns.
 
-That makes other people's money look like the worse deal. It isn't, because you didn't give up anything to get it. In the example, a child in the 22% bracket pays $440 in tax on a donated $1,000 that doubled, and still keeps $1,560.
+What you, a grandparent, or a friend adds is the exception. You already paid tax on that money, so your kid gets it back without paying tax on it again.
 
-Your own $1,000 is a different decision, because it has other places to go.
+Say $1,000 goes in, grows to $2,000, and your kid takes it all out after 59½. If the Treasury or a donor put it in, your kid is taxed on the full $2,000. If you did, it's only the $1,000 of growth. In the 12% bracket, that's $240 in federal tax on the donor's money and $120 on yours.
 
-If your teenager has a paycheck, it can go in a Roth IRA, up to what they earned that year or the yearly limit, whichever is less. The growth can come out tax-free in retirement. If the money is for school, a 529 gets you the same result, and a lot of states give you a tax break for putting it in. A custodial account isn't tax-free, but long-term gains are taxed at 0% or 15% at these income levels, which is lower than the rate on regular income.
+I'd still take the donor's money every time. In that example your kid keeps $1,760, and none of it came from you.
 
-For family money, a Trump Account comes in last on that list. You don't get a deduction going in, and the growth is taxed as regular income coming out. The more it grows, the more that costs, because growth is the part being taxed. The gap with a custodial account can be narrower than the table shows if the money sits for decades, since a custodial account can owe tax on dividends along the way.
+If your family does add money, your kid can't pull those dollars out first and leave the rest. Every withdrawal is a mix. Say your family put in $10,000 and the account is worth $40,000. A quarter of a withdrawal that year isn't taxed, and the rest is. Keep a record of what your family adds, because your kid may need it decades from now.
 
-The best case for adding your own money is a Roth conversion. Starting January 1 of the year your child turns 18, they can move the account to a Roth IRA and pay the tax that year. If their income is low, the bill can be small, and the growth after that can come out tax-free in retirement. Run the numbers first, because a full-time student can end up paying at your rate instead of theirs.
+Taking money out before 59½ can also mean a 10% penalty on the taxed part. College costs and up to $10,000 for a first home are two of the exceptions, but they only remove the penalty. Your kid would still owe the income tax.
 
-Your child can't take your dollars out first and leave the rest, either. Every withdrawal is a mix. If your family put in $10,000 and the account is worth $40,000, a quarter of each withdrawal is tax-free and the rest is taxed. Keep a record of what your family adds, because your child will need it years from now.
+Starting January 1 of the year your child turns 18, they can also move the account to a Roth IRA and pay the tax that year. After that, the growth can come out tax-free in retirement. It works best in a low-tax year. But an 18-year-old, or a full-time student through 23, can end up paying at your rate unless their own earnings cover more than half their support, so check that first.
 
-I set up the accounts for my own three kids, and I don't plan to add money to them. Their 529s come first. Once one of them has a job, I plan to match what they earn in a Roth IRA. But all three got the donated shares this month, and that didn't cost me anything.
+I set up the accounts for my own three kids, and all three got the shares. I'm not planning to add my own money, because their 529s come first.
 
 #thewaystowealthkids
 
@@ -36,25 +36,25 @@ R.J. Weiss, CFP®
 The content shared here is for educational and informational purposes only. It is not personalized investment, tax, legal, or financial advice. Consult a licensed professional before making decisions based on your specific situation.
 
 FIRST COMMENT
-A grandparent's money is treated like yours. What they put in comes out tax-free, and only the growth is taxed. The same goes for an aunt or a family friend. The donated shares that went in this month work like the Treasury's $1,000, so all of it is taxed when it comes out. Who has put money in your kid's account so far?
+A birthday check from a grandparent counts as family money, so that part isn't taxed again. A gift from a state or a charity that comes through the Treasury works like the SpaceX shares, so all of it is taxed when it comes out. Who has put money in your kid's account so far, only the Treasury and donors, or family too?
 
 AUTHOR REPLIES
-1. (To "So we owe tax on the SpaceX shares?") Not this year. A gift like that isn't counted as your child's income when it goes in, and nothing is taxed while it stays in the account. The tax comes when money is taken out, which generally can't happen until the year your child turns 18. Then the full amount counts as income, not just the growth.
-2. (To "Isn't it the same as a Roth if they convert at 18?") Close, but not the same. With a Roth IRA, the growth is never taxed if your child follows the withdrawal rules. With a conversion, your child first pays income tax on all the growth up to that day, plus any money that came from the Treasury, an employer, or a donor. After that it works much like a Roth. Converting while the balance and their income are both low keeps that bill smaller.
+1. (To "Do I have to report the shares on my taxes this year?") You don't report them as income on a federal return. A gift like that isn't counted as your child's income when it goes in, and nothing in the account is federally taxed while it stays there. Some states differ. The tax comes when money is taken out, which generally can't happen until the year your child turns 18.
+2. (To "Isn't it the same as a Roth if they convert at 18?") Close, but not the same. With a Roth IRA, the growth is never taxed if your child follows the withdrawal rules. With a conversion, your child first pays income tax on all the growth up to that day, plus any money that came from the Treasury, an employer's program, or a donor. After that it is a Roth IRA. Converting while the balance is low keeps that bill smaller, but at 18 it can be taxed at your rate.
 
 ALT TEXT
-Whose money belongs in a Trump Account, and what your kid keeps after federal tax if $1,000 doubles to $2,000. An example, not a forecast. Your $1,000: Roth IRA, $2,000 in the 12% and 22% brackets; 529 plan used for school, $2,000 in both; custodial account, $2,000 and $1,850; Trump Account, $1,880 and $1,780. Someone else's $1,000 in a Trump Account, from the Treasury, an employer, or a donor: $1,760 and $1,560, and your cost is $0. Before 59½, the taxed part can owe 10% more, with exceptions like college. Starting the year they turn 18, a child can convert it to a Roth IRA.
+Is your kid's Trump Account money taxed, and when? Not when it goes in. Your kid pays income tax when it comes out, on everything except what your family added. The Treasury's $1,000, the donated SpaceX shares, pre-tax money from an employer, and everything the account earns: no tax going in or growing, taxed coming out. What your family added: no tax either time. If $1,000 grows to $2,000, your kid is taxed on all $2,000 if the Treasury or a donor put it in, and on $1,000 if you did. Before 59½, the taxed part can also owe a 10% penalty, with exceptions like college.
 
-VERIFICATION (checked Dec 30, 2026)
-Family contributions create basis; Treasury pilot, qualified general (donor and state), and section 128 employer contributions do not | IRS Notice 2025-68, Section II | PRIMARY
-Donor contributions, including donated stock, aren't income to the child when made | T.D. 10056 (Sept 30, 2026; corrected Dec 18), section 139J; Notice 2025-68, Section II | PRIMARY
-Basis comes out pro rata, separately from other IRAs | Notice 2025-68, Q&A G-1 | PRIMARY
-Traditional IRA rules from January 1 of the year the child turns 18, Roth conversions included | Notice 2025-68, Section II | PRIMARY
-10% additional tax on the taxed part before 59½; college and first-home ($10,000) exceptions | IRS Topic 557 | PRIMARY
-Roth growth tax-free after 59½ and five years | IRS Topic 451 | PRIMARY
-529 not taxed when used for qualified school costs | IRS Topic 313 | PRIMARY
-2027 brackets: 12% from $12,800 to $52,025, 22% to $109,125; 0% gains to $51,050, 15% to $563,200 (single) | Rev. Proc. 2026-35 | PRIMARY
-Math: 1,000 x 12% = 120; x 22% = 220; x 15% = 150; 2,000 x 12% = 240; x 22% = 440; 10,000 / 40,000 = 25% | Recomputed in code | MATH
-Full-time student can pay at the parent's rate (kiddie tax) | Carried from the Dec 22 fact-check of TW-20261222-CHT-01; not reopened today | RECHECK AT FACT-CHECK
-Notice 2025-68 describes intended rules, and the tax-on-withdrawal rules aren't final yet | noted for the fact-check | LIMIT
-R.J.: accounts set up, not contributing, 529s first, matching a child's job income into a Roth IRA, all three got the donated shares | his stated positions | R.J.
+VERIFICATION (checked December 30, 2026)
+$1,000 not income going in, no basis, income when it comes out | Treasury Decision 10062 preamble, filed Dec 29, published Dec 30, 2026 (public inspection PDF, read through a page summary with quotes) | PRIMARY
+Treasury, qualified general, and section 128 employer money create no basis; family and other money does; none is income when made | IRS Form 4547 instructions, Rev. December 2026; Notice 2025-68 | PRIMARY
+Donated shares count as a qualified general contribution, not income going in | Treasury Decision 10056 | PRIMARY; that they are taxed coming out follows from the no-basis rule
+Earliest withdrawal: January 1 of the year the child turns 18 | Notice 2025-68; section 530A(d) | PRIMARY
+Mix rule, basis over value, that account alone ($10,000 of $40,000 = one quarter) | Notice 2025-68, G-1 | PRIMARY plus math
+10% additional tax before 59½; college and $10,000 first home exceptions | IRS Topic 557 | PRIMARY
+12% bracket example: $2,000 x 12% = $240; $1,000 x 12% = $120; $2,000 - $240 = $1,760 | Math, after 59½, all in the 12% bracket | HYPOTHETICAL
+Parents' rate at 18, or full-time student 19 to 23, unless earnings are over half of support | IRS Form 8615 instructions (2025) | PRIMARY
+Some states differ | New Jersey Division of Taxation guidance (excerpt) | PRIMARY, excerpt only
+$1,000: born 2025 to 2028, U.S. citizen, must be requested | IRS Form 4547 instructions | PRIMARY
+R.J.: accounts set up, three kids, all three got the shares, not contributing, 529s first | his stated positions | R.J.
+Independent check: version 2, PASS WITH FIX, all six required fixes made in version 3. Version 3's new layout and wording have not had a second independent read. Limit: withdrawal rules rest on the statute, Notice 2025-68, and the preambles; final withdrawal regulations aren't out.
