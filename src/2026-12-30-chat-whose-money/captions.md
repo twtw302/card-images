@@ -4,6 +4,7 @@ Card ID: TW-20261230-CHT-WHOSE | Lineage: itself | Promise key: family-trump-acc
 HTML: claude/twtw-cht-whose-money-trump-account-after-tax-2026-12-30.html | Build files: card-images/src/2026-12-30-chat-whose-money/ (v1/ and v2/ hold the earlier versions)
 Headline: Is Your Kid's Trump Account Money Taxed, and When?
 Status: approved by R.J. in chat, Dec 30, 8:07 AM ET ("ok, fact check and scedule"). Fact-check: PASS WITH FIX, fix made.
+SCHEDULED: Facebook Dec 30 5:22 PM CT (6b35032c2d966fc1e39ddc90); Instagram Dec 30 9:04 PM CT (6b35033d066df54c82807c60). Image 916c44a7a6d0f943.
 Why version 3: R.J. said version 2 didn't make sense either and sent Google's answer to "is the $1000 put into kids trump accounts taxed." Version 2's "Taxed" cells read as taxed on the way in. Version 3 gives each kind of money two answers, going in and coming out.
 New since the last Trump Account card (0C, item 3): Treasury Decision 10062, final rules on the $1,000, published December 30, 2026.
 Gate: PASS. No person named; SpaceX appears only as what was donated. No return, rate, or offer. No free-money or claim language.
