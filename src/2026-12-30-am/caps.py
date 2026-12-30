@@ -18,11 +18,11 @@ A rejected return isn't always theft. Check for a typo first, then ask whether a
 
 #thewaystowealthsavings
 """
-P={i:dict(head="7 Things Parents Should Do to Protect Their Child's Social Security Number",t='01-05 18:41',ig='01-05 19:11',
+P={i:dict(head="7 Things Every Parent Should Do Before Their Child's SSN Leaks",t='01-05 18:41',ig='01-06 14:46',
 cap=B+"\n"+PS+"\n\n"+END,igcap=B+"\n"+END,
 fc="The freeze process for a child isn't the same as yours. Experian has an online form you upload or mail with your documents, TransUnion wants the request by mail, and Equifax has its own form to mail in. Plan on three separate requests. Does your child's school have their full Social Security number on file?",
 rp=["(My return was rejected because someone already claimed my child. Can I still e-file?) Yes, for 2024 and later returns. The IRS accepts an e-filed return with a dependent someone else already claimed, as long as the taxpayer listed first on your return includes an identity protection PIN. If your child has a PIN, enter that too. The online PIN tool is down for maintenance until mid-January 2027. You can also file on paper.","(My kid is 17. Can I freeze it for them?) No, the parent request is for a child under 16. At 16 and 17 they can request the freeze themselves, and they can also remove it. Do it together, and lift it before they apply for a loan or credit card."],
-alt="7 things parents should do to protect their child's Social Security number. 1: check for a credit file. 2: freeze their credit at all three bureaus. 3: question every form that wants it. 4: lock up the card. 5: shred papers. 6: wipe old phones and computers. 7: request an IRS identity PIN. Warning signs: a bill collector, an IRS letter, a denied benefit or loan, a rejected e-filed return.")}
+alt="7 things every parent should do before their child's Social Security number leaks. 1: check for a credit file. 2: freeze their credit at all three bureaus. 3: question every form that wants it. 4: lock up the card. 5: shred papers. 6: wipe old phones and computers. 7: request an IRS identity PIN. Warning signs: a bill collector, an IRS letter, a denied benefit or loan, a rejected e-filed return.")}
 T="""✈️ You get to the airport and the PreCheck mark isn't on your boarding pass. Until now, that usually meant the regular line. TSA has a new app that's meant to fix that.
 
 It's called MyTSA PreCheck ID. TSA announced it on December 29, and it doesn't cost anything. It shows an officer who you are and that you have PreCheck.
@@ -41,7 +41,7 @@ Keep your Known Traveler Number in your airline reservation, too. The app is a b
 
 #thewaystowealthsavings
 """
-P['RJ-20261230-CHT-TSAAPP']=dict(head="TSA's New PreCheck App, and 5 Things to Know Before You Fly",t='',ig='',cap=T+"\n"+PS+"\n\n"+END,igcap=T+"\n"+END,
+P['RJ-20261230-CHT-TSAAPP']=dict(head="5 Things to Know About TSA's New PreCheck App Before You Fly",t='12-31 18:41',ig='12-31 19:11',cap=T+"\n"+PS+"\n\n"+END,igcap=T+"\n"+END,
 fc="If your PreCheck mark goes missing a lot, check your airline reservation. Your name, birth date, and Known Traveler Number should match what you used for PreCheck. Has your PreCheck ever not shown up on your boarding pass?",
 rp=["(Do my kids need it?) No. The app is for travelers 18 and older.","(Is this the same as the digital ID in my phone's wallet?) No. This one comes from TSA and also shows your PreCheck status. Apple Wallet, Google Wallet, and some state apps can hold a digital ID, too. With any of them, bring your physical ID."],
 alt="TSA's new PreCheck app, MyTSA PreCheck ID, announced December 29, 2026. $0 on iPhone or Android, accepted in PreCheck lanes at 340+ U.S. airports. 1: it shows you have PreCheck even if your boarding pass doesn't show it. 2: you set it up before the trip, with a selfie. 3: you reopen it within 24 hours of every flight. 4: you still bring your physical ID. 5: Global Entry members can use it, too. Also new: Touchless ID is automatic at 65 airports for people who joined PreCheck directly and had a photo taken.")
